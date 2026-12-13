@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>My Garden Tracking</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app-shell">
+    <!-- Persistent Top Bar (hidden during initial splash) -->
+    <header id="top-bar" class="top-bar hidden">
+      <div class="brand-group">
+        <span class="brand-title">My Garden Tracking</span>
+        <span class="version-pill" id="version-badge">v0.1.0</span>
+      </div>
+      <div class="top-actions">
+        <button type="button" id="btn-add-bed-top" class="btn btn-primary btn-sm hidden">+ Add Bed</button>
+        <button type="button" id="btn-open-settings" class="btn btn-ghost btn-sm" aria-label="Settings and Backup">Settings</button>
+      </div>
+    </header>
+
+    <!-- Main Dynamic View Mount -->
+    <main id="view-root" class="view-root">
+      <div class="loading-card">
+        <p>Loading your local garden database...</p>
+      </div>
+    </main>
+  </div>
+
+  <!-- Full-Size Photo Viewer Modal -->
+  <div id="photo-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="photo-modal-title">
+    <div class="modal-card modal-photo">
+      <div class="modal-header">
+        <h3 id="photo-modal-title">Bed Photo</h3>
+        <button type="button" id="btn-close-photo-modal" class="btn btn-ghost btn-sm">Close</button>
+      </div>
+      <div class="photo-viewer-body">
+        <img id="photo-modal-img" alt="Garden bed photo" />
+        <p id="photo-modal-meta" class="muted-text"></p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" id="btn-delete-photo-modal" class="btn btn-danger btn-sm">Delete Photo</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Settings & Local Backup Modal -->
+  <div id="settings-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settings-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="settings-modal-title">Settings &amp; Local Data</h3>
+        <button type="button" id="btn-close-settings" class="btn btn-ghost btn-sm">Close</button>
+      </div>
+
+      <form id="settings-form" class="stack-md">
+        <div class="field-group">
+          <label for="setting-display-name">Your Name</label>
+          <input type="text" id="setting-display-name" maxlength="60" required />
+        </div>
+
+        <div class="grid-2">
+          <div class="field-group">
+            <label for="setting-zone">USDA Hardiness Zone</label>
+            <input type="text" id="setting-zone" placeholder="e.g. 6a" maxlength="10" />
+          </div>
+          <div class="field-group">
+            <label for="setting-units">Units</label>
+            <select id="setting-units">
+              <option value="imperial">Imperial (ft / gal)</option>
+              <option value="metric">Metric (m / L)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="field-group">
+            <label for="setting-spring-frost">Avg Last Spring Frost (MM-DD)</label>
+            <input type="text" id="setting-spring-frost" placeholder="05-05" maxlength="5" />
+          </div>
+          <div class="field-group">
+            <label for="setting-fall-frost">Avg First Fall Frost (MM-DD)</label>
+            <input type="text" id="setting-fall-frost" placeholder="10-15" maxlength="5" />
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Save Profile Settings</button>
+      </form>
+
+      <hr class="divider" />
+
+      <div class="stack-sm">
+        <h4>Local Storage &amp; Backups</h4>
+        <p id="storage-summary-text" class="muted-text"></p>
+        <div class="button-row">
+          <button type="button" id="btn-export-json" class="btn btn-secondary btn-sm">Export Full Backup (.json)</button>
+          <button type="button" id="btn-export-sqlite" class="btn btn-secondary btn-sm">Export SQLite (.db)</button>
+        </div>
+        <div class="button-row">
+          <label class="btn btn-ghost btn-sm file-btn">
+            Import Backup (.json)
+            <input type="file" id="input-import-json" accept="application/json" hidden />
+          </label>
+          <button type="button" id="btn-replay-splash" class="btn btn-ghost btn-sm">View Welcome Intro</button>
+        </div>
+      </div>
+
+      <hr class="divider" />
+
+      <div class="danger-zone">
+        <button type="button" id="btn-reset-all" class="btn btn-danger btn-sm">Reset All Local Data</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- SQLite WASM Runtime (sql.js) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/sql-wasm.js"></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
