@@ -1,49 +1,77 @@
 # My Garden Tracking
 
-A mobile-first, offline-capable web app for permaculture and home gardeners to map real garden beds, track actual plantings and companion relationships, log soil care, and build a visual photo history stored privately on-device.
+![Version](https://img.shields.io/badge/version-0.1.1-2d5a27)
+![Local-First](https://img.shields.io/badge/storage-SQLite%20%2B%20IndexedDB-4f5e4a)
+![Build](https://img.shields.io/badge/build-zero%20dependencies-8c5a2b)
 
-## Current Version: `v0.1.0` (Sprint 1 MVP)
+A private, local-first web app for home growers and Master Gardeners to map real-world garden beds, calculate usable growing space, and maintain a visual photo history of their yard—right from a phone or browser, with no account required.
 
-- **Personalized Onboarding:** Welcome splash screen (`"Welcome to My Garden Tracking, what shall I call you?"`), hardiness zone/frost defaults, and quick bed-count scaffolding.
-- **Flexible Bed Setup Wizard:** Supports rectangular beds, circular beds, **keyhole gardens** (5 ft, 6 ft, 8 ft round presets, 4 × 6 ft horseshoe, and custom dimensions with compost-basket cutout area estimates), **grow bags**, **containers/pots**, in-ground rows, cold frames, and tree guilds.
-- **Outside-Footprint Companions:** Captures nearby border flowers, potted herbs, or perimeter trellises sitting outside each bed's main footprint.
-- **Local Photo Capture (AI-Ready):** Native mobile rear-camera capture and gallery upload with automatic client-side compression (1600px full WebP/JPEG + 320px thumbnail) and `ai_status` metadata ready for future vision diagnostics.
-- **Collapsible Bed Dashboard:** At-a-glance yard stats (active beds, estimated sq ft, photo count, outside-companion count), expandable bed cards, and a full-size photo viewer modal.
-- **Local Backups & Portability:** One-tap export/import for full portable backups (`.json`, including compressed photos) and raw SQLite database exports (`.db`).
+**[Launch Live App](https://workholbrook.github.io/My-Garden-Tracker/)**
 
-## Architecture
+---
 
-Built with zero build tools and vanilla ES modules for clean versioning and straightforward deployment to GitHub Pages or Cloudflare Pages.
+## Why My Garden Tracking?
 
-| File | Responsibility |
-| :--- | :--- |
-| `index.html` | App shell, photo/settings modals, and `sql.js` WASM loader |
-| `styles.css` | Mobile-first, outdoor-readable responsive UI styles |
-| `media-store.js` | IndexedDB persistence (`sqlite_snapshot` + `photo_blobs`) and `<canvas>` image compression |
-| `db.js` | Normalized SQLite v1 schema (`PRAGMA foreign_keys = ON`), UUID primary keys, soft deletes, atomic transactions, and backup export/import |
-| `app.js` | View router, onboarding wizard, keyhole/container area math, dashboard, and modal controllers |
+Most garden apps lock your records behind cloud accounts, strip out real-world bed geometry, or fail when backyard Wi-Fi drops. **My Garden Tracking** stores everything directly on your device using WebAssembly SQLite and IndexedDB so you own your data completely and can edit in the yard offline.
 
-### Local-First Storage Strategy
-- **Structured data** lives in browser-based SQLite (`sql.js`) and persists as a binary snapshot in IndexedDB.
-- **Binary photos** stay in a dedicated IndexedDB object store (`photo_blobs`) linked by `bed_photos.local_blob_key`, keeping heavy phone images out of SQLite WASM memory.
-- **Cloud-ready schema:** UUID `TEXT` primary keys, ISO-8601 timestamps, and `deleted_at` soft deletes allow direct migration to Cloud PostgreSQL + Object Storage later.
+## Key Features
 
-## Running Locally & On Mobile
+- **Private & Local-First:** No sign-up, no tracking, and no required home address or GPS permissions. Your garden profile, beds, and photos stay on your device.
+- **Real-World Bed Types & Area Math:** Track raised beds, keyhole gardens (with built-in 5 ft, 6 ft, 8 ft, and 4×6 ft horseshoe presets that subtract the walkway notch and compost basket), cold frames, sunken walipinis, grow bags, containers, in-ground plots, and tree guilds.
+- **Outside-Footprint Companions:** Log perimeter pollinator flowers, herbs, and adjacent companion pots right alongside each bed.
+- **Privacy-Safe Yard Photos:** Capture photos directly from your mobile camera or gallery. Images are automatically resized (1600 px full / 320 px thumbnail) and re-encoded via HTML5 `<canvas>` to strip camera EXIF and GPS location metadata before saving.
+- **Portable Backups & Recovery:** Export a single `.json` archive (database + compressed photos) for full restore on any device, or export your raw SQLite `.db` file anytime from Settings.
+- **Built for Outdoor Use:** High-contrast typography (WCAG 2.2 AA), ≥48 px one-handed tap targets, and non-blocking **811 — Call Before You Dig** reminders on excavation-heavy beds (in-ground plots and walipinis).
 
-Because the app uses ES modules (`type="module"`), serve the folder over HTTP/HTTPS rather than opening `index.html` via `file://`.
+---
+
+## Getting Started
+
+### Use Online
+Open **[workholbrook.github.io/My-Garden-Tracker](https://workholbrook.github.io/My-Garden-Tracker/)** on your phone or desktop browser.
+
+### Run Locally
+Because the app uses native ES modules (`type="module"`), serve the repository folder over a lightweight local HTTP server rather than opening `index.html` directly from `file://`:
 
 ```bash
-# Option 1: Node
-npx serve .
-
-# Option 2: Python 3
-python -m http.server 8080
+git clone https://github.com/workholbrook/My-Garden-Tracker.git
+cd My-Garden-Tracker
+python3 -m http.server 8080
+# or: npx serve .
 ```
 
-Open `http://localhost:8080` in your browser. To test direct mobile camera capture (`capture="environment"`), enable **GitHub Pages** on your `main` branch and open the HTTPS URL on your phone.
+Then visit `http://localhost:8080` in your browser. No build tools, bundlers, or package installs are required.
+
+---
+
+## Architecture & Security
+
+My Garden Tracking is built with vanilla HTML, CSS, and modular ES6 JavaScript backed by [`sql.js`](https://github.com/sql-js/sql.js/) (SQLite compiled to WebAssembly) and IndexedDB.
+
+- **Strict Content Security Policy:** Enforces a strict `<meta http-equiv="Content-Security-Policy">` blocking inline scripts, inline styles, and inline event attributes (`script-src-attr 'none'`). All UI interactions route through a single delegated `data-action` event listener.
+- **Client-Side Metadata Scrubbing:** Photos are decoded and re-encoded in-browser before storage so embedded GPS coordinates and camera EXIF/XMP/IPTC headers never enter your local database or backup exports.
+- **Seamless Local Upgrades:** Databases created on earlier releases automatically migrate in-place while preserving existing beds and linked photos.
+
+### Project Structure
+
+```text
+My-Garden-Tracker/
+├── index.html       # App shell, strict CSP header, and photo/settings modals
+├── styles.css       # Mobile-first outdoor WCAG 2.2 AA styles (>=48px targets)
+├── app.js           # View router, delegated action bus, onboarding & dashboard
+├── bed-wizard.js    # Interactive bed setup & editing workflow
+├── bed-utils.js     # Bed types, keyhole presets, and footprint area math
+├── db.js            # SQLite schema, migrations, and JSON/SQLite backup engine
+├── media-store.js   # IndexedDB storage and canvas EXIF-stripping compressor
+└── .nojekyll        # Static asset serving marker for GitHub Pages
+```
+
+---
 
 ## Roadmap
 
-- **Sprint 2 (`v0.2.0`):** Botanical plant catalog (`plant_catalog`), real plantings per bed, live companion synergy/clash & crop-rotation warnings, and care/soil/harvest logs.
-- **Release 2:** Seasonal & cross-bed yield rollups, user accounts, and Cloud PostgreSQL + Cloud Object Storage sync.
-- **Release 3:** AI vision analysis on saved bed photos (setup evaluation, weed/pest/health diagnostics) and a custom drag-and-drop 2D garden designer.
+- **Plant Catalog & Active Plantings:** Track varieties, planting dates, and active crops inside each bed with built-in botanical families.
+- **Horticultural Planning Intelligence:** Frost-anchored planting windows, 3–4 year botanical family crop rotation alerts, companion synergies/clashes, and bed crowding indicators.
+- **Care, Soil & Harvest Logs:** Log watering, compost, pest observations, lab soil test overrides, and multi-harvest yields.
+- **Full Offline PWA:** Installable home-screen app with Service Worker caching and locally bundled SQLite WASM for cold-start Airplane Mode use.
+- **Backyard Spatial Layout & Weather:** True-scale 2D drag-and-drop yard mapping, seasonal solar shadow projections, and local frost/GDD climate context.
