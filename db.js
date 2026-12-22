@@ -1,10 +1,10 @@
-// My Garden Tracking v0.2.0 — Local SQLite Schema v2, Migrations, Plantings CRUD & Backups
+// My Garden Tracking v0.2.1 — Local SQLite Schema v2, Migrations, Plantings CRUD & Backups
 import {
   saveSqliteSnapshot, loadSqliteSnapshot, getAllPhotoBlobs, savePhotoBlob, clearAllMedia
-} from './media-store.js';
-import { BED_TYPES } from './bed-utils.js';
+} from './media-store.js?v=0.2.1';
+import { BED_TYPES } from './bed-utils.js?v=0.2.1';
 
-export const APP_VERSION = '0.2.0';
+export const APP_VERSION = '0.2.1';
 export const SCHEMA_VERSION = 2;
 
 const SQL_WASM_CDN = 'https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/';
@@ -334,6 +334,29 @@ export async function addBedPlanting(d) {
     ]
   ));
   return id;
+}
+
+export async function addBedPlantingsBatch(items) {
+  if (!Array.isArray(items) || !items.length) return [];
+  const ts = nowIso();
+  const ids = [];
+  await withTx(() => {
+    for (const d of items) {
+      const id = d.id || makeId();
+      ids.push(id);
+      db.run(
+        `INSERT INTO bed_plantings
+          (id, bed_id, plant_id, variety_name, quantity, planting_method, spot_label, x_in, y_in, status, planted_at, notes, created_at, updated_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        [
+          id, d.bed_id, d.plant_id, d.variety_name ?? null, Math.max(1, parseInt(d.quantity, 10) || 1),
+          d.planting_method || 'direct_sow', d.spot_label ?? null, d.x_in ?? null, d.y_in ?? null,
+          d.status || 'active', d.planted_at || ts.slice(0, 10), d.notes ?? null, ts, ts
+        ]
+      );
+    }
+  });
+  return ids;
 }
 
 export async function updateBedPlanting(id, patch) {

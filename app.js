@@ -1,15 +1,17 @@
-// My Garden Tracking v0.2.0 — Thin View Router, Shared Action Bus (ADR-09) & Dashboard
+// My Garden Tracking v0.2.1 — Thin View Router, Shared Action Bus (ADR-09) & Dual-Res Grid Wiring
 import {
   APP_VERSION, initDatabase, getMeta, setMeta,
   getUserSettings, saveUserSettings, listBeds, getBed,
   createBedsBatch, softDeleteBed, listBedPhotos, softDeleteBedPhoto,
   getStorageStats, exportRawSqliteBytes, exportFullBackupJson,
   importFullBackupJson, resetAllLocalData
-} from './db.js';
-import { getPhotoBlob, deletePhotoBlob } from './media-store.js';
-import { isDiggingBedType, labelForBedType, formatBedSizeLabel } from './bed-utils.js';
-import { initBedWizard } from './bed-wizard.js';
-import { initPlantingsUI } from './plantings-ui.js';
+} from './db.js?v=0.2.1';
+import { getPhotoBlob, deletePhotoBlob } from './media-store.js?v=0.2.1';
+import { isDiggingBedType, labelForBedType, formatBedSizeLabel } from './bed-utils.js?v=0.2.1';
+import { initBedWizard } from './bed-wizard.js?v=0.2.1';
+import { initPlantingsUI } from './plantings-ui.js?v=0.2.1';
+import { initBedGridUI } from './bed-grid-ui.js?v=0.2.1';
+import { initYardGridUI } from './yard-grid-ui.js?v=0.2.1';
 
 const UNIT_OPTIONS = [
   { value: 'imperial', label: 'Imperial (ft / gal)' },
@@ -24,6 +26,8 @@ const SETTINGS_INPUT_MAP = [
   ['setting-fall-frost', 'first_fall_frost_mmdd', '']
 ];
 
+const MODAL_STACK = ['photo-modal', 'plant-modal', 'settings-modal', 'bed-grid-modal'];
+
 const state = {
   view: 'loading',
   expandedBeds: new Set(),
@@ -37,8 +41,8 @@ const actionHandlers = new Map();
 const el = (id) => document.getElementById(id);
 let wizard = null;
 let plantings = null;
-
-/* ---------- Shared Delegated Action Bus (ADR-09) ---------- */
+let bedGrid = null;
+let yardGrid = null;
 
 export function registerActions(map) {
   for (const [name, fn] of Object.entries(map)) actionHandlers.set(name, fn);
@@ -55,13 +59,14 @@ export function initActionListener() {
 
   document.addEventListener('keydown', (event) => {
     if (event.key !== 'Escape') return;
-    closeModal('photo-modal');
-    closeModal('plant-modal');
-    closeModal('settings-modal');
+    for (const id of MODAL_STACK) {
+      if (el(id) && !el(id).classList.contains('hidden')) {
+        closeModal(id);
+        break;
+      }
+    }
   });
 }
-
-/* ---------- Shared UI, Form & Blob Helpers ---------- */
 
 const escapeHtml = (val) => String(val ?? '')
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
@@ -91,6 +96,7 @@ function mountView(viewName, html, { showBar = true, showAddBed = false } = {}) 
   state.viewBlobUrls = [];
   el('top-bar').classList.toggle('hidden', !showBar);
   el('btn-add-bed-top').classList.toggle('hidden', !showAddBed);
+  el('btn-yard-map-top')?.classList.toggle('hidden', !showAddBed || viewName === 'yard-grid');
   el('view-root').innerHTML = html;
 }
 
@@ -103,6 +109,7 @@ function showToast(msg, ms = 2600) {
 }
 
 function closeModal(id) {
+  if (id === 'bed-grid-modal') { bedGrid?.closeBedGrid(); return; }
   el(id)?.classList.add('hidden');
   if (id !== 'photo-modal') return;
   if (state.modalBlobUrl) URL.revokeObjectURL(state.modalBlobUrl);
@@ -158,12 +165,10 @@ async function saveProfileFromForm(form, blankMsg) {
   return true;
 }
 
-/* ---------- Views: Splash, Onboarding & Bed Count ---------- */
-
 function renderSplash() {
   const steps = [
     ['Private & Local by Default', 'Everything saves to SQLite + IndexedDB on your device—no account or forced location required.'],
-    ['Real Bed Shapes & Plant Grid', 'Map raised beds, keyholes, cold frames, walipinis, grow bags, and cell-level plant layouts offline.'],
+    ['Dual-Resolution 2D Garden Grid', 'Arrange beds on a 3" Yard Map and zoom into a 0.5" precision bed grid overlay with keyhole masking.'],
     ['Portable Backups', 'Export a full .json archive or raw SQLite .db anytime from Settings.']
   ];
   mountView('splash', `<section class="card stack-lg">
@@ -229,8 +234,6 @@ function renderBedCountStep() {
   });
 }
 
-/* ---------- Dashboard View ---------- */
-
 async function renderDashboard() {
   const settings = getUserSettings();
   const beds = listBeds();
@@ -266,13 +269,13 @@ async function renderDashboard() {
       </div>
       <div class="stack-sm">
         <strong>Active Plantings (${activeCount})</strong>
-        ${plantPillsHtml || '<p class="small-note">No plants placed yet. Open the bed grid to plant by cell.</p>'}
+        ${plantPillsHtml || '<p class="small-note">No plants placed yet. Open the 0.5" bed grid to plant.</p>'}
       </div>
       ${b.has_outside_companions && b.outside_companions_notes ? `<div class="callout-box"><strong>Outside Companions:</strong> ${escapeHtml(b.outside_companions_notes)}</div>` : ''}
       ${b.soil_baseline_notes ? `<p class="muted-text"><strong>Soil Notes:</strong> ${escapeHtml(b.soil_baseline_notes)}</p>` : ''}
       <div class="stack-sm"><strong>Photos (${b.photo_count})</strong>${renderPhotoStrip(photosByBed.get(b.id), thumbMap)}</div>
       <div class="button-row">
-        <button type="button" class="btn btn-primary btn-sm" data-action="open-bed-grid" data-bed-id="${escapeHtml(b.id)}">Open Bed Grid</button>
+        <button type="button" class="btn btn-primary btn-sm" data-action="open-bed-grid" data-bed-id="${escapeHtml(b.id)}">Open 0.5" Bed Grid</button>
         <button type="button" class="btn btn-secondary btn-sm" data-action="edit-bed" data-bed-id="${escapeHtml(b.id)}">Edit Bed</button>
         <button type="button" class="btn btn-danger btn-sm" data-action="delete-bed" data-bed-id="${escapeHtml(b.id)}">Delete</button>
       </div>
@@ -298,26 +301,25 @@ async function renderDashboard() {
     <button type="button" data-action="add-bed" class="btn btn-primary">+ Add Your First Bed</button></section>`;
 
   el('view-root').innerHTML = `<div class="stack-md">
-    <div class="stack-sm">
-      <h2>${escapeHtml(settings.display_name || 'My')}'s Garden</h2>
-      <p class="muted-text">Zone ${escapeHtml(settings.hardiness_zone || '—')} &bull; Frost window ${escapeHtml(settings.last_spring_frost_mmdd || '—')} to ${escapeHtml(settings.first_fall_frost_mmdd || '—')} &bull; ${escapeHtml(settings.unit_system)}</p>
+    <div class="button-row spread">
+      <div class="stack-xs">
+        <h2>${escapeHtml(settings.display_name || 'My')}'s Garden</h2>
+        <p class="muted-text">Zone ${escapeHtml(settings.hardiness_zone || '—')} &bull; Frost window ${escapeHtml(settings.last_spring_frost_mmdd || '—')} to ${escapeHtml(settings.first_fall_frost_mmdd || '—')} &bull; ${escapeHtml(settings.unit_system)}</p>
+      </div>
+      <button type="button" class="btn btn-secondary btn-sm" data-action="open-yard-grid">Open 3" Yard Map</button>
     </div>
     <div class="stats-strip">${stats.map(([v, l]) => `<div class="stat-box"><div class="stat-value">${v}</div><div class="stat-label">${l}</div></div>`).join('')}</div>
     <div class="stack-sm">${cardsHtml}</div>
   </div>`;
 }
 
-/* ---------- Photo Viewer & Settings Modals ---------- */
-
 async function openPhotoModal(photoId, bedId) {
   const photo = listBedPhotos(bedId).find((p) => p.id === photoId);
   const rec = photo ? await getPhotoBlob(photo.local_blob_key) : null;
   if (!rec?.fullBlob) return showToast('Photo blob missing from local storage.');
-
   if (state.modalBlobUrl) URL.revokeObjectURL(state.modalBlobUrl);
   state.modalBlobUrl = URL.createObjectURL(rec.fullBlob);
   state.activeModalPhoto = photo;
-
   const kb = photo.byte_size ? `${Math.round(photo.byte_size / 1024)} KB` : '—';
   const dateStr = photo.captured_at ? new Date(photo.captured_at).toLocaleString() : '—';
   el('photo-modal-title').textContent = `${getBed(bedId)?.name || 'Bed'} Photo`;
@@ -361,6 +363,7 @@ function wireGlobalForms() {
     try {
       await importFullBackupJson(JSON.parse(await file.text()));
       closeModal('settings-modal');
+      bedGrid?.closeBedGrid();
       state.expandedBeds.clear();
       showToast('Backup restored successfully.');
       await routeAfterInit();
@@ -370,8 +373,6 @@ function wireGlobalForms() {
     }
   });
 }
-
-/* ---------- Action Registration & App Boot ---------- */
 
 function registerCoreActions() {
   const today = () => new Date().toISOString().slice(0, 10);
@@ -416,10 +417,18 @@ function registerCoreActions() {
       if (!confirm('Reset ALL local garden beds, settings, and photos? Export a backup first if needed.')) return;
       await resetAllLocalData();
       state.expandedBeds.clear();
+      bedGrid?.closeBedGrid();
       closeModal('settings-modal');
       showToast('All local data cleared.');
       renderSplash();
     }
+  });
+}
+
+function registerServiceWorker() {
+  if (!('serviceWorker' in navigator) || !location.protocol.startsWith('http')) return;
+  navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).catch((err) => {
+    console.warn('Service worker registration skipped:', err.message);
   });
 }
 
@@ -440,14 +449,27 @@ async function boot() {
     onDone: () => renderDashboard()
   });
   plantings = initPlantingsUI({
-    el, escapeHtml, renderOptions, showToast, registerActions, mountView,
-    onChanged: (goDashboard = false) => {
-      if (goDashboard || state.view === 'dashboard') renderDashboard();
+    el, escapeHtml, renderOptions, showToast, registerActions,
+    onChanged: (bedId) => {
+      bedGrid?.refreshIfOpen(bedId);
+      if (state.view === 'dashboard') renderDashboard();
     }
+  });
+  bedGrid = initBedGridUI({
+    el, escapeHtml, renderOptions, showToast, registerActions,
+    openAddPlantModal: (bedId, opts) => plantings.openAddPlantModal(bedId, opts),
+    openPlantDetailModal: (bedId, plantingId) => plantings.openPlantDetailModal(bedId, plantingId),
+    onBedChanged: () => { if (state.view === 'dashboard') renderDashboard(); }
+  });
+  yardGrid = initYardGridUI({
+    el, escapeHtml, mountView, showToast, registerActions,
+    openBedGrid: (bedId) => bedGrid.openBedGrid(bedId),
+    onBackToDashboard: () => renderDashboard()
   });
   registerCoreActions();
   initActionListener();
   wireGlobalForms();
+  registerServiceWorker();
   try {
     await initDatabase();
     await routeAfterInit();

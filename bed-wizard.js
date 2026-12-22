@@ -1,10 +1,10 @@
-// My Garden Tracking v0.1.1 — Bed Setup & Edit Wizard Module
-import { makeId, getBed, updateBed, listBedPhotos, addBedPhoto } from './db.js';
-import { compressImageFile, savePhotoBlob } from './media-store.js';
+// My Garden Tracking v0.2.1 — Bed Setup & Edit Wizard Module
+import { makeId, getBed, updateBed, listBedPhotos, addBedPhoto } from './db.js?v=0.2.1';
+import { compressImageFile, savePhotoBlob } from './media-store.js?v=0.2.1';
 import {
   BED_TYPES, KEYHOLE_PRESETS, numOrNull, isDiggingBedType,
   defaultShapeForBedType, labelForBedType, computeAreaSqFt, formatBedSizeLabel
-} from './bed-utils.js';
+} from './bed-utils.js?v=0.2.1';
 
 export const SHAPES = [
   ['rectangular', 'Rectangular / Box'], ['circular', 'Circular / Round'],
@@ -182,9 +182,7 @@ export function initBedWizard(ctx) {
     };
 
     const maybeSeedKeyhole = () => {
-      if (shapeSel.value === 'keyhole' && !el('kh-diam').value && !el('kh-len').value) {
-        applyKeyholePreset(khPresetSel.value);
-      }
+      if (shapeSel.value === 'keyhole' && !el('kh-diam').value && !el('kh-len').value) applyKeyholePreset(khPresetSel.value);
     };
 
     const syncFormUI = () => {

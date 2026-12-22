@@ -1,4 +1,4 @@
-// My Garden Tracking v0.2.0 (2B) — Declarative Botanical Catalog & Relationships (Zero DOM/DB)
+// My Garden Tracking v0.2.1 — Declarative Botanical Catalog & Relationships (Zero DOM/DB)
 
 export const CANONICAL_FAMILIES = [
   'Solanaceae', 'Brassicaceae', 'Cucurbitaceae', 'Fabaceae',
