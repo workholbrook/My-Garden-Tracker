@@ -1,43 +1,90 @@
-// My Garden Tracking v0.1.1 — Local SQLite Persistence, Migrations & Backups
+// My Garden Tracking v0.2.0 — Local SQLite Schema v2, Migrations, Plantings CRUD & Backups
 import {
-  saveSqliteSnapshot, loadSqliteSnapshot,
-  getAllPhotoBlobs, savePhotoBlob, clearAllMedia
+  saveSqliteSnapshot, loadSqliteSnapshot, getAllPhotoBlobs, savePhotoBlob, clearAllMedia
 } from './media-store.js';
-import { BED_TYPE_VALUES } from './bed-utils.js';
+import { BED_TYPES } from './bed-utils.js';
 
-export const APP_VERSION = '0.1.1';
-export const SCHEMA_VERSION = 1;
+export const APP_VERSION = '0.2.0';
+export const SCHEMA_VERSION = 2;
 
 const SQL_WASM_CDN = 'https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/';
-const DEFAULT_MIME = 'image/webp';
-const BED_TYPE_SQL_LIST = BED_TYPE_VALUES.map((v) => `'${v}'`).join(', ');
-const AUDIT_COLS = 'created_at TEXT NOT NULL, updated_at TEXT NOT NULL, deleted_at TEXT';
+const BED_TYPE_VALUES = BED_TYPES.map((t) => t.value);
+const BED_TYPE_CHECK_SQL = BED_TYPE_VALUES.map((v) => `'${v}'`).join(', ');
 
-const SETTINGS_COLS = [
-  'display_name', 'hardiness_zone', 'last_spring_frost_mmdd', 'first_fall_frost_mmdd', 'unit_system'
-];
+const GARDEN_BEDS_COLS_SQL = `
+  id TEXT PRIMARY KEY, name TEXT NOT NULL,
+  bed_type TEXT NOT NULL DEFAULT 'raised_bed' CHECK (bed_type IN (${BED_TYPE_CHECK_SQL})),
+  shape TEXT NOT NULL DEFAULT 'rectangular', keyhole_preset TEXT,
+  length_ft REAL, width_ft REAL, height_ft REAL, diameter_ft REAL,
+  compost_basket_diameter_ft REAL, volume_gal REAL, container_count INTEGER DEFAULT 1, area_sqft REAL,
+  sun_exposure TEXT, orientation TEXT,
+  has_outside_companions INTEGER NOT NULL DEFAULT 0, outside_companions_notes TEXT, soil_baseline_notes TEXT,
+  on_canvas INTEGER NOT NULL DEFAULT 0, x_in REAL, y_in REAL, rotation_deg REAL NOT NULL DEFAULT 0,
+  sort_order INTEGER NOT NULL DEFAULT 0, created_at TEXT NOT NULL, updated_at TEXT NOT NULL, deleted_at TEXT
+`;
 
-const BED_UPDATE_COLS = [
-  'name', 'bed_type', 'shape', 'keyhole_preset', 'length_ft', 'width_ft', 'height_ft',
-  'diameter_ft', 'compost_basket_diameter_ft', 'volume_gal', 'container_count', 'area_sqft',
-  'sun_exposure', 'orientation', 'has_outside_companions', 'outside_companions_notes',
-  'soil_baseline_notes'
-];
+const BASE_SCHEMA_SQL = `
+CREATE TABLE IF NOT EXISTS app_meta (key TEXT PRIMARY KEY, value TEXT);
+CREATE TABLE IF NOT EXISTS user_settings (
+  id INTEGER PRIMARY KEY CHECK (id = 1), display_name TEXT DEFAULT '', hardiness_zone TEXT DEFAULT '',
+  unit_system TEXT NOT NULL DEFAULT 'imperial', last_spring_frost_mmdd TEXT DEFAULT '',
+  first_fall_frost_mmdd TEXT DEFAULT '', updated_at TEXT
+);
+CREATE TABLE IF NOT EXISTS yard_layouts (
+  id INTEGER PRIMARY KEY CHECK (id = 1), yard_width_in REAL NOT NULL DEFAULT 480,
+  yard_height_in REAL NOT NULL DEFAULT 360, backdrop_blob_key TEXT, pixels_per_inch REAL, updated_at TEXT
+);
+CREATE TABLE IF NOT EXISTS garden_beds (${GARDEN_BEDS_COLS_SQL});
+CREATE TABLE IF NOT EXISTS bed_photos (
+  id TEXT PRIMARY KEY, bed_id TEXT NOT NULL REFERENCES garden_beds(id) ON DELETE CASCADE,
+  local_blob_key TEXT NOT NULL, photo_role TEXT NOT NULL DEFAULT 'setup', mime_type TEXT,
+  width_px INTEGER, height_px INTEGER, byte_size INTEGER, captured_at TEXT NOT NULL,
+  ai_status TEXT NOT NULL DEFAULT 'pending', deleted_at TEXT
+);
+CREATE TABLE IF NOT EXISTS bed_plantings (
+  id TEXT PRIMARY KEY, bed_id TEXT NOT NULL REFERENCES garden_beds(id) ON DELETE CASCADE,
+  plant_id TEXT NOT NULL, variety_name TEXT, quantity INTEGER NOT NULL DEFAULT 1,
+  planting_method TEXT NOT NULL DEFAULT 'transplant', spot_label TEXT, x_in REAL, y_in REAL,
+  status TEXT NOT NULL DEFAULT 'active', planted_at TEXT NOT NULL, ended_at TEXT,
+  notes TEXT, created_at TEXT NOT NULL, updated_at TEXT NOT NULL, deleted_at TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_bed_photos_bed ON bed_photos(bed_id);
+CREATE INDEX IF NOT EXISTS idx_bed_plantings_bed ON bed_plantings(bed_id);
+`;
 
-const GARDEN_BEDS_COLS = ['id', 'sort_order', ...BED_UPDATE_COLS, 'is_archived', 'created_at', 'updated_at', 'deleted_at'];
+const ADDITIVE_COLS = {
+  user_settings: [
+    ['unit_system', "TEXT NOT NULL DEFAULT 'imperial'"],
+    ['last_spring_frost_mmdd', "TEXT DEFAULT ''"],
+    ['first_fall_frost_mmdd', "TEXT DEFAULT ''"],
+    ['updated_at', 'TEXT']
+  ],
+  garden_beds: [
+    ['on_canvas', 'INTEGER NOT NULL DEFAULT 0'], ['x_in', 'REAL'],
+    ['y_in', 'REAL'], ['rotation_deg', 'REAL NOT NULL DEFAULT 0'], ['sort_order', 'INTEGER NOT NULL DEFAULT 0']
+  ],
+  bed_plantings: [
+    ['variety_name', 'TEXT'], ['planting_method', "TEXT NOT NULL DEFAULT 'transplant'"],
+    ['spot_label', 'TEXT'], ['x_in', 'REAL'], ['y_in', 'REAL'],
+    ['status', "TEXT NOT NULL DEFAULT 'active'"], ['ended_at', 'TEXT'], ['notes', 'TEXT'],
+    ['created_at', "TEXT NOT NULL DEFAULT ''"], ['updated_at', "TEXT NOT NULL DEFAULT ''"], ['deleted_at', 'TEXT']
+  ]
+};
 
 let SQL = null;
 let db = null;
 
-export function makeId() {
-  if (typeof crypto !== 'undefined' && crypto.randomUUID) return crypto.randomUUID();
-  return 'id-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
-}
-
 const nowIso = () => new Date().toISOString();
 
-function queryAll(sql, params = []) {
-  const stmt = db.prepare(sql);
+export function makeId() {
+  if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') return crypto.randomUUID();
+  return `id_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 10)}`;
+}
+
+/* ---------- Low-Level SQLite Helpers ---------- */
+
+function queryAll(targetDb, sql, params = []) {
+  const stmt = targetDb.prepare(sql);
   try {
     stmt.bind(params);
     const rows = [];
@@ -48,406 +95,351 @@ function queryAll(sql, params = []) {
   }
 }
 
-const queryOne = (sql, params = []) => queryAll(sql, params)[0] || null;
-const countRows = (table, whereSql) => queryOne(`SELECT COUNT(*) AS c FROM ${table} WHERE ${whereSql}`).c;
-const setMetaRow = (key, value) => db.run('INSERT OR REPLACE INTO app_meta (key, value) VALUES (?, ?)', [key, String(value)]);
+const queryOne = (targetDb, sql, params = []) => queryAll(targetDb, sql, params)[0] || null;
+const tableColumns = (targetDb, tbl) => new Set(queryAll(targetDb, `PRAGMA table_info(${tbl})`).map((r) => r.name));
+const persist = async () => { if (db) await saveSqliteSnapshot(db.export()); };
 
-function updateRow(table, id, columns, values, ts = nowIso()) {
-  const assignments = [...columns.map((c) => `${c} = ?`), 'updated_at = ?'].join(', ');
-  db.run(`UPDATE ${table} SET ${assignments} WHERE id = ?`, [...values, ts, id]);
-}
-
-function softDeleteWhere(table, column, id, ts) {
-  db.run(`UPDATE ${table} SET deleted_at = ?, updated_at = ? WHERE ${column} = ?`, [ts, ts, id]);
-}
-
-async function persistDb() {
-  await saveSqliteSnapshot(db.export());
-}
-
-export async function withTx(fn) {
-  db.run('BEGIN TRANSACTION;');
+async function withTx(fn) {
+  db.run('BEGIN TRANSACTION');
   try {
-    const result = fn();
-    db.run('COMMIT;');
-    await persistDb();
-    return result;
+    const res = fn();
+    db.run('COMMIT');
+    await persist();
+    return res;
   } catch (err) {
-    try { db.run('ROLLBACK;'); } catch (_) { /* already closed */ }
+    try { db.run('ROLLBACK'); } catch (_) { /* ignore */ }
     throw err;
   }
 }
 
-function gardenBedsTableSql(tableName = 'garden_beds') {
-  return `
-CREATE TABLE IF NOT EXISTS ${tableName} (
-  id                         TEXT PRIMARY KEY,
-  name                       TEXT NOT NULL,
-  sort_order                 INTEGER NOT NULL DEFAULT 0,
-  bed_type                   TEXT NOT NULL DEFAULT 'raised_bed' CHECK (bed_type IN (${BED_TYPE_SQL_LIST})),
-  shape                      TEXT NOT NULL DEFAULT 'rectangular' CHECK (shape IN ('rectangular', 'circular', 'keyhole', 'container', 'irregular')),
-  keyhole_preset             TEXT,
-  length_ft                  REAL,
-  width_ft                   REAL,
-  height_ft                  REAL,
-  diameter_ft                REAL,
-  compost_basket_diameter_ft REAL,
-  volume_gal                 REAL,
-  container_count            INTEGER DEFAULT 1,
-  area_sqft                  REAL,
-  sun_exposure               TEXT CHECK (sun_exposure IN ('full_sun', 'part_shade', 'full_shade')),
-  orientation                TEXT,
-  has_outside_companions     INTEGER NOT NULL DEFAULT 0 CHECK (has_outside_companions IN (0, 1)),
-  outside_companions_notes   TEXT,
-  soil_baseline_notes        TEXT,
-  is_archived                INTEGER NOT NULL DEFAULT 0 CHECK (is_archived IN (0, 1)),
-  ${AUDIT_COLS}
-);`;
-}
+/* ---------- Automatic Schema Migrations (v0.1.0 -> v0.1.1 -> v0.2.0) ---------- */
 
-const SCHEMA_V1_SQL = `
-PRAGMA foreign_keys = ON;
-
-CREATE TABLE IF NOT EXISTS app_meta (
-  key   TEXT PRIMARY KEY,
-  value TEXT NOT NULL
-);
-
-CREATE TABLE IF NOT EXISTS user_settings (
-  id                     TEXT PRIMARY KEY,
-  display_name           TEXT NOT NULL DEFAULT '',
-  hardiness_zone         TEXT NOT NULL DEFAULT '6a',
-  last_spring_frost_mmdd TEXT NOT NULL DEFAULT '05-05',
-  first_fall_frost_mmdd  TEXT NOT NULL DEFAULT '10-15',
-  unit_system            TEXT NOT NULL DEFAULT 'imperial' CHECK (unit_system IN ('imperial', 'metric')),
-  created_at             TEXT NOT NULL,
-  updated_at             TEXT NOT NULL
-);
-
-${gardenBedsTableSql('garden_beds')}
-
-CREATE TABLE IF NOT EXISTS bed_photos (
-  id              TEXT PRIMARY KEY,
-  bed_id          TEXT NOT NULL REFERENCES garden_beds(id) ON DELETE CASCADE,
-  planting_id     TEXT,
-  local_blob_key  TEXT NOT NULL,
-  cloud_url       TEXT,
-  mime_type       TEXT NOT NULL DEFAULT 'image/webp',
-  width_px        INTEGER,
-  height_px       INTEGER,
-  byte_size       INTEGER,
-  captured_at     TEXT NOT NULL,
-  photo_role      TEXT NOT NULL DEFAULT 'setup' CHECK (photo_role IN ('setup', 'progress', 'diagnostic', 'harvest')),
-  caption         TEXT,
-  ai_status       TEXT NOT NULL DEFAULT 'pending' CHECK (ai_status IN ('pending', 'queued', 'analyzed', 'skipped')),
-  ai_summary_json TEXT,
-  analyzed_at     TEXT,
-  ${AUDIT_COLS}
-);
-
--- Sprint 2 tables provisioned cleanly in schema v1
-CREATE TABLE IF NOT EXISTS plant_catalog (
-  id                    TEXT PRIMARY KEY,
-  common_name           TEXT NOT NULL,
-  short_label           TEXT NOT NULL,
-  scientific_name       TEXT,
-  botanical_family      TEXT NOT NULL,
-  plant_role            TEXT NOT NULL DEFAULT 'primary' CHECK (plant_role IN ('primary', 'companion', 'perennial_herb', 'cover_crop', 'yard_forage')),
-  days_to_culinary_min  INTEGER,
-  days_to_culinary_max  INTEGER,
-  days_to_seed_maturity INTEGER,
-  frost_tolerance       TEXT CHECK (frost_tolerance IN ('hardy', 'half_hardy', 'tender')),
-  sun_need              TEXT CHECK (sun_need IN ('full_sun', 'part_shade', 'full_shade')),
-  water_need            TEXT CHECK (water_need IN ('low', 'medium', 'high')),
-  is_multi_harvest      INTEGER NOT NULL DEFAULT 0 CHECK (is_multi_harvest IN (0, 1)),
-  is_custom             INTEGER NOT NULL DEFAULT 0 CHECK (is_custom IN (0, 1)),
-  notes                 TEXT,
-  ${AUDIT_COLS}
-);
-
-CREATE TABLE IF NOT EXISTS plant_relationships (
-  id                TEXT PRIMARY KEY,
-  plant_id_a        TEXT NOT NULL REFERENCES plant_catalog(id) ON DELETE CASCADE,
-  plant_id_b        TEXT NOT NULL REFERENCES plant_catalog(id) ON DELETE CASCADE,
-  relationship_type TEXT NOT NULL CHECK (relationship_type IN ('synergy', 'clash')),
-  reason            TEXT NOT NULL,
-  UNIQUE (plant_id_a, plant_id_b, relationship_type),
-  CHECK (plant_id_a <> plant_id_b)
-);
-
-CREATE TABLE IF NOT EXISTS bed_plantings (
-  id              TEXT PRIMARY KEY,
-  bed_id          TEXT NOT NULL REFERENCES garden_beds(id) ON DELETE CASCADE,
-  plant_id        TEXT NOT NULL REFERENCES plant_catalog(id) ON DELETE RESTRICT,
-  variety_name    TEXT,
-  quantity        INTEGER NOT NULL DEFAULT 1 CHECK (quantity >= 1),
-  planting_method TEXT NOT NULL DEFAULT 'transplant' CHECK (planting_method IN ('direct_sown', 'transplant', 'volunteer', 'overwintered')),
-  spot_label      TEXT,
-  planted_at      TEXT NOT NULL,
-  status          TEXT NOT NULL DEFAULT 'active' CHECK (status IN ('active', 'harvested_out', 'chop_and_drop', 'seed_saved', 'winter_killed', 'removed')),
-  ended_at        TEXT,
-  notes           TEXT,
-  ${AUDIT_COLS}
-);
-
-CREATE TABLE IF NOT EXISTS care_logs (
-  id           TEXT PRIMARY KEY,
-  bed_id       TEXT NOT NULL REFERENCES garden_beds(id) ON DELETE CASCADE,
-  planting_id  TEXT REFERENCES bed_plantings(id) ON DELETE SET NULL,
-  action_type  TEXT NOT NULL CHECK (action_type IN ('water', 'compost_bed', 'side_dress', 'biochar', 'wood_ash', 'mulch', 'chop_and_drop', 'weed', 'prune', 'pest_treatment', 'soil_test', 'other')),
-  action_date  TEXT NOT NULL,
-  amount_value REAL,
-  amount_unit  TEXT,
-  notes        TEXT,
-  ${AUDIT_COLS}
-);
-
-CREATE TABLE IF NOT EXISTS soil_readings (
-  id                  TEXT PRIMARY KEY,
-  bed_id              TEXT NOT NULL REFERENCES garden_beds(id) ON DELETE CASCADE,
-  care_log_id         TEXT REFERENCES care_logs(id) ON DELETE SET NULL,
-  recorded_at         TEXT NOT NULL,
-  ph                  REAL CHECK (ph BETWEEN 0.0 AND 14.0),
-  moisture_level      TEXT,
-  fertility_level     TEXT,
-  soil_temp_f         REAL,
-  light_level         TEXT,
-  clay_pct_estimate   REAL CHECK (clay_pct_estimate BETWEEN 0 AND 100),
-  organic_matter_note TEXT,
-  ${AUDIT_COLS}
-);
-
-CREATE TABLE IF NOT EXISTS harvest_logs (
-  id             TEXT PRIMARY KEY,
-  planting_id    TEXT NOT NULL REFERENCES bed_plantings(id) ON DELETE CASCADE,
-  bed_id         TEXT NOT NULL REFERENCES garden_beds(id) ON DELETE CASCADE,
-  harvest_date   TEXT NOT NULL,
-  quantity       REAL NOT NULL CHECK (quantity > 0),
-  unit           TEXT NOT NULL,
-  quality_rating INTEGER CHECK (quality_rating BETWEEN 1 AND 5),
-  saved_seeds    INTEGER NOT NULL DEFAULT 0 CHECK (saved_seeds IN (0, 1)),
-  notes          TEXT,
-  ${AUDIT_COLS}
-);
-
-CREATE INDEX IF NOT EXISTS idx_garden_beds_sort      ON garden_beds(sort_order, created_at);
-CREATE INDEX IF NOT EXISTS idx_bed_photos_bed_date   ON bed_photos(bed_id, captured_at DESC);
-CREATE INDEX IF NOT EXISTS idx_bed_plantings_bed     ON bed_plantings(bed_id, status);
-CREATE INDEX IF NOT EXISTS idx_care_logs_bed_date    ON care_logs(bed_id, action_date DESC);
-CREATE INDEX IF NOT EXISTS idx_harvest_logs_bed_date ON harvest_logs(bed_id, harvest_date DESC);
-`;
-
-async function upgradeGardenBedsCheckIfNeeded() {
-  const ddl = queryOne("SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'garden_beds'")?.sql || '';
-  if (BED_TYPE_VALUES.every((v) => ddl.includes(`'${v}'`))) return;
-
-  const colList = GARDEN_BEDS_COLS.join(', ');
-  db.run('PRAGMA foreign_keys = OFF;');
+function rebuildGardenBedsForWalipini(targetDb) {
+  const meta = queryOne(targetDb, "SELECT sql FROM sqlite_master WHERE type='table' AND name='garden_beds'");
+  if (!meta?.sql || meta.sql.includes("'walipini'")) return;
+  const existingCols = [...tableColumns(targetDb, 'garden_beds')];
+  targetDb.run('PRAGMA foreign_keys = OFF');
+  targetDb.run('BEGIN TRANSACTION');
   try {
-    await withTx(() => {
-      db.run('DROP TABLE IF EXISTS garden_beds_v011_new;');
-      db.run(gardenBedsTableSql('garden_beds_v011_new'));
-      db.run(`INSERT INTO garden_beds_v011_new (${colList}) SELECT ${colList} FROM garden_beds;`);
-      db.run('DROP TABLE garden_beds;');
-      db.run('ALTER TABLE garden_beds_v011_new RENAME TO garden_beds;');
-      db.run('CREATE INDEX IF NOT EXISTS idx_garden_beds_sort ON garden_beds(sort_order, created_at);');
-    });
+    targetDb.run(`CREATE TABLE garden_beds_v2 (${GARDEN_BEDS_COLS_SQL})`);
+    const targetCols = tableColumns(targetDb, 'garden_beds_v2');
+    const shared = existingCols.filter((c) => targetCols.has(c));
+    if (shared.length) {
+      const cols = shared.join(', ');
+      targetDb.run(`INSERT INTO garden_beds_v2 (${cols}) SELECT ${cols} FROM garden_beds`);
+    }
+    targetDb.run('DROP TABLE garden_beds');
+    targetDb.run('ALTER TABLE garden_beds_v2 RENAME TO garden_beds');
+    targetDb.run('COMMIT');
+  } catch (err) {
+    try { targetDb.run('ROLLBACK'); } catch (_) { /* ignore */ }
+    throw err;
   } finally {
-    db.run('PRAGMA foreign_keys = ON;');
+    targetDb.run('PRAGMA foreign_keys = ON');
   }
 }
 
-async function runMigrations() {
-  db.run('PRAGMA foreign_keys = ON;');
-  db.run(SCHEMA_V1_SQL);
-  await upgradeGardenBedsCheckIfNeeded();
-
-  if (!queryOne("SELECT value FROM app_meta WHERE key = 'schema_version'")) {
-    const ts = nowIso();
-    await withTx(() => {
-      setMetaRow('schema_version', SCHEMA_VERSION);
-      setMetaRow('splash_seen', '0');
-      setMetaRow('device_id', makeId());
-      db.run(
-        `INSERT INTO user_settings (id, display_name, hardiness_zone, last_spring_frost_mmdd, first_fall_frost_mmdd, unit_system, created_at, updated_at)
-         VALUES (?, '', '6a', '05-05', '10-15', 'imperial', ?, ?)`,
-        [makeId(), ts, ts]
-      );
-    });
+function runMigrations(targetDb) {
+  targetDb.run('PRAGMA foreign_keys = ON');
+  targetDb.run(BASE_SCHEMA_SQL);
+  rebuildGardenBedsForWalipini(targetDb);
+  for (const [table, defs] of Object.entries(ADDITIVE_COLS)) {
+    const cols = tableColumns(targetDb, table);
+    for (const [col, def] of defs) {
+      if (!cols.has(col)) targetDb.run(`ALTER TABLE ${table} ADD COLUMN ${col} ${def}`);
+    }
   }
+  const ts = nowIso();
+  targetDb.run("INSERT OR IGNORE INTO user_settings (id, display_name, unit_system, updated_at) VALUES (1, '', 'imperial', ?)", [ts]);
+  targetDb.run('INSERT OR IGNORE INTO yard_layouts (id, yard_width_in, yard_height_in, updated_at) VALUES (1, 480, 360, ?)', [ts]);
+  targetDb.run('INSERT OR REPLACE INTO app_meta (key, value) VALUES (?, ?)', ['schema_version', String(SCHEMA_VERSION)]);
+}
+
+/* ---------- Database Lifecycle ---------- */
+
+async function loadSqlJs() {
+  if (SQL) return SQL;
+  if (typeof window.initSqlJs !== 'function') throw new Error('sql.js loader unavailable.');
+  SQL = await window.initSqlJs({ locateFile: (file) => `${SQL_WASM_CDN}${file}` });
+  return SQL;
 }
 
 export async function initDatabase() {
-  if (!window.initSqlJs) throw new Error('sql.js failed to load. Check internet connection for initial CDN load.');
-  SQL = await window.initSqlJs({ locateFile: (file) => `${SQL_WASM_CDN}${file}` });
+  await loadSqlJs();
   const savedBytes = await loadSqliteSnapshot();
   db = savedBytes ? new SQL.Database(new Uint8Array(savedBytes)) : new SQL.Database();
-  await runMigrations();
+  runMigrations(db);
+  await persist();
+  return db;
 }
 
-export const getMeta = (key) => queryOne('SELECT value FROM app_meta WHERE key = ?', [key])?.value ?? null;
-export const setMeta = (key, value) => withTx(() => setMetaRow(key, value));
-export const getUserSettings = () => queryOne('SELECT * FROM user_settings LIMIT 1');
+/* ---------- App Meta, Settings & Yard Layout ---------- */
+
+export const getMeta = (key) => queryOne(db, 'SELECT value FROM app_meta WHERE key = ?', [key])?.value ?? null;
+export const setMeta = (key, val) => withTx(() => db.run('INSERT OR REPLACE INTO app_meta (key, value) VALUES (?, ?)', [key, String(val)]));
+
+export function getUserSettings() {
+  return queryOne(db, 'SELECT * FROM user_settings WHERE id = 1') || {
+    id: 1, display_name: '', hardiness_zone: '', unit_system: 'imperial',
+    last_spring_frost_mmdd: '', first_fall_frost_mmdd: ''
+  };
+}
 
 export async function saveUserSettings(patch) {
-  const current = getUserSettings();
-  const normalized = { ...patch, unit_system: patch.unit_system ?? patch.units };
-  const values = SETTINGS_COLS.map((c) => normalized[c] ?? current[c]);
-  await withTx(() => updateRow('user_settings', current.id, SETTINGS_COLS, values));
+  const cur = getUserSettings();
+  await withTx(() => db.run(
+    `UPDATE user_settings SET display_name = ?, hardiness_zone = ?, unit_system = ?,
+       last_spring_frost_mmdd = ?, first_fall_frost_mmdd = ?, updated_at = ? WHERE id = 1`,
+    [
+      patch.display_name ?? cur.display_name ?? '', patch.hardiness_zone ?? cur.hardiness_zone ?? '',
+      patch.unit_system || cur.unit_system || 'imperial',
+      patch.last_spring_frost_mmdd ?? cur.last_spring_frost_mmdd ?? '',
+      patch.first_fall_frost_mmdd ?? cur.first_fall_frost_mmdd ?? '', nowIso()
+    ]
+  ));
 }
+
+export function getYardLayout() {
+  return queryOne(db, 'SELECT * FROM yard_layouts WHERE id = 1') || {
+    id: 1, yard_width_in: 480, yard_height_in: 360, backdrop_blob_key: null, pixels_per_inch: null
+  };
+}
+
+export async function saveYardLayout(patch) {
+  const cur = getYardLayout();
+  await withTx(() => db.run(
+    `UPDATE yard_layouts SET yard_width_in = ?, yard_height_in = ?, backdrop_blob_key = ?,
+       pixels_per_inch = ?, updated_at = ? WHERE id = 1`,
+    [
+      patch.yard_width_in ?? cur.yard_width_in ?? 480, patch.yard_height_in ?? cur.yard_height_in ?? 360,
+      patch.backdrop_blob_key !== undefined ? patch.backdrop_blob_key : cur.backdrop_blob_key,
+      patch.pixels_per_inch !== undefined ? patch.pixels_per_inch : cur.pixels_per_inch, nowIso()
+    ]
+  ));
+}
+
+/* ---------- Garden Beds CRUD ---------- */
+
+const hydrateBed = (row) => (row ? {
+  ...row,
+  has_outside_companions: Boolean(row.has_outside_companions),
+  on_canvas: Boolean(row.on_canvas)
+} : null);
 
 export function listBeds() {
-  return queryAll(
-    `SELECT b.*,
-            (SELECT COUNT(*) FROM bed_photos p WHERE p.bed_id = b.id AND p.deleted_at IS NULL) AS photo_count,
-            (SELECT p.local_blob_key FROM bed_photos p WHERE p.bed_id = b.id AND p.deleted_at IS NULL ORDER BY p.captured_at DESC LIMIT 1) AS cover_blob_key
-     FROM garden_beds b
-     WHERE b.deleted_at IS NULL AND b.is_archived = 0
-     ORDER BY b.sort_order ASC, b.created_at ASC`
-  );
+  return queryAll(db, `
+    SELECT b.*,
+      (SELECT COUNT(*) FROM bed_photos p WHERE p.bed_id = b.id AND p.deleted_at IS NULL) AS photo_count,
+      (SELECT p.local_blob_key FROM bed_photos p WHERE p.bed_id = b.id AND p.deleted_at IS NULL ORDER BY p.captured_at DESC LIMIT 1) AS cover_blob_key
+    FROM garden_beds b WHERE b.deleted_at IS NULL ORDER BY b.sort_order ASC, b.created_at ASC
+  `).map(hydrateBed);
 }
 
-export const getBed = (id) => queryOne('SELECT * FROM garden_beds WHERE id = ? AND deleted_at IS NULL', [id]);
+export const getBed = (id) => hydrateBed(queryOne(db, 'SELECT * FROM garden_beds WHERE id = ? AND deleted_at IS NULL', [id]));
 
 export async function createBedsBatch(count) {
-  const existingCount = listBeds().length;
-  const createdIds = [];
+  const n = Math.min(50, Math.max(1, parseInt(count, 10) || 1));
+  const existing = queryOne(db, 'SELECT COUNT(*) AS c FROM garden_beds WHERE deleted_at IS NULL')?.c || 0;
+  const ids = [];
   const ts = nowIso();
   await withTx(() => {
-    for (let i = 0; i < count; i += 1) {
+    for (let i = 0; i < n; i += 1) {
       const id = makeId();
-      const order = existingCount + i + 1;
-      createdIds.push(id);
+      ids.push(id);
       db.run(
-        `INSERT INTO garden_beds (id, name, sort_order, bed_type, shape, container_count, has_outside_companions, created_at, updated_at)
-         VALUES (?, ?, ?, 'raised_bed', 'rectangular', 1, 0, ?, ?)`,
-        [id, `Bed ${order}`, order, ts, ts]
+        `INSERT INTO garden_beds (id, name, bed_type, shape, sort_order, created_at, updated_at)
+         VALUES (?, ?, 'raised_bed', 'rectangular', ?, ?, ?)`,
+        [id, `Garden Bed ${existing + i + 1}`, existing + i, ts, ts]
       );
     }
   });
-  return createdIds;
+  return ids;
 }
 
-export async function updateBed(id, data) {
-  const normalized = { ...data, container_count: data.container_count ?? 1, has_outside_companions: data.has_outside_companions ? 1 : 0 };
-  const values = BED_UPDATE_COLS.map((c) => normalized[c] ?? null);
-  await withTx(() => updateRow('garden_beds', id, BED_UPDATE_COLS, values));
+export async function updateBed(id, d) {
+  const safeType = BED_TYPE_VALUES.includes(d.bed_type) ? d.bed_type : 'raised_bed';
+  await withTx(() => db.run(
+    `UPDATE garden_beds SET name = ?, bed_type = ?, shape = ?, keyhole_preset = ?,
+       length_ft = ?, width_ft = ?, height_ft = ?, diameter_ft = ?,
+       compost_basket_diameter_ft = ?, volume_gal = ?, container_count = ?, area_sqft = ?,
+       sun_exposure = ?, orientation = ?, has_outside_companions = ?,
+       outside_companions_notes = ?, soil_baseline_notes = ?, updated_at = ?
+     WHERE id = ? AND deleted_at IS NULL`,
+    [
+      d.name || 'Garden Bed', safeType, d.shape || 'rectangular', d.keyhole_preset ?? null,
+      d.length_ft ?? null, d.width_ft ?? null, d.height_ft ?? null, d.diameter_ft ?? null,
+      d.compost_basket_diameter_ft ?? null, d.volume_gal ?? null, d.container_count ?? 1, d.area_sqft ?? null,
+      d.sun_exposure ?? null, d.orientation ?? null, d.has_outside_companions ? 1 : 0,
+      d.outside_companions_notes ?? null, d.soil_baseline_notes ?? null, nowIso(), id
+    ]
+  ));
+}
+
+export async function updateBedSpatial(id, patch) {
+  const cur = getBed(id);
+  if (!cur) return;
+  const pick = (k) => (patch[k] !== undefined ? patch[k] : cur[k]);
+  await withTx(() => db.run(
+    `UPDATE garden_beds SET on_canvas = ?, x_in = ?, y_in = ?, rotation_deg = ?,
+       length_ft = ?, width_ft = ?, diameter_ft = ?, area_sqft = ?, updated_at = ?
+     WHERE id = ? AND deleted_at IS NULL`,
+    [
+      pick('on_canvas') ? 1 : 0, pick('x_in'), pick('y_in'), pick('rotation_deg') ?? 0,
+      pick('length_ft'), pick('width_ft'), pick('diameter_ft'), pick('area_sqft'), nowIso(), id
+    ]
+  ));
 }
 
 export async function softDeleteBed(id) {
   const ts = nowIso();
   await withTx(() => {
-    softDeleteWhere('garden_beds', 'id', id, ts);
-    softDeleteWhere('bed_photos', 'bed_id', id, ts);
+    db.run('UPDATE garden_beds SET deleted_at = ?, updated_at = ? WHERE id = ?', [ts, ts, id]);
+    db.run('UPDATE bed_photos SET deleted_at = ? WHERE bed_id = ? AND deleted_at IS NULL', [ts, id]);
+    db.run('UPDATE bed_plantings SET deleted_at = ?, updated_at = ? WHERE bed_id = ? AND deleted_at IS NULL', [ts, ts, id]);
   });
 }
 
-export const listBedPhotos = (bedId) =>
-  queryAll('SELECT * FROM bed_photos WHERE bed_id = ? AND deleted_at IS NULL ORDER BY captured_at DESC', [bedId]);
+/* ---------- Bed Photos & Plantings CRUD ---------- */
 
-export async function addBedPhoto({
-  bedId, localBlobKey, mimeType = DEFAULT_MIME, widthPx, heightPx, byteSize, photoRole = 'setup', caption = ''
-}) {
+export const listBedPhotos = (bedId) =>
+  queryAll(db, 'SELECT * FROM bed_photos WHERE bed_id = ? AND deleted_at IS NULL ORDER BY captured_at DESC', [bedId]);
+
+export async function addBedPhoto({ bedId, localBlobKey, mimeType, widthPx, heightPx, byteSize, photoRole = 'setup' }) {
   const id = makeId();
-  const ts = nowIso();
-  await withTx(() => {
-    db.run(
-      `INSERT INTO bed_photos (id, bed_id, local_blob_key, mime_type, width_px, height_px, byte_size, captured_at, photo_role, caption, ai_status, created_at, updated_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'pending', ?, ?)`,
-      [id, bedId, localBlobKey, mimeType, widthPx, heightPx, byteSize, ts, photoRole, caption, ts, ts]
-    );
-  });
+  await withTx(() => db.run(
+    `INSERT INTO bed_photos (id, bed_id, local_blob_key, photo_role, mime_type, width_px, height_px, byte_size, captured_at, ai_status)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'pending')`,
+    [id, bedId, localBlobKey, photoRole, mimeType || 'image/webp', widthPx ?? null, heightPx ?? null, byteSize ?? null, nowIso()]
+  ));
   return id;
 }
 
-export const softDeleteBedPhoto = (photoId) => withTx(() => softDeleteWhere('bed_photos', 'id', photoId, nowIso()));
+export const softDeleteBedPhoto = (photoId) =>
+  withTx(() => db.run('UPDATE bed_photos SET deleted_at = ? WHERE id = ?', [nowIso(), photoId]));
+
+export const listBedPlantings = (bedId) =>
+  queryAll(db, 'SELECT * FROM bed_plantings WHERE bed_id = ? AND deleted_at IS NULL ORDER BY planted_at DESC, created_at DESC', [bedId]);
+
+export async function addBedPlanting(d) {
+  const id = d.id || makeId();
+  const ts = nowIso();
+  await withTx(() => db.run(
+    `INSERT INTO bed_plantings
+      (id, bed_id, plant_id, variety_name, quantity, planting_method, spot_label, x_in, y_in, status, planted_at, notes, created_at, updated_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+    [
+      id, d.bed_id, d.plant_id, d.variety_name ?? null, Math.max(1, parseInt(d.quantity, 10) || 1),
+      d.planting_method || 'transplant', d.spot_label ?? null, d.x_in ?? null, d.y_in ?? null,
+      d.status || 'active', d.planted_at || ts.slice(0, 10), d.notes ?? null, ts, ts
+    ]
+  ));
+  return id;
+}
+
+export async function updateBedPlanting(id, patch) {
+  const cur = queryOne(db, 'SELECT * FROM bed_plantings WHERE id = ? AND deleted_at IS NULL', [id]);
+  if (!cur) return;
+  const pick = (k) => (patch[k] !== undefined ? patch[k] : cur[k]);
+  const nextStatus = patch.status ?? cur.status ?? 'active';
+  const ts = nowIso();
+  const endedAt = nextStatus === 'active' ? null : (patch.ended_at ?? cur.ended_at ?? ts.slice(0, 10));
+  await withTx(() => db.run(
+    `UPDATE bed_plantings SET variety_name = ?, quantity = ?, planting_method = ?, spot_label = ?,
+       x_in = ?, y_in = ?, status = ?, planted_at = ?, ended_at = ?, notes = ?, updated_at = ?
+     WHERE id = ? AND deleted_at IS NULL`,
+    [
+      pick('variety_name'), Math.max(1, parseInt(pick('quantity'), 10) || 1),
+      pick('planting_method') || 'transplant', pick('spot_label'), pick('x_in'), pick('y_in'),
+      nextStatus, pick('planted_at'), endedAt, pick('notes'), ts, id
+    ]
+  ));
+}
+
+export async function softDeleteBedPlanting(id) {
+  const ts = nowIso();
+  await withTx(() => db.run('UPDATE bed_plantings SET deleted_at = ?, updated_at = ? WHERE id = ?', [ts, ts, id]));
+}
+
+/* ---------- Storage Stats, Backups & Reset ---------- */
 
 export function getStorageStats() {
   return {
-    bedCount: countRows('garden_beds', 'deleted_at IS NULL AND is_archived = 0'),
-    photoCount: countRows('bed_photos', 'deleted_at IS NULL'),
-    schemaVersion: SCHEMA_VERSION
+    schemaVersion: Number(getMeta('schema_version')) || SCHEMA_VERSION,
+    bedCount: queryOne(db, 'SELECT COUNT(*) AS c FROM garden_beds WHERE deleted_at IS NULL')?.c || 0,
+    photoCount: queryOne(db, 'SELECT COUNT(*) AS c FROM bed_photos WHERE deleted_at IS NULL')?.c || 0,
+    plantingCount: queryOne(db, 'SELECT COUNT(*) AS c FROM bed_plantings WHERE deleted_at IS NULL')?.c || 0
   };
 }
 
-/* ---------- Binary & Backup Helpers ---------- */
-
-function uint8ToBase64(bytes) {
-  let binary = '';
-  for (let i = 0; i < bytes.length; i += 0x8000) {
-    binary += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
-  }
-  return btoa(binary);
-}
-
-function base64ToUint8(b64) {
-  const binary = atob(b64);
-  const bytes = new Uint8Array(binary.length);
-  for (let i = 0; i < binary.length; i += 1) bytes[i] = binary.charCodeAt(i);
-  return bytes;
-}
-
-const blobToBase64 = async (blob) => uint8ToBase64(new Uint8Array(await blob.arrayBuffer()));
-const base64ToBlob = (b64, mimeType = DEFAULT_MIME) => new Blob([base64ToUint8(b64)], { type: mimeType });
-
 export const exportRawSqliteBytes = () => db.export();
 
+function bytesToBase64(bytes) {
+  let bin = '';
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  return btoa(bin);
+}
+
+function base64ToBytes(b64) {
+  const bin = atob(b64);
+  const out = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i += 1) out[i] = bin.charCodeAt(i);
+  return out;
+}
+
+const blobToBase64 = async (blob) => (blob ? bytesToBase64(new Uint8Array(await blob.arrayBuffer())) : null);
+
 export async function exportFullBackupJson() {
-  const photoRecords = await getAllPhotoBlobs();
+  const photoRecs = await getAllPhotoBlobs();
   const photos = [];
-  for (const item of photoRecords) {
+  for (const r of photoRecs) {
     photos.push({
-      key: item.key,
-      mimeType: item.mimeType || DEFAULT_MIME,
-      fullBase64: await blobToBase64(item.fullBlob),
-      thumbBase64: await blobToBase64(item.thumbBlob)
+      key: r.key, mimeType: r.mimeType || 'image/webp',
+      fullBase64: await blobToBase64(r.fullBlob), thumbBase64: await blobToBase64(r.thumbBlob)
     });
   }
   return {
-    app: 'My Garden Tracking',
-    appVersion: APP_VERSION,
-    schemaVersion: SCHEMA_VERSION,
-    exportedAt: nowIso(),
-    sqliteBase64: uint8ToBase64(db.export()),
-    photos
+    app: 'My Garden Tracking', version: APP_VERSION, schemaVersion: SCHEMA_VERSION,
+    exportedAt: nowIso(), sqliteBase64: bytesToBase64(db.export()), photos
   };
 }
 
 export async function importFullBackupJson(payload) {
-  if (!payload || typeof payload.sqliteBase64 !== 'string') throw new Error('Invalid backup file format.');
-
-  const restoredDb = new SQL.Database(base64ToUint8(payload.sqliteBase64));
-  let decodedPhotos = [];
+  if (!payload || typeof payload !== 'object' || typeof payload.sqliteBase64 !== 'string' || payload.sqliteBase64.length < 32) {
+    throw new Error('Invalid backup structure.');
+  }
+  await loadSqlJs();
+  const candidate = new SQL.Database(base64ToBytes(payload.sqliteBase64));
   try {
-    restoredDb.exec('SELECT key, value FROM app_meta LIMIT 1;');
-    if (Array.isArray(payload.photos)) {
-      decodedPhotos = payload.photos.map((p) => {
-        const mimeType = p.mimeType || DEFAULT_MIME;
+    const tables = new Set(queryAll(candidate, "SELECT name FROM sqlite_master WHERE type='table'").map((r) => r.name));
+    if (!tables.has('garden_beds') || !tables.has('user_settings')) throw new Error('Backup missing required tables.');
+    runMigrations(candidate);
+    const decodedPhotos = (Array.isArray(payload.photos) ? payload.photos : [])
+      .filter((p) => p?.key && p.fullBase64 && p.thumbBase64)
+      .map((p) => {
+        const mime = p.mimeType || 'image/webp';
         return {
-          key: p.key,
-          mimeType,
-          fullBlob: base64ToBlob(p.fullBase64, mimeType),
-          thumbBlob: base64ToBlob(p.thumbBase64, mimeType)
+          key: p.key, mimeType: mime,
+          fullBlob: new Blob([base64ToBytes(p.fullBase64)], { type: mime }),
+          thumbBlob: new Blob([base64ToBytes(p.thumbBase64)], { type: mime })
         };
       });
-    }
+    const migratedBytes = candidate.export();
+    if (db) db.close();
+    db = candidate;
+    await clearAllMedia();
+    for (const p of decodedPhotos) await savePhotoBlob(p.key, p);
+    await saveSqliteSnapshot(migratedBytes);
   } catch (err) {
-    restoredDb.close();
+    if (candidate !== db) candidate.close();
     throw err;
   }
-
-  await clearAllMedia();
-  db.close();
-  db = restoredDb;
-  await runMigrations();
-  await persistDb();
-
-  for (const photo of decodedPhotos) await savePhotoBlob(photo.key, photo);
 }
 
 export async function resetAllLocalData() {
+  if (db) db.close();
   await clearAllMedia();
-  db.close();
+  await loadSqlJs();
   db = new SQL.Database();
-  await runMigrations();
+  runMigrations(db);
+  await persist();
 }
