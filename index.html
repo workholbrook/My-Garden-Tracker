@@ -8,14 +8,14 @@
     content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://cdnjs.cloudflare.com; script-src-attr 'none'; style-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://cdnjs.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self';"
   />
   <title>My Garden Tracking</title>
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./styles.css?v=0.2.0" />
 </head>
 <body>
   <div id="app-shell">
     <header id="top-bar" class="top-bar hidden">
       <div class="brand-group">
         <span class="brand-title">My Garden Tracking</span>
-        <span class="version-pill" id="version-badge">v0.1.1</span>
+        <span class="version-pill" id="version-badge">v0.2.0</span>
       </div>
       <div class="top-actions">
         <button type="button" id="btn-add-bed-top" data-action="add-bed" class="btn btn-primary btn-sm hidden">+ Add Bed</button>
@@ -44,6 +44,17 @@
       <div class="modal-footer">
         <button type="button" data-action="delete-photo-modal" class="btn btn-danger btn-sm">Delete Photo</button>
       </div>
+    </div>
+  </div>
+
+  <!-- Plant Placement & Detail Modal -->
+  <div id="plant-modal" data-backdrop-close="plant-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="plant-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="plant-modal-title">Plant Details</h3>
+        <button type="button" data-action="close-modal" data-modal="plant-modal" class="btn btn-ghost btn-sm">Close</button>
+      </div>
+      <div id="plant-modal-body"></div>
     </div>
   </div>
 
@@ -118,6 +129,6 @@
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/sql-wasm.js"></script>
-  <script type="module" src="./app.js"></script>
+  <script type="module" src="./app.js?v=0.2.0"></script>
 </body>
 </html>

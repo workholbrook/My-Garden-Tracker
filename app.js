@@ -1,4 +1,4 @@
-// My Garden Tracking v0.1.1 — Thin View Router, Shared Action Bus (ADR-09) & Dashboard
+// My Garden Tracking v0.2.0 — Thin View Router, Shared Action Bus (ADR-09) & Dashboard
 import {
   APP_VERSION, initDatabase, getMeta, setMeta,
   getUserSettings, saveUserSettings, listBeds, getBed,
@@ -9,6 +9,7 @@ import {
 import { getPhotoBlob, deletePhotoBlob } from './media-store.js';
 import { isDiggingBedType, labelForBedType, formatBedSizeLabel } from './bed-utils.js';
 import { initBedWizard } from './bed-wizard.js';
+import { initPlantingsUI } from './plantings-ui.js';
 
 const UNIT_OPTIONS = [
   { value: 'imperial', label: 'Imperial (ft / gal)' },
@@ -35,6 +36,7 @@ const state = {
 const actionHandlers = new Map();
 const el = (id) => document.getElementById(id);
 let wizard = null;
+let plantings = null;
 
 /* ---------- Shared Delegated Action Bus (ADR-09) ---------- */
 
@@ -54,6 +56,7 @@ export function initActionListener() {
   document.addEventListener('keydown', (event) => {
     if (event.key !== 'Escape') return;
     closeModal('photo-modal');
+    closeModal('plant-modal');
     closeModal('settings-modal');
   });
 }
@@ -160,14 +163,14 @@ async function saveProfileFromForm(form, blankMsg) {
 function renderSplash() {
   const steps = [
     ['Private & Local by Default', 'Everything saves to SQLite + IndexedDB on your device—no account or forced location required.'],
-    ['Real Bed Shapes & Photos', 'Track raised beds, keyholes, cold frames, sunken walipinis, grow bags, and EXIF-stripped yard photos.'],
+    ['Real Bed Shapes & Plant Grid', 'Map raised beds, keyholes, cold frames, walipinis, grow bags, and cell-level plant layouts offline.'],
     ['Portable Backups', 'Export a full .json archive or raw SQLite .db anytime from Settings.']
   ];
   mountView('splash', `<section class="card stack-lg">
     <div class="stack-sm">
       <span class="version-pill">Local-First &bull; v${escapeHtml(APP_VERSION)}</span>
       <h1 class="splash-title">My Garden Tracking</h1>
-      <p class="muted-text">Map your real-world garden beds, track photos and dimensions offline, and keep full ownership of your soil and planting records.</p>
+      <p class="muted-text">Map your real-world garden beds, track plantings and photos offline, and keep full ownership of your soil and garden records.</p>
     </div>
     <div class="intro-steps">${steps.map(([t, d], i) => `<div class="intro-step"><span class="step-num">${i + 1}</span><div><strong>${t}</strong><p class="muted-text">${d}</p></div></div>`).join('')}</div>
     <button type="button" data-action="finish-splash" class="btn btn-primary btn-block">Get Started</button>
@@ -232,6 +235,7 @@ async function renderDashboard() {
   const settings = getUserSettings();
   const beds = listBeds();
   const photosByBed = new Map(beds.map((b) => [b.id, state.expandedBeds.has(b.id) ? listBedPhotos(b.id) : []]));
+  const activePlantsByBed = new Map(beds.map((b) => [b.id, plantings.getActivePlantings(b.id)]));
   mountView('dashboard', '', { showBar: true, showAddBed: true });
 
   const thumbMap = await loadThumbMap([
@@ -240,27 +244,35 @@ async function renderDashboard() {
   ]);
 
   const totalArea = beds.reduce((sum, b) => sum + (Number(b.area_sqft) || 0), 0);
+  const totalPlantings = [...activePlantsByBed.values()].reduce((sum, list) => sum + list.length, 0);
   const stats = [
     [beds.length, 'Active Beds'],
     [totalArea ? `~${+totalArea.toFixed(1)}` : '—', 'Total Sq Ft'],
-    [beds.reduce((sum, b) => sum + (Number(b.photo_count) || 0), 0), 'Saved Photos'],
-    [beds.filter((b) => b.has_outside_companions).length, 'Companion Zones']
+    [totalPlantings, 'Active Plantings'],
+    [beds.reduce((sum, b) => sum + (Number(b.photo_count) || 0), 0), 'Saved Photos']
   ];
 
   const cardsHtml = beds.length ? beds.map((b) => {
     const expanded = state.expandedBeds.has(b.id);
+    const activeCount = activePlantsByBed.get(b.id)?.length || 0;
     const cover = thumbMap.get(b.cover_blob_key);
     const thumb = cover ? `<img class="bed-thumb" src="${cover}" alt="${escapeHtml(b.name)}" />` : '<div class="bed-thumb">No pic</div>';
+    const plantPillsHtml = expanded ? plantings.renderBedPlantPills(b.id) : '';
     const body = expanded ? `<div class="bed-body">
       ${renderDig811Notice(b.bed_type)}
       <div class="pill-row">
         ${b.sun_exposure ? `<span class="pill">Sun: ${escapeHtml(b.sun_exposure.replace('_', ' '))}</span>` : ''}
         ${b.orientation ? `<span class="pill">Facing: ${escapeHtml(b.orientation)}</span>` : ''}
       </div>
+      <div class="stack-sm">
+        <strong>Active Plantings (${activeCount})</strong>
+        ${plantPillsHtml || '<p class="small-note">No plants placed yet. Open the bed grid to plant by cell.</p>'}
+      </div>
       ${b.has_outside_companions && b.outside_companions_notes ? `<div class="callout-box"><strong>Outside Companions:</strong> ${escapeHtml(b.outside_companions_notes)}</div>` : ''}
       ${b.soil_baseline_notes ? `<p class="muted-text"><strong>Soil Notes:</strong> ${escapeHtml(b.soil_baseline_notes)}</p>` : ''}
       <div class="stack-sm"><strong>Photos (${b.photo_count})</strong>${renderPhotoStrip(photosByBed.get(b.id), thumbMap)}</div>
       <div class="button-row">
+        <button type="button" class="btn btn-primary btn-sm" data-action="open-bed-grid" data-bed-id="${escapeHtml(b.id)}">Open Bed Grid</button>
         <button type="button" class="btn btn-secondary btn-sm" data-action="edit-bed" data-bed-id="${escapeHtml(b.id)}">Edit Bed</button>
         <button type="button" class="btn btn-danger btn-sm" data-action="delete-bed" data-bed-id="${escapeHtml(b.id)}">Delete</button>
       </div>
@@ -275,6 +287,7 @@ async function renderDashboard() {
             <span class="pill">${escapeHtml(labelForBedType(b.bed_type))}</span>
             <span class="pill">${escapeHtml(formatBedSizeLabel(b))}</span>
             ${b.area_sqft ? `<span class="pill pill-green">~${escapeHtml(b.area_sqft)} sq ft</span>` : ''}
+            ${activeCount ? `<span class="pill pill-green">${activeCount} plant${activeCount === 1 ? '' : 's'}</span>` : ''}
             ${b.has_outside_companions ? '<span class="pill pill-companion">Outside Companions</span>' : ''}
           </div>
         </div>
@@ -328,7 +341,7 @@ function openSettingsModal() {
   const s = getUserSettings();
   const stats = getStorageStats();
   for (const [id, col, fallback] of SETTINGS_INPUT_MAP) el(id).value = s[col] || fallback;
-  el('storage-summary-text').textContent = `SQLite schema v${stats.schemaVersion} • ${stats.bedCount} beds • ${stats.photoCount} photos stored locally.`;
+  el('storage-summary-text').textContent = `SQLite schema v${stats.schemaVersion} • ${stats.bedCount} beds • ${stats.plantingCount} plantings • ${stats.photoCount} photos stored locally.`;
   el('settings-modal').classList.remove('hidden');
 }
 
@@ -425,6 +438,12 @@ async function boot() {
     registerActions,
     onBedSaved: (bedId) => state.expandedBeds.add(bedId),
     onDone: () => renderDashboard()
+  });
+  plantings = initPlantingsUI({
+    el, escapeHtml, renderOptions, showToast, registerActions, mountView,
+    onChanged: (goDashboard = false) => {
+      if (goDashboard || state.view === 'dashboard') renderDashboard();
+    }
   });
   registerCoreActions();
   initActionListener();
