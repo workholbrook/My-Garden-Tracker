@@ -1,4 +1,4 @@
-// My Garden Tracking v0.1.1 — IndexedDB Storage & Client-Side EXIF-Stripping Compression (ARCH-01)
+// My Garden Tracking v0.2.1 — IndexedDB Storage & Client-Side EXIF-Stripping Compression (ARCH-01)
 
 const IDB_NAME = 'my_garden_tracking_media_v1';
 const IDB_VERSION = 1;
@@ -50,8 +50,6 @@ function openMediaDb() {
   return dbPromise;
 }
 
-/* ---------- Shared IndexedDB Transaction Runner (Rule of Three) ---------- */
-
 async function runTx(stores, mode, label, executor) {
   const idb = await openMediaDb();
   return withTimeout(
@@ -59,11 +57,9 @@ async function runTx(stores, mode, label, executor) {
       const tx = idb.transaction(stores, mode);
       let reqResult;
       const fail = (err) => reject(err || new Error(`IndexedDB error during ${label}`));
-
       tx.oncomplete = () => resolve(reqResult);
       tx.onerror = () => fail(tx.error);
       tx.onabort = () => fail(tx.error || new Error(`IndexedDB transaction aborted during ${label}`));
-
       try {
         const req = executor(tx);
         if (req && 'onsuccess' in req) {
@@ -92,11 +88,7 @@ export const loadSqliteSnapshot = async () =>
 export const savePhotoBlob = (key, { fullBlob, thumbBlob, mimeType }) =>
   runTx(STORE_PHOTOS, 'readwrite', 'savePhotoBlob', (tx) => {
     tx.objectStore(STORE_PHOTOS).put({
-      key,
-      fullBlob,
-      thumbBlob,
-      mimeType: mimeType || 'image/webp',
-      createdAt: new Date().toISOString()
+      key, fullBlob, thumbBlob, mimeType: mimeType || 'image/webp', createdAt: new Date().toISOString()
     });
   });
 
@@ -121,8 +113,6 @@ export const clearAllMedia = () =>
     tx.objectStore(STORE_PHOTOS).clear();
   });
 
-/* ---------- Canvas Decode/Re-Encode Image Sanitizer (ARCH-01) ---------- */
-
 function loadImageFromFile(file) {
   return new Promise((resolve, reject) => {
     const url = URL.createObjectURL(file);
@@ -133,28 +123,22 @@ function loadImageFromFile(file) {
   });
 }
 
-function encodeCanvas(canvas, mimeType, quality) {
-  return new Promise((resolve) => canvas.toBlob((blob) => resolve(blob), mimeType, quality));
-}
+const encodeCanvas = (canvas, mimeType, quality) =>
+  new Promise((resolve) => canvas.toBlob((blob) => resolve(blob), mimeType, quality));
 
 async function renderResizedBlob(img, { maxDim, quality }) {
   const ratio = Math.min(1, maxDim / Math.max(img.naturalWidth || 1, img.naturalHeight || 1));
   const width = Math.max(1, Math.round((img.naturalWidth || 1) * ratio));
   const height = Math.max(1, Math.round((img.naturalHeight || 1) * ratio));
-
   const canvas = document.createElement('canvas');
   canvas.width = width;
   canvas.height = height;
-
   try {
     const ctx = canvas.getContext('2d');
     if (!ctx) throw new Error('Canvas 2D context unavailable');
     ctx.drawImage(img, 0, 0, width, height);
-
     const webp = await encodeCanvas(canvas, 'image/webp', quality);
-    if (webp && webp.type === 'image/webp') {
-      return { blob: webp, width, height, mimeType: 'image/webp' };
-    }
+    if (webp && webp.type === 'image/webp') return { blob: webp, width, height, mimeType: 'image/webp' };
     const jpeg = await encodeCanvas(canvas, 'image/jpeg', quality);
     if (!jpeg) throw new Error('Image compression failed');
     return { blob: jpeg, width, height, mimeType: 'image/jpeg' };
@@ -164,21 +148,12 @@ async function renderResizedBlob(img, { maxDim, quality }) {
   }
 }
 
-/**
- * Decodes and re-encodes camera/gallery photos through <canvas> to strip
- * EXIF/XMP/IPTC/GPS metadata and embedded thumbnails (ARCH-01), producing
- * a 1600px full copy and a 320px dashboard thumbnail.
- */
 export async function compressImageFile(file) {
   const img = await loadImageFromFile(file);
   const full = await renderResizedBlob(img, PHOTO_PRESETS.full);
   const thumb = await renderResizedBlob(img, PHOTO_PRESETS.thumb);
   return {
-    fullBlob: full.blob,
-    thumbBlob: thumb.blob,
-    width: full.width,
-    height: full.height,
-    byteSize: full.blob.size,
-    mimeType: full.mimeType
+    fullBlob: full.blob, thumbBlob: thumb.blob,
+    width: full.width, height: full.height, byteSize: full.blob.size, mimeType: full.mimeType
   };
 }

@@ -1,0 +1,258 @@
+/* My Garden Tracking v0.2.1 — Dual-Res 2D Grid & Full-Screen Bed Overlay (CSP-Safe) */
+
+.yard-shell { padding: 16px; }
+
+.yard-toolbar { gap: 8px; }
+
+.segmented-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.yard-tray,
+.yard-sel-bar,
+.bed-row-bar {
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+}
+
+.yard-sel-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-left: 4px solid var(--primary);
+}
+
+.bed-row-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.bed-row-bar select { width: auto; min-width: 170px; flex: 1; }
+
+.yard-bounds-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.yard-bounds-bar input[type="number"] {
+  width: 84px;
+  text-align: center;
+}
+
+/* Procedural SVG Stage */
+.svg-stage-frame {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: #e9efe2;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.svg-stage-frame.clean-preview {
+  background: #f5f8f1;
+  border-color: transparent;
+}
+
+.grid-svg {
+  display: block;
+  width: 100%;
+  height: clamp(300px, 56vh, 520px);
+  touch-action: none;
+  cursor: grab;
+}
+.grid-svg:active { cursor: grabbing; }
+
+.bed-overlay-stage .grid-svg {
+  height: clamp(320px, 54vh, 560px);
+  cursor: crosshair;
+}
+
+/* Grid Lines (vector-effect keeps strokes razor-sharp at any zoom) */
+.grid-line-micro {
+  stroke: rgba(45, 90, 39, 0.14);
+  stroke-width: 0.6;
+  vector-effect: non-scaling-stroke;
+}
+.grid-line-minor {
+  stroke: rgba(45, 90, 39, 0.16);
+  stroke-width: 0.7;
+  vector-effect: non-scaling-stroke;
+}
+.grid-line-mid {
+  stroke: rgba(45, 90, 39, 0.34);
+  stroke-width: 1.1;
+  vector-effect: non-scaling-stroke;
+}
+.grid-line-major {
+  stroke: rgba(28, 36, 25, 0.52);
+  stroke-width: 1.6;
+  vector-effect: non-scaling-stroke;
+}
+
+/* Yard Elements (3-Inch View) */
+.yard-ground { fill: #f6f9f2; }
+.yard-grid-overlay,
+.bed-grid-overlay { pointer-events: none; }
+.yard-border {
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.yard-bed-group { cursor: pointer; }
+.yard-bed-fill {
+  fill: #d8c3a5;
+  stroke: #6f4e2e;
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+.yard-bed-group.is-selected .yard-bed-fill {
+  fill: #e3ecd9;
+  stroke: var(--primary);
+  stroke-width: 2.5;
+}
+.yard-cutout-fill {
+  fill: #f6f9f2;
+  stroke: #6f4e2e;
+  stroke-width: 1.4;
+  stroke-dasharray: 4 3;
+  vector-effect: non-scaling-stroke;
+}
+.yard-bed-label {
+  fill: var(--text);
+  font-size: 11px;
+  font-weight: 700;
+  pointer-events: none;
+}
+.yard-bed-sub {
+  fill: var(--text-muted);
+  font-size: 9px;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.yard-sel-frame {
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 1.6;
+  stroke-dasharray: 6 4;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+.yard-handle-stem {
+  stroke: var(--primary);
+  stroke-width: 1.8;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+.yard-handle { cursor: pointer; }
+.hit-target { fill: transparent; }
+.handle-dot {
+  stroke: #ffffff;
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+.handle-rotate { fill: var(--accent); }
+.handle-resize { fill: var(--primary); }
+
+/* Full-Screen 0.5-Inch Bed Grid Overlay Modal (Layer 2 under #plant-modal) */
+.overlay-backdrop {
+  z-index: 40;
+  padding: 10px;
+}
+.modal-layer-top { z-index: 55; }
+.toast { z-index: 65; }
+
+.overlay-sheet {
+  width: 100%;
+  max-width: 920px;
+  max-height: 96vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 0 12px 32px rgba(20, 26, 18, 0.28);
+  overflow: hidden;
+}
+.overlay-header {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+.overlay-body {
+  padding: 14px 16px 18px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+/* Bed Interior Shapes & Scaled Plant Footprints (0.5-Inch View) */
+.bed-ring-zone {
+  fill: rgba(140, 90, 43, 0.08);
+  stroke: var(--accent);
+  stroke-width: 1.6;
+  stroke-dasharray: 6 4;
+  vector-effect: non-scaling-stroke;
+}
+.bed-soil-fill {
+  fill: #e7ddcc;
+  stroke: none;
+}
+.bed-outline-stroke {
+  fill: none;
+  stroke: #5c4024;
+  stroke-width: 2.6;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+.bed-cutout-mask {
+  fill: #eef2e8;
+  stroke: #a62b2b;
+  stroke-width: 1.8;
+  stroke-dasharray: 5 3;
+  vector-effect: non-scaling-stroke;
+}
+
+.plant-node { cursor: pointer; }
+.plant-footprint {
+  fill: rgba(45, 90, 39, 0.24);
+  stroke: var(--primary);
+  stroke-width: 1.6;
+  vector-effect: non-scaling-stroke;
+}
+.plant-node:hover .plant-footprint {
+  fill: rgba(45, 90, 39, 0.40);
+  stroke-width: 2.2;
+}
+.plant-center { fill: var(--primary); }
+.plant-label {
+  fill: var(--text);
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.row-guide-line {
+  stroke: var(--accent);
+  stroke-width: 2;
+  stroke-dasharray: 5 4;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+.row-preview-dot {
+  fill: rgba(140, 90, 43, 0.24);
+  stroke: var(--accent);
+  stroke-width: 1.4;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}

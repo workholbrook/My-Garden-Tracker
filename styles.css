@@ -1,4 +1,4 @@
-/* My Garden Tracking v0.2.0 — Mobile-First Outdoor Styles (WCAG 2.2 AA, >=48px targets) */
+/* My Garden Tracking v0.2.1 — Mobile-First Outdoor Styles (WCAG 2.2 AA, >=48px targets) */
 
 :root {
   --bg: #f4f6f1;
@@ -378,82 +378,9 @@ progress.progress-track::-moz-progress-bar { background: var(--primary); border-
   font-weight: 500;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
 }
-/* Zoomed Bed Grid & Interactive Plant Pills (v0.2.0, CSP-safe, >=48px targets) */
-.bed-grid-wrap {
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-  padding: 4px 2px 8px;
-}
-.bed-grid {
-  display: grid;
-  gap: 6px;
-}
-.bed-grid[data-cols="1"] { grid-template-columns: repeat(1, minmax(64px, 1fr)); }
-.bed-grid[data-cols="2"] { grid-template-columns: repeat(2, minmax(64px, 1fr)); }
-.bed-grid[data-cols="3"] { grid-template-columns: repeat(3, minmax(64px, 1fr)); }
-.bed-grid[data-cols="4"] { grid-template-columns: repeat(4, minmax(64px, 1fr)); }
-.bed-grid[data-cols="5"] { grid-template-columns: repeat(5, minmax(60px, 1fr)); }
-.bed-grid[data-cols="6"] { grid-template-columns: repeat(6, minmax(60px, 1fr)); }
-.bed-grid[data-cols="7"] { grid-template-columns: repeat(7, minmax(58px, 1fr)); }
-.bed-grid[data-cols="8"] { grid-template-columns: repeat(8, minmax(58px, 1fr)); }
-.bed-grid[data-cols="9"] { grid-template-columns: repeat(9, minmax(58px, 1fr)); }
-.bed-grid[data-cols="10"] { grid-template-columns: repeat(10, minmax(58px, 1fr)); }
-.bed-grid[data-cols="11"] { grid-template-columns: repeat(11, minmax(58px, 1fr)); }
-.bed-grid[data-cols="12"] { grid-template-columns: repeat(12, minmax(58px, 1fr)); }
 
-.grid-cell {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 2px;
-  min-height: 62px;
-  min-width: var(--touch-min);
-  padding: 8px 4px 6px;
-  border-radius: var(--radius-sm);
-  border: 1.5px dashed var(--border);
-  background: var(--surface-alt);
-  color: var(--text);
-  font: inherit;
-  text-align: center;
-  cursor: pointer;
-}
-.grid-cell.empty:hover {
-  border-color: var(--primary);
-  background: var(--badge-bg);
-}
-.grid-cell.occupied {
-  border-style: solid;
-  border-color: var(--primary);
-  background: var(--badge-bg);
-}
-.cell-coord {
-  position: absolute;
-  top: 3px;
-  left: 5px;
-  font-size: 0.65rem;
-  font-weight: 700;
-  color: var(--text-muted);
-}
-.cell-crop {
-  margin-top: 8px;
-  font-size: 0.82rem;
-  font-weight: 700;
-  color: var(--primary);
-  line-height: 1.15;
-  word-break: break-word;
-}
-.cell-meta {
-  font-size: 0.68rem;
-  color: var(--text-muted);
-}
-.cell-plus {
-  margin-top: 6px;
-  font-size: 1.15rem;
-  font-weight: 700;
-  color: var(--text-muted);
-}
+.stack-xs { display: flex; flex-direction: column; gap: 4px; }
+
 .pill-btn {
   display: inline-flex;
   align-items: center;

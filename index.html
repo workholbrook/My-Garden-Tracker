@@ -5,19 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta
     http-equiv="Content-Security-Policy"
-    content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://cdnjs.cloudflare.com; script-src-attr 'none'; style-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://cdnjs.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self';"
+    content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://cdnjs.cloudflare.com; script-src-attr 'none'; style-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://cdnjs.cloudflare.com; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';"
   />
   <title>My Garden Tracking</title>
-  <link rel="stylesheet" href="./styles.css?v=0.2.0" />
+  <link rel="stylesheet" href="./styles.css?v=0.2.1" />
+  <link rel="stylesheet" href="./grid.css?v=0.2.1" />
 </head>
 <body>
   <div id="app-shell">
     <header id="top-bar" class="top-bar hidden">
       <div class="brand-group">
         <span class="brand-title">My Garden Tracking</span>
-        <span class="version-pill" id="version-badge">v0.2.0</span>
+        <span class="version-pill" id="version-badge">v0.2.1</span>
       </div>
       <div class="top-actions">
+        <button type="button" id="btn-yard-map-top" data-action="open-yard-grid" class="btn btn-secondary btn-sm hidden">Yard Map</button>
         <button type="button" id="btn-add-bed-top" data-action="add-bed" class="btn btn-primary btn-sm hidden">+ Add Bed</button>
         <button type="button" data-action="open-settings" class="btn btn-ghost btn-sm" aria-label="Settings and Backup">Settings</button>
       </div>
@@ -28,6 +30,20 @@
         <p>Loading your local garden database...</p>
       </div>
     </main>
+  </div>
+
+  <!-- Zoomed 0.5-Inch Bed Grid Full-Screen Overlay (Opens Over Main Yard Grid / Dashboard) -->
+  <div id="bed-grid-modal" data-backdrop-close="bed-grid-modal" class="modal-backdrop overlay-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="bed-grid-modal-title">
+    <div class="overlay-sheet">
+      <div class="modal-header overlay-header">
+        <div>
+          <h3 id="bed-grid-modal-title">Garden Bed Grid</h3>
+          <p id="bed-grid-modal-sub" class="muted-text"></p>
+        </div>
+        <button type="button" data-action="close-bed-grid" class="btn btn-secondary btn-sm">Back</button>
+      </div>
+      <div id="bed-grid-modal-body" class="overlay-body stack-md"></div>
+    </div>
   </div>
 
   <!-- Full-Size Photo Viewer Modal -->
@@ -47,8 +63,8 @@
     </div>
   </div>
 
-  <!-- Plant Placement & Detail Modal -->
-  <div id="plant-modal" data-backdrop-close="plant-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="plant-modal-title">
+  <!-- Plant Placement & Detail Modal (Layers cleanly above #bed-grid-modal) -->
+  <div id="plant-modal" data-backdrop-close="plant-modal" class="modal-backdrop modal-layer-top hidden" role="dialog" aria-modal="true" aria-labelledby="plant-modal-title">
     <div class="modal-card">
       <div class="modal-header">
         <h3 id="plant-modal-title">Plant Details</h3>
@@ -59,7 +75,7 @@
   </div>
 
   <!-- Settings & Local Backup Modal -->
-  <div id="settings-modal" data-backdrop-close="settings-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settings-modal-title">
+  <div id="settings-modal" data-backdrop-close="settings-modal" class="modal-backdrop modal-layer-top hidden" role="dialog" aria-modal="true" aria-labelledby="settings-modal-title">
     <div class="modal-card">
       <div class="modal-header">
         <h3 id="settings-modal-title">Settings &amp; Local Data</h3>
@@ -129,6 +145,6 @@
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/sql-wasm.js"></script>
-  <script type="module" src="./app.js?v=0.2.0"></script>
+  <script type="module" src="./app.js?v=0.2.1"></script>
 </body>
 </html>
