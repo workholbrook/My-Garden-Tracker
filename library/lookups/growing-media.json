@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0.0",
+  "media": [
+    {
+      "id": "container_soilless_standard",
+      "label": "Standard Soilless Container Mix",
+      "category": "container_mix",
+      "composition": "Peat moss or coco coir base with perlite or vermiculite and bark fines",
+      "drainage": "fast",
+      "water_holding": "moderate",
+      "typical_ph_range": [5.8, 6.5],
+      "bulk_density": "low",
+      "best_for": ["container", "grow_bag"],
+      "notes": "Avoid heavy native garden soil in pots to prevent perched water tables and compaction."
+    },
+    {
+      "id": "container_moisture_control",
+      "label": "Coco-Coir and Compost Container Blend",
+      "category": "container_mix",
+      "composition": "Coco coir, screened compost, vermiculite, and coarse perlite",
+      "drainage": "moderate",
+      "water_holding": "high",
+      "typical_ph_range": [6.0, 6.8],
+      "bulk_density": "low_moderate",
+      "best_for": ["container", "grow_bag"],
+      "notes": "Holds water longer during hot, dry summers while maintaining root-zone aeration."
+    },
+    {
+      "id": "raised_bed_compost_blend",
+      "label": "Raised Bed Compost and Aeration Blend",
+      "category": "raised_bed_blend",
+      "composition": "Equal parts screened compost, peat moss or coco coir, and coarse vermiculite",
+      "drainage": "improved",
+      "water_holding": "high",
+      "typical_ph_range": [6.2, 7.0],
+      "bulk_density": "low_moderate",
+      "best_for": ["raised_bed", "keyhole", "cold_frame"],
+      "notes": "Top-dress annually with finished compost as organic matter settles."
+    },
+    {
+      "id": "raised_bed_50_50_topsoil",
+      "label": "50/50 Topsoil and Compost Raised Bed Blend",
+      "category": "raised_bed_blend",
+      "composition": "50% screened loamy topsoil and 50% finished compost",
+      "drainage": "improved",
+      "water_holding": "high",
+      "typical_ph_range": [6.2, 7.2],
+      "bulk_density": "moderate",
+      "best_for": ["raised_bed", "keyhole", "walipini"],
+      "notes": "Mineral fraction adds long-term structure and micronutrient buffering for deeper beds."
+    },
+    {
+      "id": "soil_clay_baseline",
+      "label": "Native Clay Soil Baseline",
+      "category": "native_soil",
+      "composition": "Fine mineral particles with slow infiltration and high cation exchange capacity",
+      "drainage": "slow",
+      "water_holding": "high",
+      "typical_ph_range": [5.5, 7.8],
+      "bulk_density": "high",
+      "best_for": ["in_ground", "tree_guild"],
+      "notes": "Retains nutrients well but warms slowly and risks waterlogging root crops; avoid working wet."
+    },
+    {
+      "id": "soil_sand_baseline",
+      "label": "Native Sandy Soil Baseline",
+      "category": "native_soil",
+      "composition": "Coarse mineral particles with rapid infiltration and low organic matter",
+      "drainage": "fast",
+      "water_holding": "low",
+      "typical_ph_range": [5.0, 7.5],
+      "bulk_density": "high",
+      "best_for": ["in_ground", "tree_guild"],
+      "notes": "Warms early and suits deep taproots, but leaches soluble nutrients and dries rapidly."
+    },
+    {
+      "id": "soil_loam_baseline",
+      "label": "Native Loam Soil Baseline",
+      "category": "native_soil",
+      "composition": "Balanced sand, silt, and clay texture with moderate organic matter",
+      "drainage": "moderate",
+      "water_holding": "moderate",
+      "typical_ph_range": [6.0, 7.0],
+      "bulk_density": "moderate",
+      "best_for": ["in_ground", "walipini", "tree_guild"],
+      "notes": "Balanced aeration and moisture retention; test locally before adjusting pH."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://workholbrook.github.io/My-Garden-Tracker/schemas/usda-zone.schema.json",
+  "title": "USDA Plant Hardiness Zone",
+  "description": "Schema for a 2023 USDA Plant Hardiness half-zone entry.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "zone_id",
+    "full_zone",
+    "min_winter_f",
+    "max_winter_f",
+    "map_edition"
+  ],
+  "properties": {
+    "zone_id": {
+      "type": "string",
+      "pattern": "^(1[0-3]|[1-9])[ab]$",
+      "description": "USDA half-zone identifier, from 1a through 13b."
+    },
+    "full_zone": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 13,
+      "description": "Parent whole-number USDA zone (1 through 13)."
+    },
+    "min_winter_f": {
+      "type": "number",
+      "minimum": -60,
+      "maximum": 65,
+      "description": "Lower bound of average annual extreme minimum winter temperature in degrees Fahrenheit."
+    },
+    "max_winter_f": {
+      "type": "number",
+      "minimum": -55,
+      "maximum": 70,
+      "description": "Upper bound of average annual extreme minimum winter temperature in degrees Fahrenheit."
+    },
+    "map_edition": {
+      "type": "string",
+      "const": "2023",
+      "description": "USDA Plant Hardiness Zone Map edition."
+    }
+  }
+}

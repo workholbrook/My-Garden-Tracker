@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "allowed_statuses": ["pending", "review_ready", "verified"],
+  "phase_0_regions": [
+    { "id": "midwest-6a", "status": "pending" },
+    { "id": "pnw-maritime-8b", "status": "pending" },
+    { "id": "southwest-arid-9a", "status": "pending" },
+    { "id": "southeast-humid-8b", "status": "pending" },
+    { "id": "northeast-5b", "status": "pending" },
+    { "id": "high-plains-5a", "status": "pending" },
+    { "id": "california-mediterranean-9b", "status": "pending" },
+    { "id": "subtropical-10b", "status": "pending" }
+  ],
+  "phase_1a_core_migration": [
+    { "id": "tomato", "status": "pending" },
+    { "id": "pepper", "status": "pending" },
+    { "id": "pole_bean", "status": "pending" },
+    { "id": "cucumber", "status": "pending" },
+    { "id": "basil", "status": "pending" },
+    { "id": "marigold", "status": "pending" },
+    { "id": "radish", "status": "pending" },
+    { "id": "carrot", "status": "pending" },
+    { "id": "spinach", "status": "pending" },
+    { "id": "lettuce", "status": "pending" },
+    { "id": "garlic", "status": "pending" },
+    { "id": "kale", "status": "pending" }
+  ],
+  "phase_1b_species": [],
+  "phase_2_regional_overlays": []
+}
