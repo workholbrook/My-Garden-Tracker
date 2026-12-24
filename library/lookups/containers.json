@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "containers": [
+    { "id": "pot_1gal", "label": "1 gal Nursery Pot", "type": "pot", "volume_gal": 1, "depth_in": 7, "diameter_in": 7 },
+    { "id": "pot_2gal", "label": "2 gal Pot", "type": "pot", "volume_gal": 2, "depth_in": 8.5, "diameter_in": 8.5 },
+    { "id": "pot_3gal", "label": "3 gal Pot", "type": "pot", "volume_gal": 3, "depth_in": 9.5, "diameter_in": 10 },
+    { "id": "pot_5gal", "label": "5 gal Bucket or Pot", "type": "pot", "volume_gal": 5, "depth_in": 14, "diameter_in": 12 },
+    { "id": "pot_7gal", "label": "7 gal Pot", "type": "pot", "volume_gal": 7, "depth_in": 12, "diameter_in": 14 },
+    { "id": "pot_10gal", "label": "10 gal Planter", "type": "pot", "volume_gal": 10, "depth_in": 14, "diameter_in": 16 },
+    { "id": "pot_15gal", "label": "15 gal Planter", "type": "pot", "volume_gal": 15, "depth_in": 16, "diameter_in": 18 },
+    { "id": "pot_20gal", "label": "20 gal Half-Barrel Planter", "type": "pot", "volume_gal": 20, "depth_in": 16, "diameter_in": 22 },
+    { "id": "bag_3gal", "label": "3 gal Fabric Grow Bag", "type": "grow_bag", "volume_gal": 3, "depth_in": 9.5, "diameter_in": 10 },
+    { "id": "bag_5gal", "label": "5 gal Fabric Grow Bag", "type": "grow_bag", "volume_gal": 5, "depth_in": 10, "diameter_in": 12 },
+    { "id": "bag_7gal", "label": "7 gal Fabric Grow Bag", "type": "grow_bag", "volume_gal": 7, "depth_in": 11.5, "diameter_in": 14 },
+    { "id": "bag_10gal", "label": "10 gal Fabric Grow Bag", "type": "grow_bag", "volume_gal": 10, "depth_in": 12, "diameter_in": 16 },
+    { "id": "bag_15gal", "label": "15 gal Fabric Grow Bag", "type": "grow_bag", "volume_gal": 15, "depth_in": 12, "diameter_in": 20 },
+    { "id": "bag_20gal", "label": "20 gal Fabric Grow Bag", "type": "grow_bag", "volume_gal": 20, "depth_in": 16, "diameter_in": 20 },
+    { "id": "bag_25gal", "label": "25 gal Fabric Grow Bag", "type": "grow_bag", "volume_gal": 25, "depth_in": 16, "diameter_in": 22 }
+  ]
+}

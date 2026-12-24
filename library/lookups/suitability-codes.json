@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0.0",
+  "wcag_note": "Ratings include non-color text labels and icons per WCAG SC 1.4.1 (Use of Color).",
+  "ratings": [
+    {
+      "code": "THRIVES",
+      "label": "Thrives",
+      "icon": "check-circle",
+      "symbol": "[+]",
+      "description": "Well suited to regional temperature, moisture, and soil baselines with routine care."
+    },
+    {
+      "code": "GROWS_WITH_CARE",
+      "label": "Grows with Care",
+      "icon": "wrench",
+      "symbol": "[~]",
+      "description": "Produces reliably when documented struggle codes are paired with cultural mitigations."
+    },
+    {
+      "code": "SEASONAL_SHIFT",
+      "label": "Seasonal Shift",
+      "icon": "calendar",
+      "symbol": "[<>]",
+      "description": "Grown outside the typical temperate window (such as fall/winter or early spring) to avoid peak heat or cold."
+    },
+    {
+      "code": "MARGINAL_STRUGGLES",
+      "label": "Marginal / Struggles",
+      "icon": "alert-triangle",
+      "symbol": "[!]",
+      "description": "Faces strong regional climate, soil, or pest limits; requires intensive microclimate modification and carries lower reliability."
+    },
+    {
+      "code": "UNSUITABLE",
+      "label": "Unsuitable",
+      "icon": "x-circle",
+      "symbol": "[x]",
+      "description": "Outside viable physiological limits for the region under outdoor cultivation."
+    }
+  ],
+  "struggle_codes": [
+    "SUMMER_HEAT_STRESS",
+    "HUMIDITY_BLIGHT_PRESSURE",
+    "SHORT_SEASON_GDD_DEFICIT",
+    "WINTER_HARDINESS_LIMIT",
+    "LOW_CHILL_HOURS",
+    "ALKALINE_SOIL_CHLOROSIS",
+    "ACIDIC_SOIL_DEFICIENCY",
+    "HIGH_CLAY_COMPACTION",
+    "SANDY_FAST_DRYDOWN",
+    "EARLY_BOLTING",
+    "BLOSSOM_DROP_NIGHT_HEAT",
+    "LATE_SPRING_FROST_RISK",
+    "WATERLOGGING_ROOT_ROT",
+    "LOW_SUMMER_SUNLIGHT",
+    "ARID_EVAPOTRANSPIRATION_STRESS",
+    "REGIONAL_INSECT_PRESSURE"
+  ],
+  "mitigations": [
+    "SHADE_CLOTH_30_TO_50PCT",
+    "AFTERNOON_SHADE_PLACEMENT",
+    "DRIP_IRRIGATION_SOIL_LEVEL",
+    "DEEP_ORGANIC_MULCH",
+    "RAISED_BED_DRAINAGE",
+    "COLD_FRAME_SEASON_EXTENSION",
+    "ROW_COVER_INSECT_EXCLUSION",
+    "WIDE_SPACING_AIRFLOW",
+    "RESISTANT_CULTIVAR_SELECTION",
+    "PRUNE_LOWER_FOLIAGE_AIRFLOW",
+    "SHIFT_TO_FALL_OR_WINTER_SOW",
+    "START_INDOORS_TRANSPLANT_EARLY",
+    "SOIL_TEST_AND_PH_ADJUSTMENT",
+    "CROP_ROTATION_3_TO_4_YEAR",
+    "HAND_PICKING_AND_SANITATION",
+    "WIND_BREAK_SHELTER",
+    "CONTAINER_OVERWINTER_PROTECTION",
+    "DEEP_SOAKING_MORNING_WATERING"
+  ],
+  "ecological_status": [
+    "cultivated_non_invasive",
+    "native_regional",
+    "naturalized_benign",
+    "watch_list",
+    "invasive_avoid"
+  ],
+  "botanical_families": [
+    "Solanaceae",
+    "Brassicaceae",
+    "Cucurbitaceae",
+    "Fabaceae",
+    "Apiaceae",
+    "Amaryllidaceae",
+    "Amaranthaceae",
+    "Asteraceae",
+    "Lamiaceae",
+    "Poaceae",
+    "Polygonaceae",
+    "Asparagaceae",
+    "Rosaceae"
+  ]
+}

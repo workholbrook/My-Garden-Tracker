@@ -1,0 +1,395 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://workholbrook.github.io/My-Garden-Tracker/schemas/plant-record.schema.json",
+  "title": "Canonical Plant Record",
+  "description": "Merges My Garden Tracker 6-block species fields from plant-data.js with thermal, container, safety, suitability, and regional overlay blocks.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "common_name",
+    "short_label",
+    "scientific_name",
+    "botanical_family",
+    "plant_role",
+    "guild_roles",
+    "lifecycle",
+    "lifecycle_zone_mode",
+    "phenology",
+    "geometry",
+    "soil_ecology",
+    "cultivation",
+    "thermal_envelope",
+    "container_specs",
+    "safety",
+    "suitability_envelope",
+    "regional_notes"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(_[a-z0-9]+)*$"
+    },
+    "common_name": { "type": "string", "minLength": 1 },
+    "short_label": { "type": "string", "minLength": 1 },
+    "scientific_name": { "type": "string", "minLength": 1 },
+    "botanical_family": {
+      "type": "string",
+      "enum": [
+        "Solanaceae",
+        "Brassicaceae",
+        "Cucurbitaceae",
+        "Fabaceae",
+        "Apiaceae",
+        "Amaryllidaceae",
+        "Amaranthaceae",
+        "Asteraceae",
+        "Lamiaceae",
+        "Poaceae",
+        "Polygonaceae",
+        "Asparagaceae",
+        "Rosaceae"
+      ]
+    },
+    "plant_role": {
+      "type": "string",
+      "enum": ["primary", "companion", "yard_forage", "cover_crop", "native_support"]
+    },
+    "guild_roles": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "lifecycle": {
+      "type": "string",
+      "enum": ["annual", "biennial", "perennial", "tender_perennial"]
+    },
+    "lifecycle_zone_mode": {
+      "type": "string",
+      "enum": ["PERENNIAL_HARDINESS", "THERMAL_WINDOW_ANNUAL"]
+    },
+    "phenology": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "gdd_base_f",
+        "gdd_to_culinary",
+        "frost_kill_f",
+        "bolt_temp_f"
+      ],
+      "properties": {
+        "frost_tolerance": {
+          "type": "string",
+          "enum": ["very_tender", "tender", "semi_hardy", "hardy", "very_hardy"]
+        },
+        "min_soil_germ_f": { "type": ["number", "null"] },
+        "frost_kill_f": { "type": "number" },
+        "bolt_temp_f": { "type": ["number", "null"] },
+        "spring_window_frost_offset_days": { "$ref": "#/$defs/num_pair_or_null" },
+        "fall_window_frost_offset_days": { "$ref": "#/$defs/num_pair_or_null" },
+        "days_to_germinate": { "$ref": "#/$defs/num_pair_or_null" },
+        "days_to_culinary": { "$ref": "#/$defs/num_pair_or_null" },
+        "days_to_botanical_seed": { "type": ["number", "null"], "minimum": 0 },
+        "is_multi_harvest": { "type": "boolean" },
+        "gdd_base_f": { "type": "number" },
+        "gdd_to_culinary": { "type": "number", "minimum": 0 }
+      }
+    },
+    "geometry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "canopy_stratum",
+        "extinction_k",
+        "spacing_in",
+        "footprint_fu",
+        "trellis_fu",
+        "mature_dims_in"
+      ],
+      "properties": {
+        "canopy_stratum": {
+          "type": "string",
+          "enum": ["L0", "L1", "L2", "L3", "L4", "L5"]
+        },
+        "extinction_k": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "spacing_in": { "type": "number", "exclusiveMinimum": 0 },
+        "footprint_fu": { "type": "number", "exclusiveMinimum": 0 },
+        "trellis_fu": { "type": "number", "minimum": 0 },
+        "needs_support": { "type": "boolean" },
+        "mature_dims_in": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["h", "w", "rd"],
+          "properties": {
+            "h": { "type": "number", "minimum": 0 },
+            "w": { "type": "number", "minimum": 0 },
+            "rd": { "type": "number", "minimum": 0 }
+          }
+        }
+      }
+    },
+    "soil_ecology": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "root_depth_class",
+        "ph_range",
+        "amf_host",
+        "n_fixer",
+        "drainage_sensitivity"
+      ],
+      "properties": {
+        "root_depth_class": {
+          "type": "string",
+          "enum": ["R1", "R2", "R3", "R4"]
+        },
+        "ph_range": { "$ref": "#/$defs/ph_pair" },
+        "sun_hours": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["min", "ideal"],
+          "properties": {
+            "min": { "type": "number", "minimum": 0, "maximum": 24 },
+            "ideal": { "type": "number", "minimum": 0, "maximum": 24 }
+          }
+        },
+        "water_in_per_week": { "type": "number", "minimum": 0 },
+        "amf_host": { "type": "boolean" },
+        "n_fixer": { "type": "boolean" },
+        "drainage_sensitivity": {
+          "type": "string",
+          "enum": ["low", "moderate", "high"]
+        }
+      }
+    },
+    "cultivation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "propagation_methods": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["direct_sow", "transplant", "clove", "division", "cutting", "tuber", "bare_root", "grafted"]
+          }
+        },
+        "safety_flags": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "notes": { "type": "string" }
+      }
+    },
+    "thermal_envelope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "min_soil_germ_f",
+        "opt_soil_germ_f",
+        "optimal_air_f",
+        "bolt_or_drop_temp_f"
+      ],
+      "properties": {
+        "min_soil_germ_f": { "type": ["number", "null"] },
+        "opt_soil_germ_f": { "type": ["number", "null"] },
+        "optimal_air_f": { "$ref": "#/$defs/num_pair_or_null" },
+        "bolt_or_drop_temp_f": { "type": ["number", "null"] }
+      }
+    },
+    "container_specs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "suitable",
+        "min_depth_in",
+        "min_volume_gal",
+        "overwinter_zone_penalty"
+      ],
+      "properties": {
+        "suitable": { "type": "boolean" },
+        "min_depth_in": { "type": ["number", "null"], "minimum": 0 },
+        "min_volume_gal": { "type": ["number", "null"], "minimum": 0 },
+        "overwinter_zone_penalty": { "type": "number", "maximum": 0 }
+      }
+    },
+    "safety": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pet_toxicity",
+        "human_edible_parts",
+        "toxic_parts",
+        "toxic_lookalike_warning",
+        "safety_flags"
+      ],
+      "properties": {
+        "pet_toxicity": {
+          "type": "string",
+          "enum": ["non_toxic", "mild", "moderate", "severe", "unknown_verify"]
+        },
+        "human_edible_parts": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "toxic_parts": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "toxic_lookalike_warning": {
+          "type": ["string", "null"]
+        },
+        "safety_flags": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "suitability_envelope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "winter_min_f",
+        "summer_heat_days_max",
+        "chill_hours_min",
+        "chill_hours_max",
+        "humidity_blight_risk",
+        "ph_optimal",
+        "ph_tolerable"
+      ],
+      "properties": {
+        "winter_min_f": { "type": ["number", "null"] },
+        "summer_heat_days_max": { "type": ["number", "null"], "minimum": 0 },
+        "chill_hours_min": { "type": ["number", "null"], "minimum": 0 },
+        "chill_hours_max": { "type": ["number", "null"], "minimum": 0 },
+        "humidity_blight_risk": {
+          "type": "string",
+          "enum": ["low", "moderate", "high"]
+        },
+        "ph_optimal": { "$ref": "#/$defs/ph_pair" },
+        "ph_tolerable": { "$ref": "#/$defs/ph_pair" }
+      }
+    },
+    "regional_notes": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/regional_note" }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "anyOf": [
+          { "properties": { "plant_role": { "const": "yard_forage" } } },
+          { "properties": { "botanical_family": { "const": "Apiaceae" } } }
+        ]
+      },
+      "then": {
+        "properties": {
+          "safety": {
+            "properties": {
+              "toxic_lookalike_warning": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "num_pair_or_null": {
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": { "type": "number" }
+        }
+      ]
+    },
+    "ph_pair": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "number",
+        "minimum": 3.0,
+        "maximum": 10.0
+      }
+    },
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_org", "title", "url"],
+      "properties": {
+        "source_org": { "type": "string", "minLength": 1 },
+        "title": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "format": "uri" },
+        "access_date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" }
+      }
+    },
+    "regional_note": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "region_id",
+        "baseline_rating",
+        "ecological_status",
+        "struggle_codes",
+        "mitigations",
+        "regional_pests",
+        "thrive_summary",
+        "struggle_summary",
+        "citations"
+      ],
+      "properties": {
+        "region_id": { "type": "string", "minLength": 1 },
+        "baseline_rating": {
+          "type": "string",
+          "enum": ["THRIVES", "GROWS_WITH_CARE", "SEASONAL_SHIFT", "MARGINAL_STRUGGLES", "UNSUITABLE"]
+        },
+        "ecological_status": {
+          "type": "string",
+          "enum": ["cultivated_non_invasive", "native_regional", "naturalized_benign", "watch_list", "invasive_avoid"]
+        },
+        "struggle_codes": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "mitigations": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "regional_pests": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "thrive_summary": { "type": "string" },
+        "struggle_summary": { "type": "string" },
+        "citations": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/citation" }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "baseline_rating": { "enum": ["GROWS_WITH_CARE", "MARGINAL_STRUGGLES"] }
+            }
+          },
+          "then": {
+            "properties": {
+              "struggle_codes": { "minItems": 1 },
+              "mitigations": { "minItems": 1 }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

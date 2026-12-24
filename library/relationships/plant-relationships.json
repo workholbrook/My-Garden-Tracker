@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "source": "Seeded from PLANT_RELATIONSHIPS in plant-data.js",
+  "relationships": [
+    {
+      "plant_a": "tomato",
+      "plant_b": "basil",
+      "type": "synergy",
+      "category": "guild",
+      "reason": "Basil draws pollinators and thrives in tomato rim microclimates."
+    },
+    {
+      "plant_a": "tomato",
+      "plant_b": "marigold",
+      "type": "synergy",
+      "category": "pest",
+      "reason": "Marigolds attract beneficial hoverflies and lacewings near nightshades."
+    },
+    {
+      "plant_a": "tomato",
+      "plant_b": "carrot",
+      "type": "synergy",
+      "category": "guild",
+      "reason": "Deep taproots and shallow feeders share space cleanly."
+    },
+    {
+      "plant_a": "pole_bean",
+      "plant_b": "cucumber",
+      "type": "synergy",
+      "category": "n_fix",
+      "reason": "Legume roots associate with nitrogen-fixing rhizobia."
+    },
+    {
+      "plant_a": "pole_bean",
+      "plant_b": "garlic",
+      "type": "clash",
+      "category": "allelopathy",
+      "reason": "Alliums can stunt nearby bean growth in tight spacing."
+    },
+    {
+      "plant_a": "carrot",
+      "plant_b": "garlic",
+      "type": "synergy",
+      "category": "pest",
+      "reason": "Strong allium scent helps mask carrot foliage from rust flies."
+    }
+  ]
+}

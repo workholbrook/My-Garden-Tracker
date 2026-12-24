@@ -16,3 +16,8 @@ Architecture & Release Guardrails (NON-NEGOTIABLE):
    - Every commit MUST have a <50-character summary line + detailed body (scope, schema/security, QA).
 5. Attribution (GRID-01):
    - Preserve attribution to David Peck (DMpeck1979@gmail.com) for the dual-res 2D grid reference.
+6. Plant Library Scope (library/, schemas/, scripts/, exports/):
+   - MOD-01 (<=500 lines/file) applies strictly to root browser runtime files.
+   - Canonical data under library/, schemas/, scripts/, and exports/ is governed by `node scripts/validate-plant-data.mjs` (must exit 0).
+   - Scheduled plant-data curator runs may NEVER edit root browser runtime files or the Google Sheet backlog.
+

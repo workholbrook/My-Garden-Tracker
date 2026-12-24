@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://workholbrook.github.io/My-Garden-Tracker/schemas/microclimate.schema.json",
+  "title": "Microclimate Lookup Entry",
+  "description": "Schema for bed-type microclimates (aligned with BED_TYPES in bed-utils.js) and yard modifiers.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "label",
+    "category",
+    "thermal_effect",
+    "frost_extension_days",
+    "sun_transmission_pct",
+    "moisture_effect",
+    "drainage_effect",
+    "overwinter_zone_penalty"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(_[a-z0-9]+)*$"
+    },
+    "label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "type": "string",
+      "enum": ["bed_type", "yard_modifier"]
+    },
+    "default_shape": {
+      "type": ["string", "null"],
+      "enum": ["rectangular", "keyhole", "container", "circular", "irregular", null]
+    },
+    "thermal_effect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["soil_temp_offset_f", "air_temp_offset_f", "frost_buffer_f"],
+      "properties": {
+        "soil_temp_offset_f": { "type": "number" },
+        "air_temp_offset_f": { "type": "number" },
+        "frost_buffer_f": { "type": "number" }
+      }
+    },
+    "frost_extension_days": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["spring_earlier_days", "fall_later_days"],
+      "properties": {
+        "spring_earlier_days": { "type": "number" },
+        "fall_later_days": { "type": "number" }
+      }
+    },
+    "sun_transmission_pct": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "moisture_effect": {
+      "type": "string",
+      "enum": ["faster_drydown", "neutral", "moderate_retention", "high_retention", "wind_sheltered"]
+    },
+    "drainage_effect": {
+      "type": "string",
+      "enum": ["fast", "improved", "baseline", "site_dependent", "variable"]
+    },
+    "overwinter_zone_penalty": {
+      "type": "number",
+      "maximum": 0,
+      "description": "Zone shift applied to overwintering perennials (0 = none, -2 = two full zones colder)."
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
