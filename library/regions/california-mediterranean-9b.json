@@ -1,0 +1,93 @@
+{
+  "region_id": "california-mediterranean-9b",
+  "display_name": "California Interior Valley Mediterranean (Zone 9b)",
+  "usda_zones": ["9b"],
+  "koppen_class": "Csa",
+  "moisture_regime": "mediterranean",
+  "ahs_heat_zone": 8,
+  "modern_heat_days_over_86f": 105,
+  "chill_hours_range": {
+    "min_hours": 500,
+    "max_hours": 850
+  },
+  "frost_dates": {
+    "spring": {
+      "p10": "01-15",
+      "p50": "02-05",
+      "p90": "02-25"
+    },
+    "fall": {
+      "p10": "11-20",
+      "p50": "12-07",
+      "p90": "12-26"
+    }
+  },
+  "monthly_temp_curve_f": [
+    { "month": 1, "avg_low_f": 39.2, "avg_mean_f": 47.6, "avg_high_f": 56.0 },
+    { "month": 2, "avg_low_f": 41.5, "avg_mean_f": 51.4, "avg_high_f": 61.3 },
+    { "month": 3, "avg_low_f": 44.5, "avg_mean_f": 55.4, "avg_high_f": 66.3 },
+    { "month": 4, "avg_low_f": 47.0, "avg_mean_f": 59.5, "avg_high_f": 72.1 },
+    { "month": 5, "avg_low_f": 52.0, "avg_mean_f": 66.1, "avg_high_f": 80.3 },
+    { "month": 6, "avg_low_f": 56.5, "avg_mean_f": 72.2, "avg_high_f": 87.9 },
+    { "month": 7, "avg_low_f": 59.2, "avg_mean_f": 75.9, "avg_high_f": 92.6 },
+    { "month": 8, "avg_low_f": 58.8, "avg_mean_f": 75.3, "avg_high_f": 91.9 },
+    { "month": 9, "avg_low_f": 56.5, "avg_mean_f": 72.5, "avg_high_f": 88.5 },
+    { "month": 10, "avg_low_f": 50.3, "avg_mean_f": 64.5, "avg_high_f": 78.8 },
+    { "month": 11, "avg_low_f": 42.7, "avg_mean_f": 53.9, "avg_high_f": 65.0 },
+    { "month": 12, "avg_low_f": 38.5, "avg_mean_f": 47.3, "avg_high_f": 56.0 }
+  ],
+  "season_pattern": "mediterranean_dry_summer",
+  "baseline_soils": [
+    "Deep alluvial loams, sandy loams, and silt loams across level valley floors with generally strong mineral fertility",
+    "Heavy clay and clay-loam basin soils with slow internal drainage and seasonal compaction risk when worked wet",
+    "Subsurface hardpan or dense argillic clay layers in older terrace landscapes that can restrict deep root growth and water percolation",
+    "Neutral to moderately alkaline baseline pH (6.5-8.0) with localized saline or sodic pockets in low-rainfall enclosed basins"
+  ],
+  "regional_hazards": [
+    "Prolonged dry-summer heat waves exceeding 95-105 F that cause blossom drop, sunscald, and rapid soil moisture depletion",
+    "Multi-year drought cycles reducing surface irrigation availability and elevating soil salinity stress",
+    "Occasional winter and early-spring radiation freezes that can injure citrus, subtropical ornamentals, and early deciduous stone-fruit bloom",
+    "Intense winter atmospheric-river rainstorms causing temporary waterlogging, root hypoxia, and runoff on fine-textured soils",
+    "Declining winter chill accumulation during mild winters leading to delayed or irregular bloom in high-chill deciduous fruit trees",
+    "Late-summer dry north winds and seasonal wildfire smoke reducing solar clarity and accelerating evapotranspiration"
+  ],
+  "citations": [
+    {
+      "source_org": "NOAA National Centers for Environmental Information (NCEI)",
+      "title": "U.S. Climate Normals (1991-2020 Monthly Station Normals)",
+      "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "USDA Climate Hubs",
+      "title": "Climate Change and Winter Chill",
+      "url": "https://www.climatehubs.usda.gov/sites/default/files/Chill%20Hours%20Ag%20FS%20_%20120620.pdf",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "University of California Fruit & Nut Research & Information Center",
+      "title": "Chill Calculator and California Winter Chill Accumulation",
+      "url": "https://fruitsandnuts.ucdavis.edu/chill-calculator",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "University of California Agriculture and Natural Resources (UC ANR)",
+      "title": "Site Selection (Fruit) - Integrated Pest Management",
+      "url": "https://ipm.ucanr.edu/home-and-landscape/site-selection-fruit/",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "University of California Agriculture and Natural Resources (UC ANR)",
+      "title": "Choosing Appropriate Sites for Crop Production - Valley Soils and Salinity",
+      "url": "https://alfalfa.ucdavis.edu/sites/g/files/dgvnsk12586/files/media/documents/UCAlfalfa8288AppropSite-reg.pdf",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "U.S. Global Change Research Program / NOAA",
+      "title": "Fifth National Climate Assessment, Chapter 28: Southwest",
+      "url": "https://toolkit.climate.gov/sites/default/files/2025-07/NCA5_Ch28_Southwest.pdf",
+      "access_date": "2026-12-25"
+    }
+  ]
+}

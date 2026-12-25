@@ -1,0 +1,95 @@
+{
+  "region_id": "subtropical-10b",
+  "display_name": "Subtropical Coastal South (Zone 10b)",
+  "usda_zones": ["10b"],
+  "koppen_class": "Am",
+  "moisture_regime": "tropical_wet_dry",
+  "ahs_heat_zone": 11,
+  "modern_heat_days_over_86f": 195,
+  "chill_hours_range": {
+    "min_hours": 0,
+    "max_hours": 50
+  },
+  "frost_dates": {
+    "spring": {
+      "p10": null,
+      "p50": null,
+      "p90": null
+    },
+    "fall": {
+      "p10": null,
+      "p50": null,
+      "p90": null
+    }
+  },
+  "monthly_temp_curve_f": [
+    { "month": 1, "avg_low_f": 61.0, "avg_mean_f": 68.6, "avg_high_f": 76.2 },
+    { "month": 2, "avg_low_f": 63.2, "avg_mean_f": 70.7, "avg_high_f": 78.2 },
+    { "month": 3, "avg_low_f": 65.6, "avg_mean_f": 73.1, "avg_high_f": 80.6 },
+    { "month": 4, "avg_low_f": 69.8, "avg_mean_f": 76.7, "avg_high_f": 83.6 },
+    { "month": 5, "avg_low_f": 73.4, "avg_mean_f": 80.1, "avg_high_f": 86.7 },
+    { "month": 6, "avg_low_f": 76.3, "avg_mean_f": 82.8, "avg_high_f": 89.3 },
+    { "month": 7, "avg_low_f": 77.5, "avg_mean_f": 84.1, "avg_high_f": 90.6 },
+    { "month": 8, "avg_low_f": 77.7, "avg_mean_f": 84.2, "avg_high_f": 90.7 },
+    { "month": 9, "avg_low_f": 76.9, "avg_mean_f": 83.0, "avg_high_f": 89.0 },
+    { "month": 10, "avg_low_f": 74.2, "avg_mean_f": 80.1, "avg_high_f": 85.9 },
+    { "month": 11, "avg_low_f": 68.3, "avg_mean_f": 74.8, "avg_high_f": 81.3 },
+    { "month": 12, "avg_low_f": 64.3, "avg_mean_f": 71.2, "avg_high_f": 78.2 }
+  ],
+  "season_pattern": "subtropical_frost_rare",
+  "baseline_soils": [
+    "Shallow, fast-draining sandy and calcareous rockland profiles over porous oolitic limestone bedrock",
+    "Poorly drained, seasonally saturated marl and organic muck soils along low-lying flatlands and wetland margins",
+    "Coarse coastal sands with low organic matter and low nutrient retention prone to rapid leaching in heavy rain",
+    "Alkaline baseline soil pH (commonly 7.2-8.2) over limestone and marl parent material that limits iron and micronutrient availability"
+  ],
+  "regional_hazards": [
+    "Pronounced wet season (May through October) with frequent heavy downpours, saturated root zones, and rapid nutrient leaching",
+    "Tropical cyclone and hurricane season bringing damaging high winds, coastal salt spray, and prolonged flooding",
+    "Sustained high heat index and warm nighttime lows above 75 F during summer that reduce fruit set and stress cool-season crops",
+    "Persistent high humidity promoting foliar fungal diseases, bacterial leaf spots, and root rot in dense or poorly ventilated plantings",
+    "Warm winter-spring dry season (December through April) requiring consistent irrigation on fast-draining sandy and limestone soils",
+    "Rare advective cold fronts that can briefly drop temperatures near chilling thresholds and injure ultra-tropical foliage",
+    "Year-round root-knot nematode pressure in warm sandy soils managed through crop rotation, organic matter, and resistant cultivars"
+  ],
+  "citations": [
+    {
+      "source_org": "NOAA National Centers for Environmental Information (NCEI)",
+      "title": "U.S. Climate Normals (1991-2020 Monthly Station Normals)",
+      "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "NOAA National Weather Service",
+      "title": "South Florida Local Climate - 1991-2020 Monthly Normals",
+      "url": "https://www.weather.gov/mfl/climate",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "U.S. Botanic Garden / American Horticultural Society",
+      "title": "American Horticultural Society Plant Heat-Zone Map",
+      "url": "https://www.usbg.gov/sites/default/files/2024-06/AHS-heat-zone-map.pdf",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "UF/IFAS Extension",
+      "title": "SP 103/VH021: Florida Vegetable Gardening Guide",
+      "url": "https://ask.ifas.ufl.edu/publication/VH021",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "UF/IFAS Extension",
+      "title": "ENH1191/EP452: South Florida Gardening Calendar",
+      "url": "https://ask.ifas.ufl.edu/publication/ep452",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "UF/IFAS Gardening Solutions",
+      "title": "Chill Hours for Deciduous Fruit Trees",
+      "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/chill-hours/",
+      "access_date": "2026-12-25"
+    }
+  ]
+}
