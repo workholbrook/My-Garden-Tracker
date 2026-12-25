@@ -114,5 +114,323 @@
       7.5
     ]
   },
-  "regional_notes": []
+  "regional_notes": [
+    {
+      "region_id": "midwest-6a",
+      "baseline_rating": "THRIVES",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "HUMIDITY_BLIGHT_PRESSURE"
+      ],
+      "mitigations": [
+        "WIDE_SPACING_AIRFLOW",
+        "CROP_ROTATION_3_TO_4_YEAR",
+        "START_INDOORS_TRANSPLANT_EARLY"
+      ],
+      "regional_pests": [
+        "Aphids",
+        "Hornworms",
+        "Flea beetles",
+        "European corn borer",
+        "Bacterial leaf spot"
+      ],
+      "thrive_summary": "Sweet peppers thrive across the long warm summer season and naturally neutral to slightly acidic silt loams. Start seeds indoors or purchase sturdy transplants, then set them out in mid-May once nighttime lows consistently stay warm.",
+      "struggle_summary": "Humid mid-summer stretches and heavy thunderstorms can encourage bacterial spot and foliar disease, while brief peak-summer heat waves with warm nights can temporarily slow blossom set. Space plants generously, water at the soil line, and rotate away from related nightshades.",
+      "citations": [
+        {
+          "source_org": "University of Minnesota Extension",
+          "title": "Growing peppers in home gardens",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "The Ohio State University Extension",
+          "title": "You have your soil test results, now what? (Small Space Big Produce)",
+          "url": "https://u.osu.edu/smallspacegardens/2025/05/12/you-have-your-soil-test-results-now-what/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "pnw-maritime-8b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SHORT_SEASON_GDD_DEFICIT",
+        "ACIDIC_SOIL_DEFICIENCY",
+        "WATERLOGGING_ROOT_ROT"
+      ],
+      "mitigations": [
+        "START_INDOORS_TRANSPLANT_EARLY",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "RAISED_BED_DRAINAGE",
+        "COLD_FRAME_SEASON_EXTENSION",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "Slugs and snails",
+        "Aphids",
+        "Spider mites",
+        "Root rot (Phytophthora)"
+      ],
+      "thrive_summary": "Although the frost-free season is long, peppers produce best in the warmest, sunniest spot in the garden during the dry July-August window. Early-maturing compact or tapered sweet varieties ripen far more reliably than large blocky bells.",
+      "struggle_summary": "Cool overcast springs, damp slow-warming acidic soils, and mild summer nights limit heat accumulation and slow fruit ripening. Use raised beds, amend soil pH based on a soil test, start sturdy transplants indoors, and warm early plantings with a cloche or low tunnel.",
+      "citations": [
+        {
+          "source_org": "Washington State University Extension",
+          "title": "The Pacific Northwest Gardener's Handbook - Chapter 3: Soil Science",
+          "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-3-soil-science/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Washington State University Extension",
+          "title": "The Pacific Northwest Gardener's Handbook - Chapter 18: Plant Problem Diagnosis",
+          "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-18-plant-problem-diagnosis/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southwest-arid-9a",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "BLOSSOM_DROP_NIGHT_HEAT",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "ALKALINE_SOIL_CHLOROSIS"
+      ],
+      "mitigations": [
+        "SHADE_CLOTH_30_TO_50PCT",
+        "AFTERNOON_SHADE_PLACEMENT",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "Whiteflies",
+        "Thrips",
+        "Spider mites",
+        "Stink bugs",
+        "Hornworms"
+      ],
+      "thrive_summary": "Sweet peppers excel during the warm spring and mild autumn windows when daytime highs stay below 90 F and nights are comfortable. Transplant early after the last winter freeze for a spring harvest, then carry sheltered plants into fall for a second productive flush.",
+      "struggle_summary": "Extreme mid-summer heat, warm desert nights, intense UV radiation, and dry winds trigger blossom drop, sunscald, and rapid moisture loss, while alkaline caliche soils can limit iron uptake. Protect plants with 30 to 50 percent shade cloth, deep organic mulch, and steady drip irrigation.",
+      "citations": [
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Managing Caliche in the Home Yard (az1281)",
+          "url": "https://extension.arizona.edu/publication/managing-caliche-home-yard",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Recognizing and Treating Iron Deficiency in the Home Yard",
+          "url": "https://extension.arizona.edu/publication/recognizing-and-treating-iron-deficiency-home-yard",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southeast-humid-8b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "BLOSSOM_DROP_NIGHT_HEAT",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "ACIDIC_SOIL_DEFICIENCY"
+      ],
+      "mitigations": [
+        "RESISTANT_CULTIVAR_SELECTION",
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "AFTERNOON_SHADE_PLACEMENT",
+        "CROP_ROTATION_3_TO_4_YEAR",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "Bacterial leaf spot",
+        "Root-knot nematodes",
+        "Stink bugs",
+        "Thrips",
+        "Pepper weevil"
+      ],
+      "thrive_summary": "The long frost-free growing season supports heavy harvests from spring transplants and a renewed autumn crop once peak summer heat breaks. Choose vigorous, disease-resistant cultivars and maintain consistent soil moisture to prevent blossom-end rot.",
+      "struggle_summary": "Prolonged summer heat and humid nights stall fruit set, while frequent dew and warm rain drive bacterial spot and foliar diseases. Naturally acidic, leached sandy soils also harbor nematodes. Use drip irrigation, generous spacing, afternoon shade in mid-summer, and multi-year rotation.",
+      "citations": [
+        {
+          "source_org": "University of Georgia Cooperative Extension",
+          "title": "Troubleshooting Vegetable Production Problems in the Southeast (Circular 1054)",
+          "url": "https://fieldreport.caes.uga.edu/publications/C1054/troubleshooting-vegetable-production-problems-in-the-southeast/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Alabama Cooperative Extension System",
+          "title": "Improving Soil Health Practices in Southeastern US Coastal Plain",
+          "url": "https://www.aces.edu/blog/topics/farming/improving-soil-health-practices-in-southeastern-us-coastal-plain/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "northeast-5b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SHORT_SEASON_GDD_DEFICIT",
+        "LATE_SPRING_FROST_RISK",
+        "ACIDIC_SOIL_DEFICIENCY"
+      ],
+      "mitigations": [
+        "START_INDOORS_TRANSPLANT_EARLY",
+        "COLD_FRAME_SEASON_EXTENSION",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "Aphids",
+        "Hornworms",
+        "European corn borer",
+        "Flea beetles"
+      ],
+      "thrive_summary": "Sweet peppers yield well in full sun during the pleasant, warm summers without severe blossom-drop heat. Starting seeds indoors 8 to 10 weeks before transplanting and choosing early-maturing cultivars helps fruit ripen fully before early autumn frost.",
+      "struggle_summary": "A compact frost-free window, late spring cold snaps, and cool valley nights limit late-season ripening for large colored bells. Naturally acidic soils also need testing and adjustment toward slightly acidic levels. Use row covers or low tunnels to protect early transplants.",
+      "citations": [
+        {
+          "source_org": "University of New Hampshire Cooperative Extension",
+          "title": "Research Report: High tunnel pepper variety trial, 2015-2017",
+          "url": "https://extension.unh.edu/resource/research-report-high-tunnel-pepper-variety-trial-2015-2017",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of New Hampshire Cooperative Extension",
+          "title": "Soil pH and Plant Growth",
+          "url": "https://extension.unh.edu/blog/2025/08/soil-ph-plant-growth",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "high-plains-5a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SHORT_SEASON_GDD_DEFICIT",
+        "LATE_SPRING_FROST_RISK",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "HIGH_CLAY_COMPACTION",
+        "ARID_EVAPOTRANSPIRATION_STRESS"
+      ],
+      "mitigations": [
+        "START_INDOORS_TRANSPLANT_EARLY",
+        "WIND_BREAK_SHELTER",
+        "DEEP_ORGANIC_MULCH",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "Flea beetles",
+        "Hornworms",
+        "Spider mites",
+        "Aphids"
+      ],
+      "thrive_summary": "Bright sunshine and warm July-August afternoons allow sturdy transplants to produce flavorful sweet peppers quickly. Low humidity naturally limits most foliar bacterial and fungal diseases compared with wetter eastern regions.",
+      "struggle_summary": "Cool nights, late spring and early fall freezes, drying winds, hail, and alkaline clay soils all test young plants. High-elevation sun can also scald exposed fruit. Build loose compost-rich beds, mulch deeply, water consistently by drip, and shield beds from strong winds.",
+      "citations": [
+        {
+          "source_org": "Colorado State University Extension",
+          "title": "Soil pH (GardenNotes #222)",
+          "url": "https://extension.colostate.edu/resource/soil-ph/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Colorado State University Extension",
+          "title": "Changing Soil pH",
+          "url": "https://extension.colostate.edu/resource/changing-soil-ph/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "california-mediterranean-9b",
+      "baseline_rating": "THRIVES",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS"
+      ],
+      "mitigations": [
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "AFTERNOON_SHADE_PLACEMENT"
+      ],
+      "regional_pests": [
+        "Aphids",
+        "Thrips",
+        "Spider mites",
+        "Stink bugs",
+        "Tomato fruitworm",
+        "Pepper weevil"
+      ],
+      "thrive_summary": "Interior valley Mediterranean conditions are ideal for sweet peppers, pairing a very long frost-free season and fertile soils with cool summer nights that support steady fruit set. Dry summer air keeps most foliar leaf-spot diseases very low.",
+      "struggle_summary": "Prolonged dry-summer heat waves above 95 F can cause temporary blossom drop, fruit sunscald, and blossom-end rot if moisture fluctuates. Maintain even drip irrigation, keep a thick organic mulch layer over roots, and offer light afternoon shade during extreme heat spikes.",
+      "citations": [
+        {
+          "source_org": "University of California Agriculture and Natural Resources (UC ANR)",
+          "title": "Peppers - UC IPM Home and Landscape",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/peppers/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of California Agriculture and Natural Resources (UC ANR)",
+          "title": "General Pests: Harvest - Peppers (UC IPM)",
+          "url": "https://ipm.ucanr.edu/agriculture/peppers/general-pests-harvest/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "subtropical-10b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "BLOSSOM_DROP_NIGHT_HEAT",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "WATERLOGGING_ROOT_ROT"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "RAISED_BED_DRAINAGE",
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "CROP_ROTATION_3_TO_4_YEAR"
+      ],
+      "regional_pests": [
+        "Bacterial leaf spot",
+        "Pepper weevil",
+        "Thrips",
+        "Whiteflies",
+        "Root-knot nematodes"
+      ],
+      "thrive_summary": "Sweet peppers are a premier cool-season crop here, thriving when transplanted in autumn for productive winter and spring harvests. Mild dry-season days in the mid-70s to low 80s and comfortable nights support continuous flowering and high-quality fruit.",
+      "struggle_summary": "The hot, humid wet season brings warm nights that trigger blossom drop, heavy rain that saturates roots, and intense bacterial spot pressure. Fast-draining alkaline sandy and limestone soils also leach nutrients quickly and require consistent irrigation and organic matter during the dry season.",
+      "citations": [
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "SP 103/VH021: Florida Vegetable Gardening Guide",
+          "url": "https://ask.ifas.ufl.edu/publication/VH021",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "Blossom-End Rot in Bell Pepper: Causes and Prevention (SS497)",
+          "url": "https://ask.ifas.ufl.edu/publication/SS497",
+          "access_date": "2026-12-25"
+        }
+      ]
+    }
+  ]
 }

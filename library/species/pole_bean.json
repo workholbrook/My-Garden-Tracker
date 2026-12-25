@@ -119,5 +119,340 @@
       7.0
     ]
   },
-  "regional_notes": []
+  "regional_notes": [
+    {
+      "region_id": "midwest-6a",
+      "baseline_rating": "THRIVES",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "CROP_ROTATION_3_TO_4_YEAR",
+        "HAND_PICKING_AND_SANITATION"
+      ],
+      "regional_pests": [
+        "Mexican bean beetle",
+        "Bean leaf beetle",
+        "Japanese beetle",
+        "White mold",
+        "Bean rust",
+        "Bacterial blight"
+      ],
+      "thrive_summary": "A long frost-free summer and slightly acidic to neutral silt loams make this region ideal for pole beans. Direct-sow beside a sturdy 6-8 ft trellis once soil temperatures warm past 60 F in mid-May, and pick pods regularly for continuous harvest until frost.",
+      "struggle_summary": "Humid stretches promote bean rust, white mold, and bacterial blight, especially on crowded vines. Space plants for airflow, water at soil level in the morning, rotate out of legume beds for 3-4 years, and hand-pick beetles and yellow egg clusters early.",
+      "citations": [
+        {
+          "source_org": "University of Minnesota Extension",
+          "title": "Growing beans in home gardens",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "The Ohio State University Extension",
+          "title": "You have your soil test results, now what? (Small Space Big Produce)",
+          "url": "https://u.osu.edu/smallspacegardens/2025/05/12/you-have-your-soil-test-results-now-what/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "pnw-maritime-8b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "ACIDIC_SOIL_DEFICIENCY",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "WATERLOGGING_ROOT_ROT"
+      ],
+      "mitigations": [
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "RAISED_BED_DRAINAGE",
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL"
+      ],
+      "regional_pests": [
+        "Slugs",
+        "Aphids",
+        "White mold",
+        "Gray mold",
+        "Powdery mildew",
+        "Root rot"
+      ],
+      "thrive_summary": "Mild summer temperatures stay comfortably inside the optimal pod-set range with almost no heat-driven blossom drop. Wait until soils warm above 60 F in late spring to direct-sow on a tall trellis, and provide consistent moisture during the dry July-August window.",
+      "struggle_summary": "Cool, wet spring soil causes seed rot and damping-off, while naturally acidic soils below pH 6.0 limit nutrient uptake and nitrogen fixation. Use raised beds, test and adjust soil pH toward 6.0-6.8, protect emerging shoots from slugs, and keep foliage dry with morning soil-level watering.",
+      "citations": [
+        {
+          "source_org": "Oregon State University Extension",
+          "title": "Beans (Bush and Pole)",
+          "url": "https://extension.oregonstate.edu/imported-publication/beans-bush-pole",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Washington State University Extension",
+          "title": "The Pacific Northwest Gardener's Handbook - Chapter 3: Soil Science",
+          "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-3-soil-science/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southwest-arid-9a",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "BLOSSOM_DROP_NIGHT_HEAT",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "AFTERNOON_SHADE_PLACEMENT",
+        "SHADE_CLOTH_30_TO_50PCT",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "Two-spotted spider mite",
+        "Whiteflies",
+        "Aphids",
+        "Thrips",
+        "Beet curly top virus vectors"
+      ],
+      "thrive_summary": "A long frost-free calendar supports two productive shoulder windows: sow in early spring after frost risk fades or in late summer as extreme heat eases. Deep organic mulch, drip irrigation, and afternoon shade keep vines flowering and pods tender through warm afternoons.",
+      "struggle_summary": "Prolonged heat above 90 F and warm summer nights trigger severe blossom drop, rapid moisture loss, and spider mite outbreaks, while alkaline calcareous soils above pH 7.8 restrict micronutrient availability. Avoid peak mid-summer planting, amend beds with compost, and consider heat-tolerant yardlong beans for July-August harvests.",
+      "citations": [
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Harvesting and Storing Vegetables",
+          "url": "https://extension.arizona.edu/sites/default/files/attachment/HarvestingStoringVegetables.pdf",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Recognizing and Treating Iron Deficiency in the Home Yard",
+          "url": "https://extension.arizona.edu/publication/recognizing-and-treating-iron-deficiency-home-yard",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southeast-humid-8b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "BLOSSOM_DROP_NIGHT_HEAT",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "ACIDIC_SOIL_DEFICIENCY",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "RESISTANT_CULTIVAR_SELECTION",
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "CROP_ROTATION_3_TO_4_YEAR"
+      ],
+      "regional_pests": [
+        "Mexican bean beetle",
+        "Root-knot nematodes",
+        "Stink bugs",
+        "Corn earworm",
+        "Bean rust",
+        "Anthracnose",
+        "Gray mold"
+      ],
+      "thrive_summary": "Warm spring and early fall shoulder seasons produce heavy yields of tender snap pods on sturdy 6-8 ft trellises. Select rust- and mosaic-resistant cultivars, mulch sandy soils to buffer short dry spells, and harvest frequently to keep vines blooming.",
+      "struggle_summary": "Extended heat above 90 F and humid nights pause pod set, while persistent dew fuels rust, anthracnose, and gray mold. Test naturally acidic coastal plain soils before planting, rotate out of legume spots to limit root-knot nematodes, and water at soil level rather than overhead.",
+      "citations": [
+        {
+          "source_org": "Clemson University Cooperative Extension",
+          "title": "Bush & Pole-Type Snap Beans",
+          "url": "https://hgic.clemson.edu/factsheet/bush-pole-type-snap-beans/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Clemson University Cooperative Extension",
+          "title": "Bean & Southern Pea Diseases",
+          "url": "https://hgic.clemson.edu/factsheet/bean-southern-pea-diseases/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "northeast-5b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "ACIDIC_SOIL_DEFICIENCY",
+        "LATE_SPRING_FROST_RISK",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "WIDE_SPACING_AIRFLOW",
+        "CROP_ROTATION_3_TO_4_YEAR",
+        "HAND_PICKING_AND_SANITATION"
+      ],
+      "regional_pests": [
+        "Mexican bean beetle",
+        "Bean leaf beetle",
+        "Aphids",
+        "White mold",
+        "Bacterial blight",
+        "Bean rust"
+      ],
+      "thrive_summary": "Mild summer highs in the low 80s F keep pole beans setting crisp pods continuously with little heat stress once established. Direct-sow after late May when frost risk passes and soil hits 60 F, and use early-maturing cultivars if saving dry seed before early autumn frost.",
+      "struggle_summary": "Native glacial-till soils are often strongly acidic (pH 4.5-5.5), requiring soil testing and liming toward 6.0-6.8 for strong vigor and nitrogen fixation. Humid wet stretches favor white mold and bacterial blight, so maintain wide trellis spacing, avoid harvesting wet foliage, and clear crop residue in fall.",
+      "citations": [
+        {
+          "source_org": "Penn State Extension",
+          "title": "Snap Beans in the Garden and the Kitchen",
+          "url": "https://extension.psu.edu/snap-beans-in-the-garden-and-the-kitchen",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of New Hampshire Cooperative Extension",
+          "title": "Soil pH and Plant Growth",
+          "url": "https://extension.unh.edu/blog/2025/08/soil-ph-plant-growth",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "high-plains-5a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "ALKALINE_SOIL_CHLOROSIS",
+        "HIGH_CLAY_COMPACTION",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "LATE_SPRING_FROST_RISK"
+      ],
+      "mitigations": [
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "DEEP_ORGANIC_MULCH",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "WIND_BREAK_SHELTER"
+      ],
+      "regional_pests": [
+        "Two-spotted spider mite",
+        "Aphids",
+        "Grasshoppers",
+        "Mexican bean beetle",
+        "Root rot in compacted clay"
+      ],
+      "thrive_summary": "Dry air keeps most foliar fungal diseases low, and moderate summer heat supports steady pod production once soils warm in mid-May. Direct-sow into compost-amended beds beside a wind-braced trellis so vines stay upright through afternoon gusts.",
+      "struggle_summary": "Alkaline clay soils (pH 7.2-8.2) compact easily and limit iron availability, while low humidity and drying winds pull moisture from flowering vines. Anchor trellises well against storm winds and hail, apply organic mulch, irrigate deeply at soil level, and watch for late spring or early fall freezes.",
+      "citations": [
+        {
+          "source_org": "Colorado State University Extension",
+          "title": "Soil pH (GardenNotes #222)",
+          "url": "https://extension.colostate.edu/resource/soil-ph/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Colorado State University Extension",
+          "title": "Colorado Vegetable Guide (Grow & Give)",
+          "url": "https://growgive.extension.colostate.edu/wp-content/uploads/sites/63/2021/01/Colorado-Vegetable-Guide-2.1.pdf",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "california-mediterranean-9b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "AFTERNOON_SHADE_PLACEMENT",
+        "SHADE_CLOTH_30_TO_50PCT",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH"
+      ],
+      "regional_pests": [
+        "Two-spotted spider mite",
+        "Aphids",
+        "Whiteflies",
+        "Lygus bugs",
+        "Powdery mildew"
+      ],
+      "thrive_summary": "Long frost-free springs and mild autumns give pole beans ample time to produce heavy crops, and cool overnight lows help vines recover between hot afternoons. Sow in spring once soils reach 60 F and plan a second late-summer sowing for a crisp fall harvest.",
+      "struggle_summary": "Dry summer heat waves above 95 F stall blossom set and encourage spider mite outbreaks, while heavy clay basins and alkaline pockets can slow root drainage and nutrient uptake. Deliver even drip moisture under deep mulch, provide 30-50 percent afternoon shade in peak summer, and rinse dusty foliage with water to deter mites.",
+      "citations": [
+        {
+          "source_org": "University of California Agriculture and Natural Resources (UC ANR)",
+          "title": "Choosing Appropriate Sites for Crop Production - Valley Soils and Salinity",
+          "url": "https://alfalfa.ucdavis.edu/sites/g/files/dgvnsk12586/files/media/documents/UCAlfalfa8288AppropSite-reg.pdf",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Penn State Extension",
+          "title": "Snap Bean Production",
+          "url": "https://extension.psu.edu/snap-bean-production",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "subtropical-10b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "BLOSSOM_DROP_NIGHT_HEAT",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "SANDY_FAST_DRYDOWN",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "CROP_ROTATION_3_TO_4_YEAR"
+      ],
+      "regional_pests": [
+        "Root-knot nematodes",
+        "Whiteflies",
+        "Bean leafroller",
+        "Stink bugs",
+        "Bean rust",
+        "Anthracnose",
+        "Damping-off"
+      ],
+      "thrive_summary": "The frost-free cool dry season from October through April closely matches the ideal 65-80 F air temperature range for pole beans. Direct-sow into raised or compost-enriched beds in autumn or winter, irrigate consistently through dry spells, and pick pods often before seeds bulge.",
+      "struggle_summary": "May through October brings saturated soils, daily humidity, and warm nights above 75 F that trigger blossom drop, rust, and root rot, while sandy calcareous soils (pH 7.2-8.2) leach nutrients quickly and harbor root-knot nematodes. Reserve summer beds for heat-hardy cowpeas or yardlong beans and rotate pole bean plots annually.",
+      "citations": [
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "SP 103/VH021: Florida Vegetable Gardening Guide",
+          "url": "https://ask.ifas.ufl.edu/publication/VH021",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "ENH1191/EP452: South Florida Gardening Calendar",
+          "url": "https://ask.ifas.ufl.edu/publication/ep452",
+          "access_date": "2026-12-25"
+        }
+      ]
+    }
+  ]
 }

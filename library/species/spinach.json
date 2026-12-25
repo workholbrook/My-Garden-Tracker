@@ -112,5 +112,348 @@
       7.8
     ]
   },
-  "regional_notes": []
+  "regional_notes": [
+    {
+      "region_id": "midwest-6a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "EARLY_BOLTING",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "HIGH_CLAY_COMPACTION"
+      ],
+      "mitigations": [
+        "RESISTANT_CULTIVAR_SELECTION",
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "RAISED_BED_DRAINAGE",
+        "COLD_FRAME_SEASON_EXTENSION"
+      ],
+      "regional_pests": [
+        "Spinach leafminer",
+        "Flea beetles",
+        "Aphids",
+        "Downy mildew"
+      ],
+      "thrive_summary": "Produces tender, sweet harvests during cool spring and autumn windows. Fall plantings sown in late summer often taste milder and hold longer as temperatures decline toward frost. A cold frame easily extends picking well past the first autumn freeze.",
+      "struggle_summary": "Late spring warmth pushes plants to bolt quickly into flower stalks, turning leaves bitter. Damp, humid stretches encourage downy mildew on crowded foliage, while heavy clay-loam subsoils stay wet and slow germination in early spring unless raised beds improve drainage.",
+      "citations": [
+        {
+          "source_org": "University of Illinois Extension",
+          "title": "Spinach | Home Vegetable Gardening",
+          "url": "https://extension.illinois.edu/gardening/spinach",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Wisconsin-Madison Extension",
+          "title": "Spinach, Spinacia oleracea",
+          "url": "https://hort.extension.wisc.edu/articles/spinach-spinacia-oleracea/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Michigan State University Extension",
+          "title": "How to Grow Spinach",
+          "url": "https://www.canr.msu.edu/resources/how_to_grow_spinach",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "pnw-maritime-8b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "ACIDIC_SOIL_DEFICIENCY",
+        "WATERLOGGING_ROOT_ROT"
+      ],
+      "mitigations": [
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "RAISED_BED_DRAINAGE",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL"
+      ],
+      "regional_pests": [
+        "Downy mildew",
+        "Slugs and snails",
+        "Spinach leafminer",
+        "Aphids"
+      ],
+      "thrive_summary": "Mild, cool maritime temperatures support generous spring and autumn harvests with far less bolting risk than hotter interior regions. Raised beds allow early sowing and steady leaf production across long shoulder seasons.",
+      "struggle_summary": "Naturally acidic soils fall below spinach's preferred near-neutral range, so soil testing and lime adjustments help prevent stunted growth. Persistent dampness drives high downy mildew pressure, root rot in soggy beds, and heavy slug feeding on tender rosettes.",
+      "citations": [
+        {
+          "source_org": "Washington State University Extension",
+          "title": "Spinach Grower's Guide",
+          "url": "https://extension.wsu.edu/pierce/mg-home/beginning-kitchen-gardening/growers-guides/spinach-2/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Washington State University Extension",
+          "title": "The Pacific Northwest Gardener's Handbook - Chapter 3: Soil Science",
+          "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-3-soil-science/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Utah State University Extension",
+          "title": "Downy Mildew",
+          "url": "https://extension.usu.edu/vegetableguide/leafy-greens/downy-mildew",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southwest-arid-9a",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "EARLY_BOLTING",
+        "SUMMER_HEAT_STRESS",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "ARID_EVAPOTRANSPIRATION_STRESS"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "SHADE_CLOTH_30_TO_50PCT",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "Aphids",
+        "Leafminers",
+        "Flea beetles",
+        "Whiteflies"
+      ],
+      "thrive_summary": "Best grown strictly as a late-autumn through winter crop, sown once daytime highs cool below the mid-70s F. Mild winter sun and infrequent hard freezes allow crisp harvests from December into late February.",
+      "struggle_summary": "Rapid spring warming triggers bolting by early March, and intense dry heat prevents summer growing entirely. Alkaline calcareous soils can limit iron uptake and cause yellowing, while low humidity quickly dries shallow roots without drip irrigation and organic mulch.",
+      "citations": [
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Arizona Climate Zones and their Application to Growing Plants",
+          "url": "https://extension.arizona.edu/publication/arizona-climate-zones-and-their-application-growing-plants",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Managing Caliche in the Home Yard",
+          "url": "https://extension.arizona.edu/publication/managing-caliche-home-yard",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Recognizing and Treating Iron Deficiency in the Home Yard",
+          "url": "https://extension.arizona.edu/publication/recognizing-and-treating-iron-deficiency-home-yard",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southeast-humid-8b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "EARLY_BOLTING",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "ACIDIC_SOIL_DEFICIENCY",
+        "SANDY_FAST_DRYDOWN"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL"
+      ],
+      "regional_pests": [
+        "Downy mildew",
+        "White rust",
+        "Aphids",
+        "Root-knot nematodes"
+      ],
+      "thrive_summary": "Thrives when shifted to the cool autumn, winter, and earliest spring window. Sow after soil temperatures cool below 75 F in fall for steady, flavorful leaves through mild winter months with minimal frost damage.",
+      "struggle_summary": "Warm spring spells arrive early and quickly push spinach to bolt. Persistent humidity increases downy mildew and white rust risk, while naturally acidic sandy soils need lime and steady moisture management to support vigorous, dark green foliage.",
+      "citations": [
+        {
+          "source_org": "Clemson University Cooperative Extension",
+          "title": "Spinach (Home & Garden Information Center)",
+          "url": "https://hgic.clemson.edu/factsheet/spinach/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Alabama Cooperative Extension System",
+          "title": "Grow More Spinach",
+          "url": "https://www.aces.edu/blog/topics/lawn-garden/grow-more-spinach/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "northeast-5b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "ACIDIC_SOIL_DEFICIENCY",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "EARLY_BOLTING"
+      ],
+      "mitigations": [
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "WIDE_SPACING_AIRFLOW",
+        "COLD_FRAME_SEASON_EXTENSION",
+        "DRIP_IRRIGATION_SOIL_LEVEL"
+      ],
+      "regional_pests": [
+        "Spinach leafminer",
+        "Downy mildew",
+        "Flea beetles",
+        "Aphids"
+      ],
+      "thrive_summary": "Well-matched cool spring and autumn temperatures deliver crisp, high-quality harvests with limited extreme summer heat. Fall sowings in late summer often overwinter under heavy mulch or a cold frame for very early spring picking.",
+      "struggle_summary": "Strongly acidic native soils fall well below spinach's preferred range and must be tested and limed for reliable vigor. Humid, rainy periods promote downy mildew on dense leaves, and midsummer warmth with long days triggers bolting.",
+      "citations": [
+        {
+          "source_org": "Penn State Extension",
+          "title": "Growing Spinach, A Cool-Season Vegetable",
+          "url": "https://extension.psu.edu/growing-spinach-a-cool-season-vegetable",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of New Hampshire Cooperative Extension",
+          "title": "Soil pH and Plant Growth",
+          "url": "https://extension.unh.edu/blog/2025/08/soil-ph-plant-growth",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Minnesota Extension",
+          "title": "Spinach - Discolored Leaves",
+          "url": "https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/spinach/discoloredleaves.html",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "high-plains-5a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "EARLY_BOLTING",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "HIGH_CLAY_COMPACTION",
+        "ARID_EVAPOTRANSPIRATION_STRESS"
+      ],
+      "mitigations": [
+        "DEEP_ORGANIC_MULCH",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "RAISED_BED_DRAINAGE",
+        "COLD_FRAME_SEASON_EXTENSION",
+        "WIND_BREAK_SHELTER"
+      ],
+      "regional_pests": [
+        "Flea beetles",
+        "Aphids",
+        "Spinach leafminer",
+        "Cutworms"
+      ],
+      "thrive_summary": "Cold-hardy spinach establishes early in spring before the last frost and performs reliably again in cool autumn weather. Wide day-to-night temperature swings keep leaves sweet and crisp during spring and fall shoulder seasons.",
+      "struggle_summary": "Fast-warming late spring days and intense sunlight quickly induce bolting. Drying winds and low humidity deplete moisture around shallow roots, while dense, moderately alkaline clay soils slow infiltration and can limit micronutrient availability unless amended with compost.",
+      "citations": [
+        {
+          "source_org": "Utah State University Extension",
+          "title": "How to Grow Spinach in Your Garden",
+          "url": "https://extension.usu.edu/yardandgarden/research/spinach-in-the-garden",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Colorado State University Extension",
+          "title": "Soil pH (GardenNotes #222)",
+          "url": "https://extension.colostate.edu/resource/soil-ph/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "california-mediterranean-9b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "EARLY_BOLTING",
+        "SUMMER_HEAT_STRESS",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "WATERLOGGING_ROOT_ROT"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "RAISED_BED_DRAINAGE",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL"
+      ],
+      "regional_pests": [
+        "Downy mildew",
+        "Aphids",
+        "Leafminers",
+        "Slugs and snails"
+      ],
+      "thrive_summary": "Performs reliably during the cool autumn, winter, and early spring wet season from October through March. Valley loam soils support rapid, tender rosette growth once summer heat subsides.",
+      "struggle_summary": "Prolonged dry heat above 85 F rules out summer production and triggers rapid bolting as spring warms past April. Heavy winter storms can waterlog fine-textured basin soils and create cool, damp conditions favorable to downy mildew.",
+      "citations": [
+        {
+          "source_org": "Utah State University Extension",
+          "title": "Downy Mildew",
+          "url": "https://extension.usu.edu/vegetableguide/leafy-greens/downy-mildew",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of California Agriculture and Natural Resources (UC ANR)",
+          "title": "Choosing Appropriate Sites for Crop Production - Valley Soils and Salinity",
+          "url": "https://alfalfa.ucdavis.edu/sites/g/files/dgvnsk12586/files/media/documents/UCAlfalfa8288AppropSite-reg.pdf",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "subtropical-10b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "EARLY_BOLTING",
+        "SUMMER_HEAT_STRESS",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "SANDY_FAST_DRYDOWN"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "AFTERNOON_SHADE_PLACEMENT",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH"
+      ],
+      "regional_pests": [
+        "Downy mildew",
+        "Aphids",
+        "Leafminers",
+        "Root-knot nematodes"
+      ],
+      "thrive_summary": "Limited to a short, cool dry-season window between late autumn and mid-winter, using slow-bolting cultivars harvested young. Afternoon shade and steady moisture help extend tender leaf quality during brief cooler spells.",
+      "struggle_summary": "Even peak winter afternoons average near spinach's bolting threshold, so warm spells shorten harvest life significantly. High humidity encourages downy mildew, while alkaline sandy or limestone soils leach nutrients quickly and stress roots with nematodes.",
+      "citations": [
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "SP 103/VH021: Florida Vegetable Gardening Guide",
+          "url": "https://ask.ifas.ufl.edu/publication/VH021",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "ENH1191/EP452: South Florida Gardening Calendar",
+          "url": "https://ask.ifas.ufl.edu/publication/ep452",
+          "access_date": "2026-12-25"
+        }
+      ]
+    }
+  ]
 }

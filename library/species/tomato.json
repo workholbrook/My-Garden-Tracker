@@ -116,5 +116,377 @@
       7.5
     ]
   },
-  "regional_notes": []
+  "regional_notes": [
+    {
+      "region_id": "midwest-6a",
+      "baseline_rating": "THRIVES",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "LATE_SPRING_FROST_RISK",
+        "HIGH_CLAY_COMPACTION"
+      ],
+      "mitigations": [
+        "WIDE_SPACING_AIRFLOW",
+        "PRUNE_LOWER_FOLIAGE_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "CROP_ROTATION_3_TO_4_YEAR",
+        "RESISTANT_CULTIVAR_SELECTION"
+      ],
+      "regional_pests": [
+        "Early blight",
+        "Septoria leaf spot",
+        "Tomato hornworm",
+        "Fusarium and Verticillium wilts"
+      ],
+      "thrive_summary": "A long frost-free window, warm summer days, and slightly acidic to neutral silt-loam soils make this a prime region for both determinate and indeterminate tomatoes. Transplant after early-May freeze risk passes, stake or cage early, and mulch once soils warm.",
+      "struggle_summary": "Prolonged summer humidity encourages foliar fungal blights and warm July nights can briefly slow fruit set. Space plants widely, prune lower leaves off the soil, water at ground level with drip irrigation, rotate out of nightshade beds for 3 to 4 years, and use raised beds where clay subsoils drain slowly.",
+      "citations": [
+        {
+          "source_org": "The Ohio State University Extension",
+          "title": "Identification and Management of Soilborne Diseases of Tomato (HYG-3314)",
+          "url": "https://ohioline.osu.edu/factsheet/hyg-3314",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "The Ohio State University Extension",
+          "title": "Food Safety and Garden Flooding - Raised Beds (HYG-1154)",
+          "url": "https://ohioline.osu.edu/factsheet/hyg-1154",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "The Ohio State University Extension",
+          "title": "Food Safety in Gardens - Drip Irrigation (HYG-1153)",
+          "url": "https://ohioline.osu.edu/factsheet/hyg-1153",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "pnw-maritime-8b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SHORT_SEASON_GDD_DEFICIT",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "ACIDIC_SOIL_DEFICIENCY"
+      ],
+      "mitigations": [
+        "START_INDOORS_TRANSPLANT_EARLY",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "PRUNE_LOWER_FOLIAGE_AIRFLOW"
+      ],
+      "regional_pests": [
+        "Late blight",
+        "Slugs and snails",
+        "Early blight",
+        "Blossom-end rot and fruit cracking"
+      ],
+      "thrive_summary": "Tomatoes produce reliably during the mild, sunny July-to-September stretch when planted in the warmest full-sun spot available, such as a raised bed or against a south-facing wall. Early-maturing cherry, plum, and compact determinate varieties ripen most consistently.",
+      "struggle_summary": "Cool overcast springs limit total summer heat for large long-season beefsteaks, while damp maritime periods drive high late blight pressure and acidic native soils often fall below tomato's preferred range. Start indoors, wait for warm soil in mid-May to transplant, test and adjust soil pH, keep leaves dry with drip watering, and top late-season blossoms in mid-August so existing fruit ripens.",
+      "citations": [
+        {
+          "source_org": "Washington State University Extension",
+          "title": "Tip Sheet #7: Tomatoes",
+          "url": "https://extension.wsu.edu/jefferson/mg-home/tip-sheets/tip-sheet-7-tomatoes/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Washington State University Extension",
+          "title": "The Pacific Northwest Gardener's Handbook - Chapter 3: Soil Science",
+          "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-3-soil-science/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Washington State University Extension",
+          "title": "The Pacific Northwest Gardener's Handbook - Chapter 18: Plant Problem Diagnosis",
+          "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-18-plant-problem-diagnosis/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southwest-arid-9a",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "BLOSSOM_DROP_NIGHT_HEAT",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "SHADE_CLOTH_30_TO_50PCT",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "Spider mites",
+        "Beet leafhopper (curly top vector)",
+        "Tomato hornworm",
+        "Whiteflies"
+      ],
+      "thrive_summary": "Low humidity sharply limits fungal blights, and the long frost-free calendar supports two productive windows: a main spring crop (transplanted after winter frost risk for harvest before peak heat) and a shorter fall crop planted as late-summer heat eases. Early, heat-tolerant cherry, grape, and plum cultivars set fruit best.",
+      "struggle_summary": "Intense summer heat, warm nights, and high UV radiation halt pollination, scald exposed fruit, and stress plants in alkaline calcareous soils prone to salt buildup. Use shade cloth over the canopy, avoid heavy pruning so leaves shield fruit, mulch deeply, water deeply and consistently by drip to prevent blossom-end rot, and test soil pH to manage nutrient availability.",
+      "citations": [
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Growing Tomatoes",
+          "url": "https://extension.arizona.edu/publication/growing-tomatoes",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Common Tomato Disorders Under Desert Conditions",
+          "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/commontomatodisordersunderdesertconditions_0.pdf",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Managing Caliche in the Home Yard (az1281)",
+          "url": "https://extension.arizona.edu/publication/managing-caliche-home-yard",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southeast-humid-8b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "SUMMER_HEAT_STRESS",
+        "BLOSSOM_DROP_NIGHT_HEAT",
+        "ACIDIC_SOIL_DEFICIENCY",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "RESISTANT_CULTIVAR_SELECTION",
+        "WIDE_SPACING_AIRFLOW",
+        "PRUNE_LOWER_FOLIAGE_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "CROP_ROTATION_3_TO_4_YEAR",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "Early and late blight",
+        "Bacterial leaf spot",
+        "Root-knot nematodes",
+        "Tomato fruitworm and stink bugs"
+      ],
+      "thrive_summary": "A long frost-free season allows early spring planting for a heavy May-to-June harvest, followed by a second fall crop timed to mature after peak heat subsides. Heat-set, disease-resistant cultivars outperform heirloom types across humid summers.",
+      "struggle_summary": "High daytime heat and warm, muggy nights stall fruit set, while persistent humidity drives foliar fungal and bacterial diseases and mild winters sustain root-knot nematodes in sandy soils. Choose nematode- and wilt-resistant varieties, space and prune lower foliage for airflow, irrigate at soil level, test and lime acidic beds, and rotate nightshade crops every 3 to 4 years.",
+      "citations": [
+        {
+          "source_org": "Clemson University Cooperative Extension",
+          "title": "Tomato (HGIC 1323)",
+          "url": "https://hgic.clemson.edu/factsheet/tomato/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Georgia Cooperative Extension",
+          "title": "Troubleshooting Vegetable Production Problems in the Southeast (Circular 1054)",
+          "url": "https://fieldreport.caes.uga.edu/publications/C1054/troubleshooting-vegetable-production-problems-in-the-southeast/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Alabama Cooperative Extension System",
+          "title": "Improving Soil Health Practices in Southeastern US Coastal Plain",
+          "url": "https://www.aces.edu/blog/topics/farming/improving-soil-health-practices-in-southeastern-us-coastal-plain/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "northeast-5b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SHORT_SEASON_GDD_DEFICIT",
+        "LATE_SPRING_FROST_RISK",
+        "ACIDIC_SOIL_DEFICIENCY",
+        "HUMIDITY_BLIGHT_PRESSURE"
+      ],
+      "mitigations": [
+        "START_INDOORS_TRANSPLANT_EARLY",
+        "COLD_FRAME_SEASON_EXTENSION",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "WIDE_SPACING_AIRFLOW",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "DRIP_IRRIGATION_SOIL_LEVEL"
+      ],
+      "regional_pests": [
+        "Late blight",
+        "Early blight",
+        "Septoria leaf spot",
+        "Tomato hornworm"
+      ],
+      "thrive_summary": "Mild-to-warm summer days without extreme heat produce high-quality, flavorful tomatoes once soils warm past late-May freeze risk. Starting seeds indoors 6 to 8 weeks before transplanting lets early and mid-season varieties yield generously before early fall frosts.",
+      "struggle_summary": "A compact 135-to-145-day frost-free window and naturally acidic glacial soils limit direct-sown and slow-maturing varieties, while wet humid stretches bring early and late blight pressure. Harden off transplants carefully, protect against late spring cold snaps, test and lime soil toward slightly acidic levels, space staked vines for airflow, and keep foliage dry with soil-level watering.",
+      "citations": [
+        {
+          "source_org": "University of New Hampshire Cooperative Extension",
+          "title": "Growing Vegetables: Tomatoes",
+          "url": "https://extension.unh.edu/resource/growing-vegetables-tomatoes-fact-sheet-1",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of New Hampshire Cooperative Extension",
+          "title": "When to Plant Your Vegetable Garden",
+          "url": "https://extension.unh.edu/resource/growing-vegetables-when-plant-your-vegetable-garden-fact-sheet",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of New Hampshire Cooperative Extension",
+          "title": "Soil pH and Plant Growth",
+          "url": "https://extension.unh.edu/blog/2025/08/soil-ph-plant-growth",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "high-plains-5a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SHORT_SEASON_GDD_DEFICIT",
+        "LATE_SPRING_FROST_RISK",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "HIGH_CLAY_COMPACTION"
+      ],
+      "mitigations": [
+        "START_INDOORS_TRANSPLANT_EARLY",
+        "COLD_FRAME_SEASON_EXTENSION",
+        "WIND_BREAK_SHELTER",
+        "DEEP_ORGANIC_MULCH",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "Spider mites",
+        "Tomato hornworm",
+        "Flea beetles",
+        "Blossom-end rot"
+      ],
+      "thrive_summary": "Abundant high-elevation sunshine and dry air keep fungal foliar blights relatively low, giving sturdy early-maturing transplants a strong mid-summer harvest from July into early autumn when sheltered from wind and hail.",
+      "struggle_summary": "Short frost-free seasons, wide day-to-night temperature swings, cool nights below 55 F, drying winds, and alkaline clay-loam soils slow establishment and fruit set. Start indoors and use frost protection in spring, add compost and mulch to buffer moisture in compacted soils, irrigate evenly by drip to curb blossom-end rot, and test soil pH to avoid micronutrient lockup.",
+      "citations": [
+        {
+          "source_org": "Colorado State University Extension",
+          "title": "Colorado Tomatoes",
+          "url": "https://extension.colostate.edu/resource/colorado-tomatoes-2/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Colorado State University Extension",
+          "title": "Vegetable Gardening in Containers",
+          "url": "https://extension.colostate.edu/resource/vegetable-gardening-in-containers/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Colorado State University Extension",
+          "title": "Soil pH (GardenNotes #222)",
+          "url": "https://extension.colostate.edu/resource/soil-ph/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "california-mediterranean-9b",
+      "baseline_rating": "THRIVES",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "ARID_EVAPOTRANSPIRATION_STRESS"
+      ],
+      "mitigations": [
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "AFTERNOON_SHADE_PLACEMENT"
+      ],
+      "regional_pests": [
+        "Tomato hornworm",
+        "Spider mites",
+        "Root-knot nematodes",
+        "Stink bugs"
+      ],
+      "thrive_summary": "Deep alluvial loams, a very long frost-free season, dry summers that suppress fungal leaf blights, and comfortably cool overnight lows create standout conditions for nearly all determinate, indeterminate, and heirloom tomatoes.",
+      "struggle_summary": "Dry summer heat waves above 95 F can temporarily trigger blossom drop, sunscald, and rapid soil moisture loss. Irrigate deeply with drip lines to encourage deep roots, maintain a thick layer of organic mulch, and consider light afternoon shade during peak heat spells while picking ripe fruit promptly.",
+      "citations": [
+        {
+          "source_org": "University of California Agriculture and Natural Resources (UC ANR)",
+          "title": "Cultural Tips for Growing Tomato - UC IPM",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-tomato/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of California Agriculture and Natural Resources (UC ANR)",
+          "title": "Tomato - Home and Landscape - UC IPM",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/tomato/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of California Agriculture and Natural Resources (UC ANR)",
+          "title": "Harvesting and Storing Tomatoes - UC IPM",
+          "url": "https://ipm.ucanr.edu/PMG/GARDEN/VEGES/ENVIRON/tomharvesting.html",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "subtropical-10b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "BLOSSOM_DROP_NIGHT_HEAT",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "RAISED_BED_DRAINAGE",
+        "CROP_ROTATION_3_TO_4_YEAR",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "Whiteflies (leaf curl virus vector)",
+        "Root-knot nematodes",
+        "Bacterial spot and blight",
+        "Leafminers"
+      ],
+      "thrive_summary": "Tomatoes succeed best when shifted into the warm, drier fall-through-spring season, when daytime highs and cooler nights match their preferred fruiting range and tropical storms subside. Raised beds with compost-rich media and virus- and nematode-resistant cultivars give the most dependable harvests.",
+      "struggle_summary": "From May through October, sustained heat, warm nights above 75 F, heavy downpours, and intense humidity cause severe blossom drop, bacterial spot, blight, and rapid nutrient leaching, while alkaline sandy or limestone soils harbor year-round root-knot nematodes. Grow during the dry winter-spring window, use drip irrigation, rotate out of nightshade beds, and test soil pH to address micronutrient shortages.",
+      "citations": [
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "SP 103/VH021: Florida Vegetable Gardening Guide",
+          "url": "https://ask.ifas.ufl.edu/publication/VH021",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "ENH1191/EP452: South Florida Gardening Calendar",
+          "url": "https://ask.ifas.ufl.edu/publication/ep452",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "Tomato Cultivar Selection Considerations (HS1273)",
+          "url": "https://ask.ifas.ufl.edu/publication/HS1273",
+          "access_date": "2026-12-25"
+        }
+      ]
+    }
+  ]
 }

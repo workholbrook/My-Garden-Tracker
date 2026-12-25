@@ -113,5 +113,362 @@
       7.2
     ]
   },
-  "regional_notes": []
+  "regional_notes": [
+    {
+      "region_id": "midwest-6a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "EARLY_BOLTING",
+        "SUMMER_HEAT_STRESS",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "HIGH_CLAY_COMPACTION"
+      ],
+      "mitigations": [
+        "SHADE_CLOTH_30_TO_50PCT",
+        "AFTERNOON_SHADE_PLACEMENT",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "WIDE_SPACING_AIRFLOW",
+        "RAISED_BED_DRAINAGE",
+        "DRIP_IRRIGATION_SOIL_LEVEL"
+      ],
+      "regional_pests": [
+        "aphids",
+        "slugs",
+        "flea_beetles",
+        "downy_mildew",
+        "bottom_rot",
+        "tipburn"
+      ],
+      "thrive_summary": "Leaf lettuce performs well in the cool spring and autumn windows of the lower Midwest, where silt loam soils generally sit in its preferred slightly acidic to neutral pH range. Direct-sow or transplant several weeks before the average late-April frost and again in late summer for crisp, sweet cut-and-come-again harvests through mid-autumn.",
+      "struggle_summary": "Midsummer heat triggers rapid bolting and bitter leaves, while uneven moisture during warm spells causes browning leaf edges known as tipburn. Humid stretches favor downy mildew and bottom rot, and heavy clay-loam beds can stay waterlogged in early spring. Choose slow-bolting cultivars, use afternoon shade or light shade cloth as temperatures climb above 75 F, space plants for airflow, grow in raised beds where drainage is slow, and water steadily at soil level.",
+      "citations": [
+        {
+          "source_org": "University of Wisconsin-Madison Division of Extension",
+          "title": "Growing Salad Greens in Wisconsin",
+          "url": "https://hort.extension.wisc.edu/articles/growing-salad-greens-wisconsin/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "The Ohio State University Extension",
+          "title": "You have your soil test results, now what? (Small Space Big Produce)",
+          "url": "https://u.osu.edu/smallspacegardens/2025/05/12/you-have-your-soil-test-results-now-what/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "pnw-maritime-8b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "ACIDIC_SOIL_DEFICIENCY",
+        "WATERLOGGING_ROOT_ROT",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "RAISED_BED_DRAINAGE",
+        "WIDE_SPACING_AIRFLOW",
+        "HAND_PICKING_AND_SANITATION",
+        "DEEP_ORGANIC_MULCH",
+        "DRIP_IRRIGATION_SOIL_LEVEL"
+      ],
+      "regional_pests": [
+        "slugs",
+        "snails",
+        "aphids",
+        "downy_mildew",
+        "bottom_rot",
+        "lettuce_drop"
+      ],
+      "thrive_summary": "Mild temperatures and few extreme heat days give the maritime Pacific Northwest one of the longest outdoor leaf lettuce seasons in the country. Succession sow from early spring through late summer, and use simple cold frames to stretch crisp harvests well into autumn and mild winters.",
+      "struggle_summary": "Cool, damp maritime weather supports heavy year-round slug and snail feeding along with downy mildew, bottom rot, and lettuce drop. Naturally acidic soils and waterlogged winter beds also restrict growth, while dry midsummer weeks can trigger stress and tipburn without irrigation. Test soil pH and lime toward neutral if acidic, plant in well-drained raised beds with generous spacing, hand-pick slugs and clear garden debris, and keep moisture even with drip watering.",
+      "citations": [
+        {
+          "source_org": "Washington State University Extension",
+          "title": "The Pacific Northwest Gardener's Handbook - Chapter 3: Soil Science",
+          "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-3-soil-science/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Washington State University Extension",
+          "title": "The Pacific Northwest Gardener's Handbook - Chapter 18: Plant Problem Diagnosis",
+          "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-18-plant-problem-diagnosis/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southwest-arid-9a",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "EARLY_BOLTING",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "ALKALINE_SOIL_CHLOROSIS"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "SHADE_CLOTH_30_TO_50PCT",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "RESISTANT_CULTIVAR_SELECTION"
+      ],
+      "regional_pests": [
+        "aphids",
+        "whiteflies",
+        "leafminers",
+        "thrips",
+        "tipburn",
+        "downy_mildew"
+      ],
+      "thrive_summary": "Treat leaf lettuce as a cool-season autumn, winter, and early-spring crop in the low desert. Mild daytime highs and abundant sunshine produce fast, tender harvests between October and March, especially with succession sowings of heat- and tipburn-resistant leaf cultivars.",
+      "struggle_summary": "Prolonged extreme summer heat and intense sun quickly halt germination, force bolting, turn leaves bitter, and drive severe tipburn and rapid drying. Alkaline calcareous soils with caliche layers also limit nutrient uptake and drainage. Shift planting into the cool season, amend raised beds with generous compost, mulch deeply to conserve moisture, deliver steady morning drip irrigation, and hang shade cloth to extend the late-spring and early-autumn harvest edges.",
+      "citations": [
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Arizona Climate Zones and their Application to Growing Plants (az1673)",
+          "url": "https://extension.arizona.edu/publication/arizona-climate-zones-and-their-application-growing-plants",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Managing Caliche in the Home Yard (az1281)",
+          "url": "https://extension.arizona.edu/publication/managing-caliche-home-yard",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UC Statewide Integrated Pest Management Program (UC IPM)",
+          "title": "Lettuce: Heading to Harvest - Pests and their Damage (Desert)",
+          "url": "https://ipm.ucanr.edu/PMG/C441/m441hppestsdsrt.html",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southeast-humid-8b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "EARLY_BOLTING",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "ACIDIC_SOIL_DEFICIENCY",
+        "SANDY_FAST_DRYDOWN"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "DEEP_ORGANIC_MULCH"
+      ],
+      "regional_pests": [
+        "aphids",
+        "cabbage_loopers",
+        "armyworms",
+        "thrips",
+        "downy_mildew",
+        "bottom_rot",
+        "lettuce_drop",
+        "tipburn"
+      ],
+      "thrive_summary": "In the humid Southeast, leaf lettuce shines as a cool-season crop planted from early autumn through late winter and early spring. Mild winters allow outdoor cutting for months, with rapid growth in well-amended garden beds when night temperatures remain cool.",
+      "struggle_summary": "Long, humid summers with warm nights trigger immediate bolting, bitterness, and tipburn, while persistent dew and warmth heighten downy mildew, bottom rot, and caterpillar pressure. Sandy acidic soils also dry quickly and leach nutrients between storms. Shift growing into the cool months, pick cultivars resistant to bolting, downy mildew, and tipburn, adjust soil pH based on testing, space plants widely for airflow, mulch to steady moisture, and use soil-level drip irrigation.",
+      "citations": [
+        {
+          "source_org": "NC State Extension",
+          "title": "Lettuce Production in North Carolina",
+          "url": "https://content.ces.ncsu.edu/lettuce",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Georgia Cooperative Extension",
+          "title": "Troubleshooting Vegetable Production Problems in the Southeast (Circular 1054)",
+          "url": "https://fieldreport.caes.uga.edu/publications/C1054/troubleshooting-vegetable-production-problems-in-the-southeast/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "northeast-5b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "ACIDIC_SOIL_DEFICIENCY",
+        "LATE_SPRING_FROST_RISK",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "EARLY_BOLTING"
+      ],
+      "mitigations": [
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "COLD_FRAME_SEASON_EXTENSION",
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "AFTERNOON_SHADE_PLACEMENT",
+        "RESISTANT_CULTIVAR_SELECTION"
+      ],
+      "regional_pests": [
+        "aphids",
+        "slugs",
+        "flea_beetles",
+        "downy_mildew",
+        "bottom_rot",
+        "tipburn"
+      ],
+      "thrive_summary": "Cool valley summers with relatively few hot days create comfortable conditions for leaf lettuce from spring through early autumn. Regular succession sowings provide steady harvests of mild, tender greens, and simple cold frames let you start earlier in spring and pick later past the first autumn frosts.",
+      "struggle_summary": "Native glacial soils are often strongly acidic and restrict growth until limed toward neutral, while late spring freezes and valley cold-air pockets can nip young seedlings. Humid wet spells encourage downy mildew, bottom rot, and slugs, and brief mid-summer heat waves can spark bolting or tipburn. Test soil pH and amend with lime and compost, protect early plantings with low covers, give rosettes room for airflow, provide afternoon shade during warm weeks, and water evenly at the soil line.",
+      "citations": [
+        {
+          "source_org": "University of New Hampshire Cooperative Extension",
+          "title": "Soil pH and Plant Growth",
+          "url": "https://extension.unh.edu/blog/2025/08/soil-ph-plant-growth",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Minnesota Extension",
+          "title": "Gearing up to Grow: Head lettuce - Fruit and Vegetable News",
+          "url": "https://blog-fruit-vegetable-ipm.extension.umn.edu/2026/04/gearing-up-to-grow-head-lettuce.html",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "high-plains-5a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "ALKALINE_SOIL_CHLOROSIS",
+        "HIGH_CLAY_COMPACTION",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "EARLY_BOLTING",
+        "LATE_SPRING_FROST_RISK"
+      ],
+      "mitigations": [
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "DEEP_ORGANIC_MULCH",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "SHADE_CLOTH_30_TO_50PCT",
+        "WIND_BREAK_SHELTER",
+        "COLD_FRAME_SEASON_EXTENSION"
+      ],
+      "regional_pests": [
+        "aphids",
+        "flea_beetles",
+        "cabbage_loopers",
+        "grasshoppers",
+        "tipburn"
+      ],
+      "thrive_summary": "Crisp spring and autumn weather suits leaf lettuce well across the High Plains, especially with cool nights that help preserve sweet flavor. Sow early once soils are workable and replant in late summer for reliable autumn cuts before hard freezes arrive.",
+      "struggle_summary": "Low humidity, drying winds, and strong high-elevation sun accelerate soil moisture loss, causing bitterness, early bolting, and tipburn during warm spells. Compact alkaline clay soils slow infiltration and can limit micronutrient availability, while sudden spring cold fronts risk frost damage. Build soil structure with regular compost and surface mulch, shelter beds from prevailing winds, use steady drip irrigation, add light shade cloth as summer heat rises, and keep frost covers handy for young spring plantings.",
+      "citations": [
+        {
+          "source_org": "Colorado State University Extension",
+          "title": "Soil pH (GardenNotes #222)",
+          "url": "https://extension.colostate.edu/resource/soil-ph/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Utah State University Extension",
+          "title": "Physiological Problems - Leafy Greens",
+          "url": "https://extension.usu.edu/vegetableguide/leafy-greens/physiological-problems",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "california-mediterranean-9b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "EARLY_BOLTING",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "ALKALINE_SOIL_CHLOROSIS"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "SHADE_CLOTH_30_TO_50PCT",
+        "DEEP_ORGANIC_MULCH",
+        "RAISED_BED_DRAINAGE",
+        "RESISTANT_CULTIVAR_SELECTION"
+      ],
+      "regional_pests": [
+        "aphids",
+        "leafminers",
+        "cabbage_loopers",
+        "armyworms",
+        "thrips",
+        "downy_mildew",
+        "tipburn"
+      ],
+      "thrive_summary": "In interior Mediterranean valleys, leaf lettuce thrives as a cool-season crop grown from autumn through winter and early spring. Cool overcast winter days and fertile valley soils support steady, sweet production with minimal bolt risk until late spring warmth arrives.",
+      "struggle_summary": "Dry summers bring sustained high heat that stops seed germination, triggers immediate bolting and bitterness, and accelerates tipburn. Winter storm events can temporarily waterlog heavy clay basins, and alkaline pockets stress shallow roots. Time plantings for the cool season, grow in raised beds with good drainage, choose slow-bolting cultivars with downy mildew resistance, mulch to hold moisture, use drip irrigation to keep leaves dry, and shade late-spring beds to stretch the harvest.",
+      "citations": [
+        {
+          "source_org": "UC Statewide Integrated Pest Management Program (UC IPM)",
+          "title": "Lettuce / Home and Landscape",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/lettuce/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UC Statewide Integrated Pest Management Program (UC IPM)",
+          "title": "Lettuce: Rosette to Heading - Pests and their Damage",
+          "url": "https://ipm.ucanr.edu/PMG/C441/m441rppests.html",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "subtropical-10b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "EARLY_BOLTING",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "SANDY_FAST_DRYDOWN"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "SHADE_CLOTH_30_TO_50PCT",
+        "RAISED_BED_DRAINAGE",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH"
+      ],
+      "regional_pests": [
+        "aphids",
+        "whiteflies",
+        "leafminers",
+        "armyworms",
+        "downy_mildew",
+        "bottom_rot",
+        "tipburn"
+      ],
+      "thrive_summary": "In frost-free subtropical climates, leaf lettuce is strictly a cool-season dry-period crop planted from late autumn through mid-winter. Cooler evenings and lower rainfall during those months allow tender, mild harvests when fast-growing heat-tolerant leaf varieties are chosen.",
+      "struggle_summary": "Sustained heat, warm nights, and heavy wet-season downpours from late spring through early autumn make outdoor summer lettuce prone to instant bolting, bitter flavor, tipburn, downy mildew, and bottom rot. Coarse alkaline sandy and limestone soils also drain rapidly and leach nutrients during storms. Confine planting to the coolest winter window, grow in compost-rich raised beds with drip irrigation and organic mulch, select heat- and disease-resistant cultivars, and use light shade cloth at both ends of the season.",
+      "citations": [
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "SP 103/VH021: Florida Vegetable Gardening Guide",
+          "url": "https://ask.ifas.ufl.edu/publication/VH021",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "ENH1191/EP452: South Florida Gardening Calendar",
+          "url": "https://ask.ifas.ufl.edu/publication/ep452",
+          "access_date": "2026-12-25"
+        }
+      ]
+    }
+  ]
 }

@@ -114,5 +114,317 @@
       7.5
     ]
   },
-  "regional_notes": []
+  "regional_notes": [
+    {
+      "region_id": "midwest-6a",
+      "baseline_rating": "THRIVES",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "LATE_SPRING_FROST_RISK"
+      ],
+      "mitigations": [
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "START_INDOORS_TRANSPLANT_EARLY"
+      ],
+      "regional_pests": [
+        "Japanese beetles",
+        "spider mites",
+        "powdery mildew",
+        "botrytis blight"
+      ],
+      "thrive_summary": "French marigolds flourish from late spring until first autumn frost in the warm summers and near-neutral silt loams of this region. Full sun, modest fertility, and regular deadheading keep blooms dense along vegetable borders and attract beneficial hoverflies and lacewings all season.",
+      "struggle_summary": "Tender seedlings and transplants are killed by late spring freezes through early May, so wait until frost danger passes or start seed indoors ahead of time. Humid midsummer stretches can invite gray mold and powdery mildew on crowded beds; space plants evenly and water at soil level rather than overhead.",
+      "citations": [
+        {
+          "source_org": "NC State Extension",
+          "title": "Tagetes patula (French Marigold)",
+          "url": "https://plants.ces.ncsu.edu/plants/tagetes-patula/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "The Ohio State University Extension",
+          "title": "You have your soil test results, now what? (Small Space Big Produce)",
+          "url": "https://u.osu.edu/smallspacegardens/2025/05/12/you-have-your-soil-test-results-now-what/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "pnw-maritime-8b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "ACIDIC_SOIL_DEFICIENCY",
+        "WATERLOGGING_ROOT_ROT",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "START_INDOORS_TRANSPLANT_EARLY",
+        "RAISED_BED_DRAINAGE",
+        "WIDE_SPACING_AIRFLOW",
+        "HAND_PICKING_AND_SANITATION",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "slugs",
+        "snails",
+        "botrytis gray mold",
+        "powdery mildew"
+      ],
+      "thrive_summary": "Once soil warms in late spring, French marigolds bloom steadily through the mild, dry midsummer and well into autumn. Raised beds, containers, and the sunniest garden borders help compact plants establish quickly and draw pollinators to neighboring edibles.",
+      "struggle_summary": "Cool, overcast spring soils delay direct-seeded germination, so starting indoors and transplanting after soils warm improves reliability. Persistent moisture encourages slugs and snails on young foliage, while damp nights favor gray mold and powdery mildew; naturally acidic soils also benefit from testing and gentle pH adjustment.",
+      "citations": [
+        {
+          "source_org": "NC State Extension",
+          "title": "Tagetes patula (French Marigold)",
+          "url": "https://plants.ces.ncsu.edu/plants/tagetes-patula/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Washington State University Extension",
+          "title": "The Pacific Northwest Gardener's Handbook - Chapter 3: Soil Science",
+          "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-3-soil-science/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Washington State University Extension",
+          "title": "The Pacific Northwest Gardener's Handbook - Chapter 18: Plant Problem Diagnosis",
+          "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-18-plant-problem-diagnosis/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southwest-arid-9a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "AFTERNOON_SHADE_PLACEMENT",
+        "DEEP_ORGANIC_MULCH",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_SOAKING_MORNING_WATERING",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "spider mites",
+        "thrips",
+        "aphids"
+      ],
+      "thrive_summary": "French marigolds produce bright, long-lasting blooms during the warm spring and autumn shoulder seasons when temperatures stay moderate. Planting in compost-enriched raised beds or containers avoids caliche hardpans and supports healthy root growth and pollinator visits.",
+      "struggle_summary": "Extreme summer heat, intense UV, and dry air slow flowering and stress shallow roots, while hot, dusty conditions trigger heavy spider mite outbreaks on water-stressed leaves. Alkaline soils can limit nutrient uptake; mulch deeply, water slowly in the morning with drip lines, provide afternoon shade during peak summer, and rinse foliage occasionally to discourage mites.",
+      "citations": [
+        {
+          "source_org": "University of California Agriculture and Natural Resources (UC ANR)",
+          "title": "Marigold - UC IPM",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/marigold/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Recognizing and Treating Iron Deficiency in the Home Yard",
+          "url": "https://extension.arizona.edu/publication/recognizing-and-treating-iron-deficiency-home-yard",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southeast-humid-8b",
+      "baseline_rating": "THRIVES",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "ACIDIC_SOIL_DEFICIENCY"
+      ],
+      "mitigations": [
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "spider mites",
+        "aphids",
+        "botrytis blight",
+        "leaf spot",
+        "powdery mildew"
+      ],
+      "thrive_summary": "This long, warm growing season suits French marigolds exceptionally well, providing color from early spring until late autumn. Full sun and well-drained beds support sturdy, compact plants that attract beneficial insects and can help suppress certain root-knot nematodes when grown densely around garden beds.",
+      "struggle_summary": "Persistent summer humidity, heavy dew, and warm nights encourage gray mold, powdery mildew, and leaf spot on densely planted borders. Naturally acidic, sandy coastal plain soils benefit from organic matter and soil testing; water at the root zone, allow generous airflow between plants, and refresh beds during dry spells to reduce spider mite pressure.",
+      "citations": [
+        {
+          "source_org": "Clemson University Cooperative Extension",
+          "title": "How to Grow and Care for Marigolds in South Carolina",
+          "url": "https://hgic.clemson.edu/factsheet/how-to-grow-and-care-for-marigolds-in-south-carolina/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Alabama Cooperative Extension System",
+          "title": "Improving Soil Health Practices in Southeastern US Coastal Plain",
+          "url": "https://www.aces.edu/blog/topics/farming/improving-soil-health-practices-in-southeastern-us-coastal-plain/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "northeast-5b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "LATE_SPRING_FROST_RISK",
+        "ACIDIC_SOIL_DEFICIENCY",
+        "HUMIDITY_BLIGHT_PRESSURE"
+      ],
+      "mitigations": [
+        "START_INDOORS_TRANSPLANT_EARLY",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL"
+      ],
+      "regional_pests": [
+        "Japanese beetles",
+        "slugs",
+        "botrytis blight",
+        "powdery mildew"
+      ],
+      "thrive_summary": "Summer temperatures sit squarely in French marigold's comfort zone, yielding abundant flowers from early summer until the first autumn freeze. Starting seeds indoors a few weeks before transplanting maximizes bloom time during the shorter frost-free window.",
+      "struggle_summary": "Late spring freezes through late May and early autumn frosts shorten outdoor growing time for this tender annual. Unamended soils are often strongly acidic and benefit from testing and liming toward neutral; during humid stretches, avoid overhead watering and keep spacing open so foliage dries quickly.",
+      "citations": [
+        {
+          "source_org": "NC State Extension",
+          "title": "Tagetes patula (French Marigold)",
+          "url": "https://plants.ces.ncsu.edu/plants/tagetes-patula/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of New Hampshire Cooperative Extension",
+          "title": "Soil pH and Plant Growth",
+          "url": "https://extension.unh.edu/blog/2025/08/soil-ph-plant-growth",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "high-plains-5a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "LATE_SPRING_FROST_RISK",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "HIGH_CLAY_COMPACTION"
+      ],
+      "mitigations": [
+        "START_INDOORS_TRANSPLANT_EARLY",
+        "DEEP_ORGANIC_MULCH",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "WIND_BREAK_SHELTER",
+        "DRIP_IRRIGATION_SOIL_LEVEL"
+      ],
+      "regional_pests": [
+        "spider mites",
+        "aphids",
+        "thrips"
+      ],
+      "thrive_summary": "Bright sunshine and warm summer afternoons produce compact, richly colored French marigolds once late spring frost danger passes. Amending beds with compost improves moisture retention and tilth while deadheading keeps blooms coming until early autumn freezes.",
+      "struggle_summary": "Wide daily temperature swings, late spring frosts, drying winds, and occasional hail can damage tender plants without light wind shelter and indoor seed starting. Heavy alkaline clay slows root drainage and can limit iron availability; incorporate organic matter, mulch deeply, and water evenly to reduce spider mite flare-ups in dry air.",
+      "citations": [
+        {
+          "source_org": "NC State Extension",
+          "title": "Tagetes patula (French Marigold)",
+          "url": "https://plants.ces.ncsu.edu/plants/tagetes-patula/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Colorado State University Extension",
+          "title": "Soil pH (GardenNotes #222)",
+          "url": "https://extension.colostate.edu/resource/soil-ph/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "california-mediterranean-9b",
+      "baseline_rating": "THRIVES",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "AFTERNOON_SHADE_PLACEMENT"
+      ],
+      "regional_pests": [
+        "spider mites",
+        "snails",
+        "aphids",
+        "thrips"
+      ],
+      "thrive_summary": "A long frost-free season, abundant sunshine, and low summer humidity make French marigolds an easy, dependable edging and companion plant from early spring into late autumn. Deep valley loams support strong flowering with light, steady watering and minimal fertilizer.",
+      "struggle_summary": "Prolonged dry-summer heat waves dry out shallow roots quickly and encourage spider mites, especially along hot walkways or dusty borders. Use mulch and soil-level drip irrigation to maintain even moisture, offer light afternoon shade during extreme heat, and check leaf undersides weekly for stippling or fine webbing.",
+      "citations": [
+        {
+          "source_org": "University of California Agriculture and Natural Resources (UC ANR)",
+          "title": "Marigold - UC IPM",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/marigold/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "USDA Climate Hubs",
+          "title": "Climate Change and Winter Chill",
+          "url": "https://www.climatehubs.usda.gov/sites/default/files/Chill%20Hours%20Ag%20FS%20_%20120620.pdf",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "subtropical-10b",
+      "baseline_rating": "THRIVES",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "SANDY_FAST_DRYDOWN"
+      ],
+      "mitigations": [
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "spider mites",
+        "thrips",
+        "whiteflies",
+        "botrytis blight",
+        "leaf spot"
+      ],
+      "thrive_summary": "With rare frost and mild winters, French marigolds perform nearly year-round here, shining brightest during the warm, drier autumn through spring months. Full sun and organic-rich raised beds or containers keep compact plants blooming continuously for pollinators and vegetable borders.",
+      "struggle_summary": "During the wet, humid summer season, heavy downpours leach nutrients from fast-draining sandy soils while promoting fungal leaf spots and gray mold on dense canopies. Alkaline soils over limestone can also limit micronutrients; mulch to buffer moisture swings, space plants for steady airflow, and water at soil level during dry winter spells.",
+      "citations": [
+        {
+          "source_org": "UF/IFAS Extension Gardening Solutions",
+          "title": "Marigolds",
+          "url": "https://gardeningsolutions.ifas.ufl.edu/plants/ornamentals/marigolds/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "ENH1191/EP452: South Florida Gardening Calendar",
+          "url": "https://ask.ifas.ufl.edu/publication/ep452",
+          "access_date": "2026-12-25"
+        }
+      ]
+    }
+  ]
 }
