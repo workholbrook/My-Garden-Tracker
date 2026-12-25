@@ -1,0 +1,123 @@
+{
+  "id": "pole_bean",
+  "common_name": "Pole Bean",
+  "short_label": "PoleBean",
+  "scientific_name": "Phaseolus vulgaris",
+  "botanical_family": "Fabaceae",
+  "plant_role": "primary",
+  "guild_roles": [
+    "nitrogen_fixer",
+    "vertical_vine"
+  ],
+  "lifecycle": "annual",
+  "lifecycle_zone_mode": "THERMAL_WINDOW_ANNUAL",
+  "phenology": {
+    "frost_tolerance": "tender",
+    "min_soil_germ_f": 60,
+    "frost_kill_f": 32,
+    "bolt_temp_f": 90,
+    "spring_window_frost_offset_days": [
+      7,
+      65
+    ],
+    "fall_window_frost_offset_days": [
+      -75,
+      -60
+    ],
+    "days_to_germinate": [
+      7,
+      10
+    ],
+    "days_to_culinary": [
+      60,
+      70
+    ],
+    "days_to_botanical_seed": 95,
+    "is_multi_harvest": true,
+    "gdd_base_f": 50,
+    "gdd_to_culinary": 1150
+  },
+  "geometry": {
+    "canopy_stratum": "L2",
+    "extinction_k": 0.65,
+    "spacing_in": 6,
+    "footprint_fu": 0.5,
+    "trellis_fu": 1.0,
+    "needs_support": true,
+    "mature_dims_in": {
+      "h": 96,
+      "w": 14,
+      "rd": 30
+    }
+  },
+  "soil_ecology": {
+    "root_depth_class": "R3",
+    "ph_range": [
+      6.0,
+      6.8
+    ],
+    "sun_hours": {
+      "min": 6,
+      "ideal": 8
+    },
+    "water_in_per_week": 1.0,
+    "amf_host": true,
+    "n_fixer": true,
+    "drainage_sensitivity": "moderate"
+  },
+  "cultivation": {
+    "propagation_methods": [
+      "direct_sow"
+    ],
+    "safety_flags": [
+      "RHIZOBIA_INOCULANT_TIP"
+    ],
+    "notes": "Active twiner; climbs 7-8 ft poles or sturdy corn stalks."
+  },
+  "thermal_envelope": {
+    "min_soil_germ_f": 60,
+    "opt_soil_germ_f": 75,
+    "optimal_air_f": [
+      65,
+      80
+    ],
+    "bolt_or_drop_temp_f": 90
+  },
+  "container_specs": {
+    "suitable": true,
+    "min_depth_in": 12,
+    "min_volume_gal": 5,
+    "overwinter_zone_penalty": 0
+  },
+  "safety": {
+    "pet_toxicity": "non_toxic",
+    "human_edible_parts": [
+      "immature_pods",
+      "cooked_mature_seeds"
+    ],
+    "toxic_parts": [
+      "raw_mature_seeds"
+    ],
+    "toxic_lookalike_warning": null,
+    "safety_flags": [
+      "RHIZOBIA_INOCULANT_TIP",
+      "COOK_MATURE_DRY_SEEDS"
+    ]
+  },
+  "suitability_envelope": {
+    "winter_min_f": null,
+    "summer_heat_days_max": 60,
+    "chill_hours_min": null,
+    "chill_hours_max": null,
+    "humidity_blight_risk": "high",
+    "ph_optimal": [
+      6.0,
+      6.8
+    ],
+    "ph_tolerable": [
+      5.8,
+      7.0
+    ]
+  },
+  "regional_notes": []
+}

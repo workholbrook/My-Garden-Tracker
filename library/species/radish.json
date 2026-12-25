@@ -1,0 +1,116 @@
+{
+  "id": "radish",
+  "common_name": "Spring Radish",
+  "short_label": "Radish",
+  "scientific_name": "Raphanus sativus",
+  "botanical_family": "Brassicaceae",
+  "plant_role": "primary",
+  "guild_roles": [
+    "relay_crop"
+  ],
+  "lifecycle": "annual",
+  "lifecycle_zone_mode": "THERMAL_WINDOW_ANNUAL",
+  "phenology": {
+    "frost_tolerance": "hardy",
+    "min_soil_germ_f": 45,
+    "frost_kill_f": 25,
+    "bolt_temp_f": 75,
+    "spring_window_frost_offset_days": [
+      -35,
+      -7
+    ],
+    "fall_window_frost_offset_days": [
+      -45,
+      -25
+    ],
+    "days_to_germinate": [
+      3,
+      7
+    ],
+    "days_to_culinary": [
+      22,
+      30
+    ],
+    "days_to_botanical_seed": 75,
+    "is_multi_harvest": false,
+    "gdd_base_f": 40,
+    "gdd_to_culinary": 450
+  },
+  "geometry": {
+    "canopy_stratum": "L0",
+    "extinction_k": 0.5,
+    "spacing_in": 3,
+    "footprint_fu": 0.1,
+    "trellis_fu": 0,
+    "needs_support": false,
+    "mature_dims_in": {
+      "h": 6,
+      "w": 4,
+      "rd": 6
+    }
+  },
+  "soil_ecology": {
+    "root_depth_class": "R1",
+    "ph_range": [
+      6.0,
+      7.0
+    ],
+    "sun_hours": {
+      "min": 4,
+      "ideal": 6
+    },
+    "water_in_per_week": 1.0,
+    "amf_host": false,
+    "n_fixer": false,
+    "drainage_sensitivity": "moderate"
+  },
+  "cultivation": {
+    "propagation_methods": [
+      "direct_sow"
+    ],
+    "safety_flags": [],
+    "notes": "Fast relay crop to tuck around young transplants."
+  },
+  "thermal_envelope": {
+    "min_soil_germ_f": 45,
+    "opt_soil_germ_f": 70,
+    "optimal_air_f": [
+      50,
+      65
+    ],
+    "bolt_or_drop_temp_f": 75
+  },
+  "container_specs": {
+    "suitable": true,
+    "min_depth_in": 6,
+    "min_volume_gal": 1,
+    "overwinter_zone_penalty": 0
+  },
+  "safety": {
+    "pet_toxicity": "non_toxic",
+    "human_edible_parts": [
+      "root",
+      "leaves",
+      "seed_pods"
+    ],
+    "toxic_parts": [],
+    "toxic_lookalike_warning": null,
+    "safety_flags": []
+  },
+  "suitability_envelope": {
+    "winter_min_f": null,
+    "summer_heat_days_max": null,
+    "chill_hours_min": null,
+    "chill_hours_max": null,
+    "humidity_blight_risk": "moderate",
+    "ph_optimal": [
+      6.0,
+      7.0
+    ],
+    "ph_tolerable": [
+      5.5,
+      7.5
+    ]
+  },
+  "regional_notes": []
+}

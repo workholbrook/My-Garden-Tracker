@@ -1,0 +1,116 @@
+{
+  "id": "spinach",
+  "common_name": "Spinach",
+  "short_label": "Spinach",
+  "scientific_name": "Spinacia oleracea",
+  "botanical_family": "Amaranthaceae",
+  "plant_role": "primary",
+  "guild_roles": [
+    "leafy_green"
+  ],
+  "lifecycle": "annual",
+  "lifecycle_zone_mode": "THERMAL_WINDOW_ANNUAL",
+  "phenology": {
+    "frost_tolerance": "hardy",
+    "min_soil_germ_f": 40,
+    "frost_kill_f": 20,
+    "bolt_temp_f": 75,
+    "spring_window_frost_offset_days": [
+      -42,
+      -14
+    ],
+    "fall_window_frost_offset_days": [
+      -60,
+      -35
+    ],
+    "days_to_germinate": [
+      5,
+      14
+    ],
+    "days_to_culinary": [
+      35,
+      45
+    ],
+    "days_to_botanical_seed": 75,
+    "is_multi_harvest": true,
+    "gdd_base_f": 38,
+    "gdd_to_culinary": 550
+  },
+  "geometry": {
+    "canopy_stratum": "L0",
+    "extinction_k": 0.5,
+    "spacing_in": 6,
+    "footprint_fu": 0.25,
+    "trellis_fu": 0,
+    "needs_support": false,
+    "mature_dims_in": {
+      "h": 8,
+      "w": 8,
+      "rd": 8
+    }
+  },
+  "soil_ecology": {
+    "root_depth_class": "R1",
+    "ph_range": [
+      6.5,
+      7.5
+    ],
+    "sun_hours": {
+      "min": 3,
+      "ideal": 6
+    },
+    "water_in_per_week": 1.0,
+    "drainage_sensitivity": "moderate",
+    "amf_host": false,
+    "n_fixer": false
+  },
+  "cultivation": {
+    "propagation_methods": [
+      "direct_sow",
+      "transplant"
+    ],
+    "safety_flags": [],
+    "notes": "Ideal for cool spring, fall, or cold frames."
+  },
+  "thermal_envelope": {
+    "min_soil_germ_f": 40,
+    "opt_soil_germ_f": 65,
+    "optimal_air_f": [
+      50,
+      65
+    ],
+    "bolt_or_drop_temp_f": 75
+  },
+  "container_specs": {
+    "suitable": true,
+    "min_depth_in": 8,
+    "min_volume_gal": 2,
+    "overwinter_zone_penalty": 0
+  },
+  "safety": {
+    "pet_toxicity": "unknown_verify",
+    "human_edible_parts": [
+      "leaves",
+      "stems"
+    ],
+    "toxic_parts": [],
+    "toxic_lookalike_warning": null,
+    "safety_flags": []
+  },
+  "suitability_envelope": {
+    "winter_min_f": null,
+    "summer_heat_days_max": null,
+    "chill_hours_min": null,
+    "chill_hours_max": null,
+    "humidity_blight_risk": "high",
+    "ph_optimal": [
+      6.5,
+      7.5
+    ],
+    "ph_tolerable": [
+      6.0,
+      7.8
+    ]
+  },
+  "regional_notes": []
+}

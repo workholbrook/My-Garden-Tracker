@@ -1,0 +1,117 @@
+{
+  "id": "lettuce",
+  "common_name": "Leaf Lettuce",
+  "short_label": "Lettuce",
+  "scientific_name": "Lactuca sativa",
+  "botanical_family": "Asteraceae",
+  "plant_role": "primary",
+  "guild_roles": [
+    "leafy_green",
+    "groundcover"
+  ],
+  "lifecycle": "annual",
+  "lifecycle_zone_mode": "THERMAL_WINDOW_ANNUAL",
+  "phenology": {
+    "frost_tolerance": "semi_hardy",
+    "min_soil_germ_f": 40,
+    "frost_kill_f": 26,
+    "bolt_temp_f": 75,
+    "spring_window_frost_offset_days": [
+      -30,
+      14
+    ],
+    "fall_window_frost_offset_days": [
+      -60,
+      -35
+    ],
+    "days_to_germinate": [
+      4,
+      10
+    ],
+    "days_to_culinary": [
+      30,
+      50
+    ],
+    "days_to_botanical_seed": 80,
+    "is_multi_harvest": true,
+    "gdd_base_f": 40,
+    "gdd_to_culinary": 600
+  },
+  "geometry": {
+    "canopy_stratum": "L0",
+    "extinction_k": 0.55,
+    "spacing_in": 8,
+    "footprint_fu": 0.25,
+    "trellis_fu": 0,
+    "needs_support": false,
+    "mature_dims_in": {
+      "h": 8,
+      "w": 10,
+      "rd": 8
+    }
+  },
+  "soil_ecology": {
+    "root_depth_class": "R1",
+    "ph_range": [
+      6.0,
+      6.8
+    ],
+    "sun_hours": {
+      "min": 3,
+      "ideal": 6
+    },
+    "water_in_per_week": 1.0,
+    "amf_host": true,
+    "n_fixer": false,
+    "drainage_sensitivity": "moderate"
+  },
+  "cultivation": {
+    "propagation_methods": [
+      "direct_sow",
+      "transplant"
+    ],
+    "safety_flags": [],
+    "notes": "Cut-and-come-again outer leaves; likes afternoon shade in summer."
+  },
+  "thermal_envelope": {
+    "min_soil_germ_f": 40,
+    "opt_soil_germ_f": 75,
+    "optimal_air_f": [
+      55,
+      65
+    ],
+    "bolt_or_drop_temp_f": 75
+  },
+  "container_specs": {
+    "suitable": true,
+    "min_depth_in": 6,
+    "min_volume_gal": 1,
+    "overwinter_zone_penalty": 0
+  },
+  "safety": {
+    "pet_toxicity": "non_toxic",
+    "human_edible_parts": [
+      "leaves",
+      "stems"
+    ],
+    "toxic_parts": [],
+    "toxic_lookalike_warning": null,
+    "safety_flags": []
+  },
+  "suitability_envelope": {
+    "winter_min_f": null,
+    "summer_heat_days_max": null,
+    "chill_hours_min": null,
+    "chill_hours_max": null,
+    "humidity_blight_risk": "moderate",
+    "ph_optimal": [
+      6.0,
+      6.8
+    ],
+    "ph_tolerable": [
+      5.8,
+      7.2
+    ]
+  },
+  "regional_notes": []
+}
