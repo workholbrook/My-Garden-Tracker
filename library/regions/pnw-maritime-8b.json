@@ -1,0 +1,94 @@
+{
+  "region_id": "pnw-maritime-8b",
+  "display_name": "Pacific Northwest Maritime (Zone 8b)",
+  "usda_zones": [
+    "8b"
+  ],
+  "koppen_class": "Csb",
+  "moisture_regime": "maritime",
+  "ahs_heat_zone": 3,
+  "modern_heat_days_over_86f": 10.5,
+  "chill_hours_range": {
+    "min_hours": 900,
+    "max_hours": 1200
+  },
+  "frost_dates": {
+    "spring": {
+      "p10": "02-05",
+      "p50": "03-02",
+      "p90": "03-23"
+    },
+    "fall": {
+      "p10": "11-06",
+      "p50": "11-23",
+      "p90": "12-15"
+    }
+  },
+  "monthly_temp_curve_f": [
+    { "month": 1, "avg_low_f": 37.7, "avg_mean_f": 42.8, "avg_high_f": 48.0 },
+    { "month": 2, "avg_low_f": 37.7, "avg_mean_f": 44.0, "avg_high_f": 50.3 },
+    { "month": 3, "avg_low_f": 39.9, "avg_mean_f": 47.1, "avg_high_f": 54.2 },
+    { "month": 4, "avg_low_f": 43.3, "avg_mean_f": 51.3, "avg_high_f": 59.3 },
+    { "month": 5, "avg_low_f": 48.7, "avg_mean_f": 57.5, "avg_high_f": 66.3 },
+    { "month": 6, "avg_low_f": 53.0, "avg_mean_f": 62.0, "avg_high_f": 71.1 },
+    { "month": 7, "avg_low_f": 56.8, "avg_mean_f": 67.1, "avg_high_f": 77.4 },
+    { "month": 8, "avg_low_f": 57.2, "avg_mean_f": 67.4, "avg_high_f": 77.6 },
+    { "month": 9, "avg_low_f": 53.6, "avg_mean_f": 62.6, "avg_high_f": 71.6 },
+    { "month": 10, "avg_low_f": 47.0, "avg_mean_f": 53.8, "avg_high_f": 60.5 },
+    { "month": 11, "avg_low_f": 40.9, "avg_mean_f": 46.5, "avg_high_f": 52.1 },
+    { "month": 12, "avg_low_f": 37.1, "avg_mean_f": 42.0, "avg_high_f": 47.0 }
+  ],
+  "season_pattern": "maritime_mild_wet_winter",
+  "baseline_soils": [
+    "Glacial till, outwash gravelly sandy loams, and silt-rich valley alluvial loams",
+    "Naturally acidic soils (typically pH 5.2-6.2) leached by heavy cool-season rainfall",
+    "Slow-warming, waterlogged soils in poorly drained lowlands from autumn through mid-spring",
+    "Low native available nitrogen and phosphorus retention in coarse outwash terraces requiring regular organic matter management"
+  ],
+  "regional_hazards": [
+    "Prolonged cool, overcast wet winters causing root rot (Phytophthora), crown rot, and nutrient leaching",
+    "High late blight (Phytophthora infestans) pressure on tomatoes and potatoes during cool, damp maritime periods",
+    "Fungal foliar and fruit diseases including apple scab, brown rot, peach leaf curl, and powdery mildew",
+    "Heavy year-round slug and snail pressure favored by mild, moist maritime conditions",
+    "Dry midsummer drought window (July-August) stressing shallow-rooted crops without supplemental irrigation",
+    "Periodic brief arctic outflow freezes (below 20 F) that can damage marginal broadleaf evergreens and early blossoms",
+    "Limited summer heat units slowing maturation of long-season warm-weather crops"
+  ],
+  "citations": [
+    {
+      "source_org": "NOAA National Centers for Environmental Information (NCEI)",
+      "title": "Summary of Monthly Normals 1991-2020 (Station USW00024233)",
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&stations=USW00024233&format=pdf",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-24"
+    },
+    {
+      "source_org": "NOAA National Centers for Environmental Information (NCEI)",
+      "title": "Summary of Annual/Seasonal Normals 1991-2020 Freeze Data (Station USW00024233)",
+      "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-annualseasonal-1991-2020&stations=USW00024233&format=pdf",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-24"
+    },
+    {
+      "source_org": "USDA Agricultural Research Service",
+      "title": "2023 USDA Plant Hardiness Zone Map",
+      "url": "https://planthardiness.ars.usda.gov/",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-24"
+    },
+    {
+      "source_org": "Washington State University Extension",
+      "title": "The Pacific Northwest Gardener's Handbook - Chapter 3: Soil Science",
+      "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-3-soil-science/",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-24"
+    },
+    {
+      "source_org": "Washington State University Extension",
+      "title": "The Pacific Northwest Gardener's Handbook - Chapter 18: Plant Problem Diagnosis",
+      "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-18-plant-problem-diagnosis/",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-24"
+    }
+  ]
+}

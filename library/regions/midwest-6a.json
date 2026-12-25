@@ -1,0 +1,96 @@
+{
+  "region_id": "midwest-6a",
+  "display_name": "Lower Midwest Continental (Zone 6a)",
+  "usda_zones": ["6a"],
+  "koppen_class": "Dfa",
+  "moisture_regime": "humid",
+  "ahs_heat_zone": 6,
+  "modern_heat_days_over_86f": 48,
+  "chill_hours_range": {
+    "min_hours": 1000,
+    "max_hours": 1400
+  },
+  "frost_dates": {
+    "spring": {
+      "p10": "04-06",
+      "p50": "04-22",
+      "p90": "05-10"
+    },
+    "fall": {
+      "p10": "10-05",
+      "p50": "10-18",
+      "p90": "11-01"
+    }
+  },
+  "monthly_temp_curve_f": [
+    { "month": 1, "avg_low_f": 22.0, "avg_mean_f": 29.6, "avg_high_f": 37.1 },
+    { "month": 2, "avg_low_f": 24.2, "avg_mean_f": 32.5, "avg_high_f": 40.8 },
+    { "month": 3, "avg_low_f": 32.0, "avg_mean_f": 41.6, "avg_high_f": 51.1 },
+    { "month": 4, "avg_low_f": 42.2, "avg_mean_f": 53.2, "avg_high_f": 64.1 },
+    { "month": 5, "avg_low_f": 52.4, "avg_mean_f": 63.3, "avg_high_f": 74.1 },
+    { "month": 6, "avg_low_f": 61.6, "avg_mean_f": 71.9, "avg_high_f": 82.2 },
+    { "month": 7, "avg_low_f": 65.4, "avg_mean_f": 75.4, "avg_high_f": 85.4 },
+    { "month": 8, "avg_low_f": 63.9, "avg_mean_f": 74.0, "avg_high_f": 84.1 },
+    { "month": 9, "avg_low_f": 56.5, "avg_mean_f": 67.2, "avg_high_f": 77.8 },
+    { "month": 10, "avg_low_f": 44.8, "avg_mean_f": 55.2, "avg_high_f": 65.5 },
+    { "month": 11, "avg_low_f": 35.0, "avg_mean_f": 43.6, "avg_high_f": 52.3 },
+    { "month": 12, "avg_low_f": 27.4, "avg_mean_f": 34.5, "avg_high_f": 41.5 }
+  ],
+  "season_pattern": "four_season_cold_winter",
+  "baseline_soils": [
+    "Moderately deep silt loam and silty clay loam derived from glacial till over dolomitic limestone parent material",
+    "Dense clay-loam subsoils prone to compaction and slow spring drainage in low-lying or level areas",
+    "Alluvial silt loams along river bottomlands and terraces with deeper drainage profiles",
+    "Baseline garden soil pH commonly slightly acidic to neutral (6.0-6.8), though localized calcareous spots exceed 7.0"
+  ],
+  "regional_hazards": [
+    "Late spring radiative freezes through early May that can injure tender transplants and early fruit blossoms",
+    "Severe spring and summer thunderstorms bringing damaging straight-line winds, heavy rain, and occasional hail",
+    "Prolonged high-humidity summer stretches promoting foliar fungal disease pressure on susceptible crops",
+    "Winter freeze-thaw cycles and saturated soils that increase frost heaving and root stress on shallow-rooted perennials",
+    "Intermittent late-summer dry spells and short-term agricultural drought despite humid annual precipitation",
+    "Warm nighttime lows during peak summer heat waves that can reduce pollination and fruit set"
+  ],
+  "citations": [
+    {
+      "source_org": "NOAA National Centers for Environmental Information (NCEI)",
+      "title": "U.S. Climate Normals (1991-2020 Monthly Station Normals)",
+      "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-24"
+    },
+    {
+      "source_org": "NOAA National Weather Service",
+      "title": "Spring Frost Freeze Program - Regional Freeze Probability Tables",
+      "url": "https://www.weather.gov/iln/springfrostfreeze",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-24"
+    },
+    {
+      "source_org": "NOAA National Weather Service",
+      "title": "Fall Frost/Freeze Information - Regional Freeze Probability Tables",
+      "url": "https://www.weather.gov/iln/fallfrostfreeze",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-24"
+    },
+    {
+      "source_org": "USDA Climate Hubs",
+      "title": "Climate Change Impacts on Ohio Agriculture",
+      "url": "https://www.climatehubs.usda.gov/sites/default/files/Climate%20Change%20Impacts%20on%20Ohio%20Agriculture.pdf",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-24"
+    },
+    {
+      "source_org": "The Ohio State University Extension",
+      "title": "Midwest Home Fruit Production Guide",
+      "url": "https://extensionpubs.osu.edu/midwest-home-fruit-production-guide/",
+      "access_date": "2026-12-24"
+    },
+    {
+      "source_org": "The Ohio State University Extension",
+      "title": "You have your soil test results, now what? (Small Space Big Produce)",
+      "url": "https://u.osu.edu/smallspacegardens/2025/05/12/you-have-your-soil-test-results-now-what/",
+      "access_date": "2026-12-24"
+    }
+  ]
+}
