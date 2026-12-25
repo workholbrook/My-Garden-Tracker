@@ -1,0 +1,93 @@
+{
+  "region_id": "southwest-arid-9a",
+  "display_name": "Southwest Arid Desert (Zone 9a)",
+  "usda_zones": ["9a"],
+  "koppen_class": "BWh",
+  "moisture_regime": "arid",
+  "ahs_heat_zone": 10,
+  "modern_heat_days_over_86f": 179,
+  "chill_hours_range": {
+    "min_hours": 250,
+    "max_hours": 400
+  },
+  "frost_dates": {
+    "spring": {
+      "p10": "01-04",
+      "p50": "02-05",
+      "p90": "03-02"
+    },
+    "fall": {
+      "p10": "11-21",
+      "p50": "12-09",
+      "p90": "01-03"
+    }
+  },
+  "monthly_temp_curve_f": [
+    { "month": 1, "avg_low_f": 40.8, "avg_mean_f": 53.6, "avg_high_f": 66.5 },
+    { "month": 2, "avg_low_f": 43.2, "avg_mean_f": 56.2, "avg_high_f": 69.2 },
+    { "month": 3, "avg_low_f": 48.0, "avg_mean_f": 61.9, "avg_high_f": 75.8 },
+    { "month": 4, "avg_low_f": 53.3, "avg_mean_f": 68.1, "avg_high_f": 82.9 },
+    { "month": 5, "avg_low_f": 61.8, "avg_mean_f": 76.8, "avg_high_f": 91.8 },
+    { "month": 6, "avg_low_f": 71.1, "avg_mean_f": 86.1, "avg_high_f": 101.2 },
+    { "month": 7, "avg_low_f": 76.3, "avg_mean_f": 88.2, "avg_high_f": 100.2 },
+    { "month": 8, "avg_low_f": 75.2, "avg_mean_f": 86.9, "avg_high_f": 98.6 },
+    { "month": 9, "avg_low_f": 70.4, "avg_mean_f": 82.8, "avg_high_f": 95.1 },
+    { "month": 10, "avg_low_f": 59.0, "avg_mean_f": 72.6, "avg_high_f": 86.3 },
+    { "month": 11, "avg_low_f": 47.9, "avg_mean_f": 61.5, "avg_high_f": 75.1 },
+    { "month": 12, "avg_low_f": 40.5, "avg_mean_f": 53.0, "avg_high_f": 65.5 }
+  ],
+  "season_pattern": "hot_arid_bimodal",
+  "baseline_soils": [
+    "Alkaline calcareous sandy loams and gravelly alluvial soils (typically pH 7.8-8.5) with very low native organic matter",
+    "Subsurface calcium carbonate (caliche) hardpans and concretions that restrict root penetration, impede water drainage, and limit iron availability",
+    "Elevated soluble salts and sodium buildup in poorly leached beds irrigated with mineral-rich water"
+  ],
+  "regional_hazards": [
+    "Extreme summer heat and intense solar UV radiation (averaging 68 days at or above 100 F annually) causing sunscald, blossom drop, and heat stress",
+    "Foresummer arid drought (April-June) followed by intense bimodal summer monsoon thunderstorms, flash runoff, and gusty winds",
+    "Very low relative humidity and high evapotranspiration driving rapid soil moisture depletion and leaf scorch",
+    "Large diurnal temperature swings and occasional winter radiation freezes or unseasonal late-spring frosts",
+    "High soil alkalinity and caliche layers causing iron chlorosis in non-desert-adapted crops and perennials"
+  ],
+  "citations": [
+    {
+      "source_org": "NOAA National Weather Service",
+      "title": "Monthly and Daily Normals (1991-2020) and Extremes (USW00023160)",
+      "url": "https://www.weather.gov/twc/TucsonMonthlyNormalExtremes",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-24"
+    },
+    {
+      "source_org": "USDA Agricultural Research Service",
+      "title": "2023 USDA Plant Hardiness Zone Map",
+      "url": "https://planthardiness.ars.usda.gov/",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-24"
+    },
+    {
+      "source_org": "University of Arizona Cooperative Extension",
+      "title": "Arizona Climate Zones and their Application to Growing Plants (az1673)",
+      "url": "https://extension.arizona.edu/publication/arizona-climate-zones-and-their-application-growing-plants",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-24"
+    },
+    {
+      "source_org": "University of Arizona Cooperative Extension",
+      "title": "Managing Caliche in the Home Yard (az1281)",
+      "url": "https://extension.arizona.edu/publication/managing-caliche-home-yard",
+      "access_date": "2026-12-24"
+    },
+    {
+      "source_org": "University of Arizona Cooperative Extension",
+      "title": "Growing Figs in the Home Garden (Low-Desert Chill Hours)",
+      "url": "https://extension.arizona.edu/publication/growing-figs-home-garden",
+      "access_date": "2026-12-24"
+    },
+    {
+      "source_org": "University of Arizona Cooperative Extension",
+      "title": "Recognizing and Treating Iron Deficiency in the Home Yard",
+      "url": "https://extension.arizona.edu/publication/recognizing-and-treating-iron-deficiency-home-yard",
+      "access_date": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "region_id": "southeast-humid-8b",
+  "display_name": "Southeast Humid Subtropical (Zone 8b)",
+  "usda_zones": ["8b"],
+  "koppen_class": "Cfa",
+  "moisture_regime": "humid",
+  "ahs_heat_zone": 8,
+  "modern_heat_days_over_86f": 110,
+  "chill_hours_range": {
+    "min_hours": 450,
+    "max_hours": 750
+  },
+  "frost_dates": {
+    "spring": {
+      "p10": "02-22",
+      "p50": "03-14",
+      "p90": "04-01"
+    },
+    "fall": {
+      "p10": "11-04",
+      "p50": "11-18",
+      "p90": "12-06"
+    }
+  },
+  "monthly_temp_curve_f": [
+    { "month": 1, "avg_low_f": 37.0, "avg_mean_f": 48.5, "avg_high_f": 60.0 },
+    { "month": 2, "avg_low_f": 40.4, "avg_mean_f": 52.6, "avg_high_f": 64.7 },
+    { "month": 3, "avg_low_f": 47.0, "avg_mean_f": 59.5, "avg_high_f": 72.0 },
+    { "month": 4, "avg_low_f": 53.0, "avg_mean_f": 66.0, "avg_high_f": 79.0 },
+    { "month": 5, "avg_low_f": 61.3, "avg_mean_f": 73.7, "avg_high_f": 86.0 },
+    { "month": 6, "avg_low_f": 69.0, "avg_mean_f": 80.5, "avg_high_f": 92.0 },
+    { "month": 7, "avg_low_f": 72.1, "avg_mean_f": 82.9, "avg_high_f": 93.7 },
+    { "month": 8, "avg_low_f": 71.0, "avg_mean_f": 82.5, "avg_high_f": 94.0 },
+    { "month": 9, "avg_low_f": 66.0, "avg_mean_f": 77.5, "avg_high_f": 89.0 },
+    { "month": 10, "avg_low_f": 55.0, "avg_mean_f": 67.5, "avg_high_f": 80.0 },
+    { "month": 11, "avg_low_f": 43.0, "avg_mean_f": 56.5, "avg_high_f": 70.0 },
+    { "month": 12, "avg_low_f": 39.0, "avg_mean_f": 50.5, "avg_high_f": 61.9 }
+  ],
+  "season_pattern": "humid_long_summer",
+  "baseline_soils": [
+    "Deep, highly weathered coastal plain Ultisols with sandy loam to loamy sand surface horizons over clay-enriched subsoils",
+    "Naturally acidic soil pH with low base saturation, low organic matter, and high nutrient leaching potential during heavy rainfall",
+    "Poorly to moderately drained lowland flatwoods soils (Spodosols and wet Ultisols) prone to seasonal high water tables and surface compaction",
+    "Inherently phosphorus-deficient upland profiles that benefit from regular organic amendments, cover cropping, and soil-test-guided liming"
+  ],
+  "regional_hazards": [
+    "Prolonged summer heat stress and elevated overnight humidity that stall fruit set on heat-sensitive cool-season and solanaceous crops",
+    "High fungal and bacterial disease pressure driven by persistent humidity, heavy dew, and warm nighttime temperatures",
+    "Late-winter warm spells followed by sudden spring radiative frosts and freeze events that damage early blossoms and tender transplants",
+    "Tropical storm and remnant hurricane wind, intense rainfall, flash flooding, and waterlogging from summer into early autumn",
+    "Periodic mid-to-late-summer short-term drought cycles on fast-draining sandy surface horizons between convective thunderstorms",
+    "Root-knot nematode and warm-season insect pest pressure supported by mild winters with limited hard-freeze suppression"
+  ],
+  "citations": [
+    {
+      "source_org": "NOAA National Centers for Environmental Information (NCEI)",
+      "title": "U.S. Climate Normals (1991-2020)",
+      "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-24"
+    },
+    {
+      "source_org": "USDA Agricultural Research Service (ARS)",
+      "title": "2023 USDA Plant Hardiness Zone Map",
+      "url": "https://planthardiness.ars.usda.gov/",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-24"
+    },
+    {
+      "source_org": "Clemson University Cooperative Extension",
+      "title": "Understanding Chill Hours for Fruit and Nut Trees in South Carolina (HGIC 1366)",
+      "url": "https://hgic.clemson.edu/factsheet/understanding-chill-hours-for-fruit-and-nut-trees-in-south-carolina/",
+      "access_date": "2026-12-24"
+    },
+    {
+      "source_org": "Alabama Cooperative Extension System",
+      "title": "Improving Soil Health Practices in Southeastern US Coastal Plain",
+      "url": "https://www.aces.edu/blog/topics/farming/improving-soil-health-practices-in-southeastern-us-coastal-plain/",
+      "access_date": "2026-12-24"
+    },
+    {
+      "source_org": "University of Georgia Cooperative Extension",
+      "title": "Troubleshooting Vegetable Production Problems in the Southeast (Circular 1054)",
+      "url": "https://fieldreport.caes.uga.edu/publications/C1054/troubleshooting-vegetable-production-problems-in-the-southeast/",
+      "access_date": "2026-12-24"
+    }
+  ]
+}
