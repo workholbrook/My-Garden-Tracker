@@ -1,0 +1,95 @@
+{
+  "region_id": "high-plains-5a",
+  "display_name": "High Plains Semi-Arid (Zone 5a)",
+  "usda_zones": ["5a"],
+  "koppen_class": "BSk",
+  "moisture_regime": "semi_arid",
+  "ahs_heat_zone": 5,
+  "modern_heat_days_over_86f": 42,
+  "chill_hours_range": {
+    "min_hours": 1100,
+    "max_hours": 1600
+  },
+  "frost_dates": {
+    "spring": {
+      "p10": "04-20",
+      "p50": "05-03",
+      "p90": "05-15"
+    },
+    "fall": {
+      "p10": "09-17",
+      "p50": "10-01",
+      "p90": "10-14"
+    }
+  },
+  "monthly_temp_curve_f": [
+    { "month": 1, "avg_low_f": 18.0, "avg_mean_f": 31.5, "avg_high_f": 45.0 },
+    { "month": 2, "avg_low_f": 21.0, "avg_mean_f": 34.0, "avg_high_f": 47.0 },
+    { "month": 3, "avg_low_f": 29.0, "avg_mean_f": 42.5, "avg_high_f": 56.0 },
+    { "month": 4, "avg_low_f": 35.0, "avg_mean_f": 48.5, "avg_high_f": 62.0 },
+    { "month": 5, "avg_low_f": 44.0, "avg_mean_f": 57.5, "avg_high_f": 71.0 },
+    { "month": 6, "avg_low_f": 53.0, "avg_mean_f": 67.5, "avg_high_f": 82.0 },
+    { "month": 7, "avg_low_f": 59.0, "avg_mean_f": 73.0, "avg_high_f": 87.0 },
+    { "month": 8, "avg_low_f": 56.0, "avg_mean_f": 70.5, "avg_high_f": 85.0 },
+    { "month": 9, "avg_low_f": 48.0, "avg_mean_f": 62.5, "avg_high_f": 77.0 },
+    { "month": 10, "avg_low_f": 36.0, "avg_mean_f": 50.0, "avg_high_f": 64.0 },
+    { "month": 11, "avg_low_f": 26.0, "avg_mean_f": 39.5, "avg_high_f": 53.0 },
+    { "month": 12, "avg_low_f": 18.0, "avg_mean_f": 31.0, "avg_high_f": 44.0 }
+  ],
+  "season_pattern": "high_plains_diurnal",
+  "baseline_soils": [
+    "Fine-textured clay and clay loam soils weathered from sedimentary bedrock with slow infiltration and compaction risk",
+    "Moderately alkaline calcareous soils (pH 7.2-8.2) containing free lime that can limit iron, zinc, and phosphorus availability",
+    "Low baseline organic matter (typically 1%-2.5%) requiring regular compost incorporation and surface mulch to hold moisture",
+    "Elevated salinity and sodicity risk in poorly drained low spots where evaporative loss concentrates dissolved salts"
+  ],
+  "regional_hazards": [
+    "Wide diurnal temperature swings and rapid spring cold fronts that cause late radiative freezes through mid-May",
+    "Sudden early autumn hard freezes before full plant dormancy that can injure warm-season crops and young woody bark",
+    "Severe spring and summer convective thunderstorms producing damaging hail, strong straight-line winds, and localized flash runoff",
+    "Persistent low relative humidity and drying winds accelerating soil moisture evaporation and winter desiccation of perennials",
+    "High-elevation solar irradiance increasing sunscald risk on tender fruit, thin-barked trees, and unacclimated transplants",
+    "Recurring multi-season drought cycles and alkaline irrigation water that elevate salt buildup and iron chlorosis stress"
+  ],
+  "citations": [
+    {
+      "source_org": "NOAA National Centers for Environmental Information (NCEI)",
+      "title": "U.S. Climate Normals (1991-2020 Monthly Station Normals)",
+      "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "USDA Northern Plains Climate Hub",
+      "title": "Regional Climate Overview and Agricultural Adaptation",
+      "url": "https://www.climatehubs.usda.gov/hubs/northern-plains/about",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "Colorado Climate Center",
+      "title": "Chapter 2 - Temperature and Precipitation Patterns (1991-2020 Normals)",
+      "url": "https://climatechange.colostate.edu/chapters/2_temp_precip.html",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "Colorado State University Extension",
+      "title": "Soil pH (GardenNotes #222)",
+      "url": "https://extension.colostate.edu/resource/soil-ph/",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "Colorado State University Extension",
+      "title": "Changing Soil pH",
+      "url": "https://extension.colostate.edu/resource/changing-soil-ph/",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "Colorado State University Extension",
+      "title": "Small Fruits (GardenNotes #760)",
+      "url": "https://cmg.extension.colostate.edu/wp-content/uploads/sites/59/2020/01/GN-760-Small-Fruits.pdf",
+      "access_date": "2026-12-25"
+    }
+  ]
+}

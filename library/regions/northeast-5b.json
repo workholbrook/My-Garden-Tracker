@@ -1,0 +1,102 @@
+{
+  "region_id": "northeast-5b",
+  "display_name": "Interior Northeast Valley (Zone 5b)",
+  "usda_zones": ["5b"],
+  "koppen_class": "Dfb",
+  "moisture_regime": "humid",
+  "ahs_heat_zone": 4,
+  "modern_heat_days_over_86f": 24,
+  "chill_hours_range": {
+    "min_hours": 1200,
+    "max_hours": 1600
+  },
+  "frost_dates": {
+    "spring": {
+      "p10": "04-26",
+      "p50": "05-10",
+      "p90": "05-24"
+    },
+    "fall": {
+      "p10": "09-14",
+      "p50": "09-28",
+      "p90": "10-12"
+    }
+  },
+  "monthly_temp_curve_f": [
+    { "month": 1, "avg_low_f": 13.0, "avg_mean_f": 22.5, "avg_high_f": 32.0 },
+    { "month": 2, "avg_low_f": 15.0, "avg_mean_f": 25.0, "avg_high_f": 35.0 },
+    { "month": 3, "avg_low_f": 23.0, "avg_mean_f": 33.5, "avg_high_f": 44.0 },
+    { "month": 4, "avg_low_f": 33.0, "avg_mean_f": 45.5, "avg_high_f": 58.0 },
+    { "month": 5, "avg_low_f": 44.0, "avg_mean_f": 56.5, "avg_high_f": 69.0 },
+    { "month": 6, "avg_low_f": 54.0, "avg_mean_f": 66.0, "avg_high_f": 78.0 },
+    { "month": 7, "avg_low_f": 59.0, "avg_mean_f": 71.0, "avg_high_f": 83.0 },
+    { "month": 8, "avg_low_f": 57.0, "avg_mean_f": 69.5, "avg_high_f": 82.0 },
+    { "month": 9, "avg_low_f": 49.0, "avg_mean_f": 61.5, "avg_high_f": 74.0 },
+    { "month": 10, "avg_low_f": 38.0, "avg_mean_f": 49.5, "avg_high_f": 61.0 },
+    { "month": 11, "avg_low_f": 29.0, "avg_mean_f": 38.5, "avg_high_f": 48.0 },
+    { "month": 12, "avg_low_f": 20.0, "avg_mean_f": 28.5, "avg_high_f": 37.0 }
+  ],
+  "season_pattern": "four_season_cold_winter",
+  "baseline_soils": [
+    "Stony sandy loam and fine sandy loam derived from acidic crystalline glacial till on upland slopes",
+    "Deeper alluvial silt loams and sandy glacial outwash soils along interior river valleys and terraces",
+    "Naturally acidic native soils commonly ranging from pH 4.5 to 5.5, requiring soil testing and periodic liming to reach 6.0-6.8 for most vegetable crops",
+    "Variable subsurface drainage with localized seasonal high water tables and dense compact glacial subsoil layers restricting root depth"
+  ],
+  "regional_hazards": [
+    "Late spring radiative freezes through late May and pronounced cold-air pooling in low-lying valley pockets",
+    "False spring warm spells followed by hard freezes that injure early-breaking perennial buds and tree fruit blossoms",
+    "Shortened 135-145 day frost-free window requiring indoor seed starting or season extension for long-season warm-weather crops",
+    "Intense multi-inch heavy rain events causing soil erosion, surface crusting, and temporary root-zone waterlogging",
+    "Intermittent mid- to late-summer short-term dry spells that stress shallow-rooted and rain-fed garden crops",
+    "Humid summer canopies favoring foliar fungal pressure during wet stretches, managed through airflow, spacing, and resistant cultivars",
+    "Severe winter cold snaps, heavy snow loads, ice storms, and deep freeze-thaw cycles that cause frost heaving of perennials"
+  ],
+  "citations": [
+    {
+      "source_org": "NOAA National Centers for Environmental Information (NCEI)",
+      "title": "U.S. Climate Normals (1991-2020 Monthly Station Normals)",
+      "url": "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "NOAA National Weather Service",
+      "title": "Northern New England Experimental Frost/Freeze Program",
+      "url": "https://www.weather.gov/gyx/ExperimentalFrostFreeze",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "USDA Agricultural Research Service (ARS)",
+      "title": "2023 USDA Plant Hardiness Zone Map",
+      "url": "https://planthardiness.ars.usda.gov/",
+      "normal_period": "1991-2020",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "USDA Northeast Climate Hub",
+      "title": "Climate Risks in the Northeast",
+      "url": "https://www.climatehubs.usda.gov/sites/default/files/ClimateRisksNorthest_02222017_final2.pdf",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "University of New Hampshire Cooperative Extension",
+      "title": "Fertilizing Vegetable Gardens (Fact Sheet)",
+      "url": "https://extension.unh.edu/resource/fertilizing-vegetable-gardens-fact-sheet",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "University of New Hampshire Cooperative Extension",
+      "title": "Soil pH and Plant Growth",
+      "url": "https://extension.unh.edu/blog/2025/08/soil-ph-plant-growth",
+      "access_date": "2026-12-25"
+    },
+    {
+      "source_org": "Cornell Small Farms Program",
+      "title": "Climate Smart Farming",
+      "url": "https://smallfarms.cornell.edu/2016/07/climate-smart-farming/",
+      "access_date": "2026-12-25"
+    }
+  ]
+}

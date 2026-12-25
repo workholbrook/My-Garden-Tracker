@@ -6,10 +6,10 @@
     { "id": "pnw-maritime-8b", "status": "verified" },
     { "id": "southwest-arid-9a", "status": "verified" },
     { "id": "southeast-humid-8b", "status": "verified" },
-    { "id": "northeast-5b", "status": "pending" },
-    { "id": "high-plains-5a", "status": "pending" },
-    { "id": "california-mediterranean-9b", "status": "pending" },
-    { "id": "subtropical-10b", "status": "pending" }
+    { "id": "northeast-5b", "status": "review_ready" },
+    { "id": "high-plains-5a", "status": "review_ready" },
+    { "id": "california-mediterranean-9b", "status": "review_ready" },
+    { "id": "subtropical-10b", "status": "review_ready" }
   ],
   "phase_1a_core_migration": [
     { "id": "tomato", "status": "pending" },
