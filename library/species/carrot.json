@@ -1,0 +1,118 @@
+{
+  "id": "carrot",
+  "common_name": "Carrot",
+  "short_label": "Carrot",
+  "scientific_name": "Daucus carota",
+  "botanical_family": "Apiaceae",
+  "plant_role": "primary",
+  "guild_roles": [
+    "root_crop"
+  ],
+  "lifecycle": "biennial",
+  "lifecycle_zone_mode": "THERMAL_WINDOW_ANNUAL",
+  "phenology": {
+    "frost_tolerance": "hardy",
+    "min_soil_germ_f": 45,
+    "frost_kill_f": 20,
+    "bolt_temp_f": 85,
+    "spring_window_frost_offset_days": [
+      -21,
+      14
+    ],
+    "fall_window_frost_offset_days": [
+      -80,
+      -65
+    ],
+    "days_to_germinate": [
+      12,
+      21
+    ],
+    "days_to_culinary": [
+      65,
+      80
+    ],
+    "days_to_botanical_seed": 365,
+    "is_multi_harvest": false,
+    "gdd_base_f": 40,
+    "gdd_to_culinary": 1000
+  },
+  "geometry": {
+    "canopy_stratum": "L0",
+    "extinction_k": 0.5,
+    "spacing_in": 3,
+    "footprint_fu": 0.1,
+    "trellis_fu": 0,
+    "needs_support": false,
+    "mature_dims_in": {
+      "h": 12,
+      "w": 4,
+      "rd": 12
+    }
+  },
+  "soil_ecology": {
+    "root_depth_class": "R2",
+    "ph_range": [
+      6.0,
+      6.8
+    ],
+    "sun_hours": {
+      "min": 5,
+      "ideal": 8
+    },
+    "water_in_per_week": 1.0,
+    "amf_host": true,
+    "n_fixer": false,
+    "drainage_sensitivity": "high"
+  },
+  "cultivation": {
+    "propagation_methods": [
+      "direct_sow"
+    ],
+    "safety_flags": [],
+    "notes": "Keep soil surface evenly moist until germination."
+  },
+  "thermal_envelope": {
+    "min_soil_germ_f": 45,
+    "opt_soil_germ_f": 70,
+    "optimal_air_f": [
+      60,
+      70
+    ],
+    "bolt_or_drop_temp_f": 85
+  },
+  "container_specs": {
+    "suitable": true,
+    "min_depth_in": 12,
+    "min_volume_gal": 5,
+    "overwinter_zone_penalty": -2
+  },
+  "safety": {
+    "pet_toxicity": "non_toxic",
+    "human_edible_parts": [
+      "root",
+      "leaves"
+    ],
+    "toxic_parts": [],
+    "toxic_lookalike_warning": "Member of Apiaceae: never forage wild lookalikes without expert verification. Wild carrot / Queen Anne's lace (Daucus carota) closely resembles deadly poison hemlock (Conium maculatum) and water hemlock (Cicuta spp.). Poison hemlock has smooth, hollow, purple-blotched stems and a musty odor, whereas wild carrot has hairy stems, a carrot scent when crushed, and often a dark central floret; water hemlock favors wet soils and has chambered, tuberous roots. Carrot foliage also contains psoralens that may cause mild skin irritation in sunlight.",
+    "safety_flags": [
+      "TOXIC_LOOKALIKE_APIACEAE",
+      "PHOTODERMATITIS_SAP"
+    ]
+  },
+  "suitability_envelope": {
+    "winter_min_f": 20,
+    "summer_heat_days_max": 45,
+    "chill_hours_min": null,
+    "chill_hours_max": null,
+    "humidity_blight_risk": "moderate",
+    "ph_optimal": [
+      6.0,
+      6.8
+    ],
+    "ph_tolerable": [
+      5.5,
+      7.5
+    ]
+  },
+  "regional_notes": []
+}

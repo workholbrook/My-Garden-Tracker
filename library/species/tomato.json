@@ -1,0 +1,120 @@
+{
+  "id": "tomato",
+  "common_name": "Tomato",
+  "short_label": "Tomato",
+  "scientific_name": "Solanum lycopersicum",
+  "botanical_family": "Solanaceae",
+  "plant_role": "primary",
+  "guild_roles": [
+    "fruiting_anchor"
+  ],
+  "lifecycle": "annual",
+  "lifecycle_zone_mode": "THERMAL_WINDOW_ANNUAL",
+  "phenology": {
+    "frost_tolerance": "tender",
+    "min_soil_germ_f": 65,
+    "frost_kill_f": 32,
+    "bolt_temp_f": 90,
+    "spring_window_frost_offset_days": [
+      7,
+      45
+    ],
+    "fall_window_frost_offset_days": null,
+    "days_to_germinate": [
+      5,
+      10
+    ],
+    "days_to_culinary": [
+      65,
+      85
+    ],
+    "days_to_botanical_seed": 95,
+    "is_multi_harvest": true,
+    "gdd_base_f": 50,
+    "gdd_to_culinary": 1300
+  },
+  "geometry": {
+    "canopy_stratum": "L2",
+    "extinction_k": 0.65,
+    "spacing_in": 24,
+    "footprint_fu": 2.0,
+    "trellis_fu": 1.0,
+    "needs_support": true,
+    "mature_dims_in": {
+      "h": 72,
+      "w": 24,
+      "rd": 36
+    }
+  },
+  "soil_ecology": {
+    "root_depth_class": "R3",
+    "ph_range": [
+      6.0,
+      6.8
+    ],
+    "sun_hours": {
+      "min": 6,
+      "ideal": 8
+    },
+    "water_in_per_week": 1.5,
+    "amf_host": true,
+    "n_fixer": false,
+    "drainage_sensitivity": "moderate"
+  },
+  "cultivation": {
+    "propagation_methods": [
+      "transplant"
+    ],
+    "safety_flags": [
+      "TOXIC_LEAVES"
+    ],
+    "notes": "Stake or cage early; avoid Solanaceae beds within 3-4 years."
+  },
+  "thermal_envelope": {
+    "min_soil_germ_f": 65,
+    "opt_soil_germ_f": 85,
+    "optimal_air_f": [
+      70,
+      85
+    ],
+    "bolt_or_drop_temp_f": 90
+  },
+  "container_specs": {
+    "suitable": true,
+    "min_depth_in": 12,
+    "min_volume_gal": 5,
+    "overwinter_zone_penalty": 0
+  },
+  "safety": {
+    "pet_toxicity": "moderate",
+    "human_edible_parts": [
+      "ripe_fruit"
+    ],
+    "toxic_parts": [
+      "leaves",
+      "stems",
+      "flowers",
+      "unripe_green_fruit"
+    ],
+    "toxic_lookalike_warning": null,
+    "safety_flags": [
+      "TOXIC_LEAVES"
+    ]
+  },
+  "suitability_envelope": {
+    "winter_min_f": null,
+    "summer_heat_days_max": null,
+    "chill_hours_min": null,
+    "chill_hours_max": null,
+    "humidity_blight_risk": "high",
+    "ph_optimal": [
+      6.0,
+      6.8
+    ],
+    "ph_tolerable": [
+      5.5,
+      7.5
+    ]
+  },
+  "regional_notes": []
+}

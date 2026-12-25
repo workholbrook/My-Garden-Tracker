@@ -1,0 +1,122 @@
+{
+  "id": "garlic",
+  "common_name": "Garlic",
+  "short_label": "Garlic",
+  "scientific_name": "Allium sativum",
+  "botanical_family": "Amaryllidaceae",
+  "plant_role": "primary",
+  "guild_roles": [
+    "pest_repellent"
+  ],
+  "lifecycle": "perennial",
+  "lifecycle_zone_mode": "PERENNIAL_HARDINESS",
+  "phenology": {
+    "frost_tolerance": "hardy",
+    "min_soil_germ_f": 40,
+    "frost_kill_f": -20,
+    "bolt_temp_f": null,
+    "spring_window_frost_offset_days": null,
+    "fall_window_frost_offset_days": [
+      14,
+      42
+    ],
+    "days_to_germinate": [
+      14,
+      30
+    ],
+    "days_to_culinary": [
+      240,
+      270
+    ],
+    "days_to_botanical_seed": 270,
+    "is_multi_harvest": false,
+    "gdd_base_f": 40,
+    "gdd_to_culinary": 2000
+  },
+  "geometry": {
+    "canopy_stratum": "L0",
+    "extinction_k": 0.4,
+    "spacing_in": 6,
+    "footprint_fu": 0.25,
+    "trellis_fu": 0,
+    "needs_support": false,
+    "mature_dims_in": {
+      "h": 24,
+      "w": 6,
+      "rd": 12
+    }
+  },
+  "soil_ecology": {
+    "root_depth_class": "R1",
+    "ph_range": [
+      6.0,
+      7.0
+    ],
+    "sun_hours": {
+      "min": 6,
+      "ideal": 8
+    },
+    "water_in_per_week": 0.75,
+    "amf_host": true,
+    "n_fixer": false,
+    "drainage_sensitivity": "high"
+  },
+  "cultivation": {
+    "propagation_methods": [
+      "clove"
+    ],
+    "safety_flags": [
+      "ALLIUM_PET_TOXIC"
+    ],
+    "notes": "Plant cloves in fall 4-6 weeks before ground freezes; mulch deeply."
+  },
+  "thermal_envelope": {
+    "min_soil_germ_f": 40,
+    "opt_soil_germ_f": 55,
+    "optimal_air_f": [
+      55,
+      75
+    ],
+    "bolt_or_drop_temp_f": null
+  },
+  "container_specs": {
+    "suitable": true,
+    "min_depth_in": 10,
+    "min_volume_gal": 5,
+    "overwinter_zone_penalty": -2
+  },
+  "safety": {
+    "pet_toxicity": "severe",
+    "human_edible_parts": [
+      "bulbs",
+      "scapes",
+      "greens"
+    ],
+    "toxic_parts": [
+      "bulbs",
+      "leaves",
+      "stems",
+      "scapes"
+    ],
+    "toxic_lookalike_warning": null,
+    "safety_flags": [
+      "ALLIUM_PET_TOXIC"
+    ]
+  },
+  "suitability_envelope": {
+    "winter_min_f": -20,
+    "summer_heat_days_max": 60,
+    "chill_hours_min": 700,
+    "chill_hours_max": null,
+    "humidity_blight_risk": "moderate",
+    "ph_optimal": [
+      6.0,
+      7.0
+    ],
+    "ph_tolerable": [
+      5.5,
+      7.5
+    ]
+  },
+  "regional_notes": []
+}

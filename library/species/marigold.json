@@ -1,0 +1,118 @@
+{
+  "id": "marigold",
+  "common_name": "French Marigold",
+  "short_label": "Marigold",
+  "scientific_name": "Tagetes patula",
+  "botanical_family": "Asteraceae",
+  "plant_role": "companion",
+  "guild_roles": [
+    "insectary",
+    "trap_crop"
+  ],
+  "lifecycle": "annual",
+  "lifecycle_zone_mode": "THERMAL_WINDOW_ANNUAL",
+  "phenology": {
+    "frost_tolerance": "tender",
+    "min_soil_germ_f": 65,
+    "frost_kill_f": 32,
+    "bolt_temp_f": null,
+    "spring_window_frost_offset_days": [
+      0,
+      60
+    ],
+    "fall_window_frost_offset_days": null,
+    "days_to_germinate": [
+      5,
+      7
+    ],
+    "days_to_culinary": [
+      45,
+      60
+    ],
+    "days_to_botanical_seed": 80,
+    "is_multi_harvest": true,
+    "gdd_base_f": 50,
+    "gdd_to_culinary": 600
+  },
+  "geometry": {
+    "canopy_stratum": "L0",
+    "extinction_k": 0.6,
+    "spacing_in": 8,
+    "footprint_fu": 0.25,
+    "trellis_fu": 0,
+    "needs_support": false,
+    "mature_dims_in": {
+      "h": 12,
+      "w": 10,
+      "rd": 10
+    }
+  },
+  "soil_ecology": {
+    "root_depth_class": "R1",
+    "ph_range": [
+      6.0,
+      7.2
+    ],
+    "sun_hours": {
+      "min": 6,
+      "ideal": 8
+    },
+    "water_in_per_week": 0.75,
+    "amf_host": true,
+    "n_fixer": false,
+    "drainage_sensitivity": "low"
+  },
+  "cultivation": {
+    "propagation_methods": [
+      "direct_sow",
+      "transplant"
+    ],
+    "safety_flags": [],
+    "notes": "Attracts beneficial hoverflies and lacewings along bed borders."
+  },
+  "thermal_envelope": {
+    "min_soil_germ_f": 65,
+    "opt_soil_germ_f": 75,
+    "optimal_air_f": [
+      65,
+      85
+    ],
+    "bolt_or_drop_temp_f": null
+  },
+  "container_specs": {
+    "suitable": true,
+    "min_depth_in": 6,
+    "min_volume_gal": 1,
+    "overwinter_zone_penalty": 0
+  },
+  "safety": {
+    "pet_toxicity": "mild",
+    "human_edible_parts": [
+      "flowers",
+      "leaves"
+    ],
+    "toxic_parts": [
+      "leaves",
+      "flowers",
+      "roots"
+    ],
+    "toxic_lookalike_warning": null,
+    "safety_flags": []
+  },
+  "suitability_envelope": {
+    "winter_min_f": null,
+    "summer_heat_days_max": null,
+    "chill_hours_min": null,
+    "chill_hours_max": null,
+    "humidity_blight_risk": "moderate",
+    "ph_optimal": [
+      6.0,
+      7.2
+    ],
+    "ph_tolerable": [
+      5.5,
+      7.5
+    ]
+  },
+  "regional_notes": []
+}
