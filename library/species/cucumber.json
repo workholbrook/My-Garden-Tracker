@@ -112,5 +112,350 @@
       7.5
     ]
   },
-  "regional_notes": []
+  "regional_notes": [
+    {
+      "region_id": "midwest-6a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "REGIONAL_INSECT_PRESSURE",
+        "LATE_SPRING_FROST_RISK",
+        "HIGH_CLAY_COMPACTION"
+      ],
+      "mitigations": [
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "ROW_COVER_INSECT_EXCLUSION",
+        "CROP_ROTATION_3_TO_4_YEAR"
+      ],
+      "regional_pests": [
+        "Striped and spotted cucumber beetles",
+        "Bacterial wilt",
+        "Downy mildew",
+        "Powdery mildew",
+        "Squash vine borer (occasional)"
+      ],
+      "thrive_summary": "A classic, high-yielding summer vine crop once soil temperatures stay warm after early May. Typical silt-loam garden soils fall right in the preferred slightly acidic to neutral pH range, and steady summer warmth supports strong fruiting through early autumn.",
+      "struggle_summary": "Humid stretches promote downy and powdery mildew, while cucumber beetles spread bacterial wilt to young vines. Wait until frost risk passes before planting, keep foliage dry with soil-level watering, use trellises for airflow, and protect young seedlings with row cover until flowering begins.",
+      "citations": [
+        {
+          "source_org": "University of Minnesota Extension",
+          "title": "Growing cucumbers in home gardens",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cucumbers",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "The Ohio State University Extension",
+          "title": "You have your soil test results, now what? (Small Space Big Produce)",
+          "url": "https://u.osu.edu/smallspacegardens/2025/05/12/you-have-your-soil-test-results-now-what/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "pnw-maritime-8b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SHORT_SEASON_GDD_DEFICIT",
+        "LOW_SUMMER_SUNLIGHT",
+        "ACIDIC_SOIL_DEFICIENCY",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "WATERLOGGING_ROOT_ROT"
+      ],
+      "mitigations": [
+        "START_INDOORS_TRANSPLANT_EARLY",
+        "RAISED_BED_DRAINAGE",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL"
+      ],
+      "regional_pests": [
+        "Slugs and snails",
+        "Powdery mildew",
+        "Aphids",
+        "Spotted cucumber beetle",
+        "Damping-off in cool wet soil"
+      ],
+      "thrive_summary": "The long frost-free season gives plenty of calendar time, and mild peak summer weather rarely causes heat bitterness or blossom drop. Choose fast-maturing slicing or pickling cultivars and place beds in the sunniest, best-drained spot available.",
+      "struggle_summary": "Cool, overcast springs keep soils too cold for reliable direct germination, and naturally acidic soils often need soil-test-guided liming. Start seedlings indoors in biodegradable pots, plant into raised beds to speed warming and drainage, and irrigate consistently during the dry July-August stretch.",
+      "citations": [
+        {
+          "source_org": "Washington State University Extension",
+          "title": "The Pacific Northwest Gardener's Handbook - Chapter 3: Soil Science",
+          "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-3-soil-science/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Washington State University Extension",
+          "title": "The Pacific Northwest Gardener's Handbook - Chapter 18: Plant Problem Diagnosis",
+          "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-18-plant-problem-diagnosis/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southwest-arid-9a",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "BLOSSOM_DROP_NIGHT_HEAT",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "SHADE_CLOTH_30_TO_50PCT",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "DEEP_SOAKING_MORNING_WATERING"
+      ],
+      "regional_pests": [
+        "Spider mites",
+        "Powdery mildew",
+        "Whiteflies",
+        "Aphids",
+        "Squash bugs"
+      ],
+      "thrive_summary": "Two productive shoulder seasons replace midsummer growing: sow after late-winter frost risk for a spring harvest, and plant again in late summer as extreme heat begins easing for an autumn crop. Abundant sun drives rapid early vine growth.",
+      "struggle_summary": "Peak summer heat far exceeds the crop's comfort zone, triggering blossom drop, bitter fruit, intense evaporation, and spider mite outbreaks. Alkaline calcareous soils limit nutrient uptake, so grow in compost-rich beds with deep morning drip irrigation, heavy mulch, and 30 to 50 percent shade cloth during hot spells.",
+      "citations": [
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Arizona Climate Zones and their Application to Growing Plants (az1673)",
+          "url": "https://extension.arizona.edu/publication/arizona-climate-zones-and-their-application-growing-plants",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Managing Caliche in the Home Yard (az1281)",
+          "url": "https://extension.arizona.edu/publication/managing-caliche-home-yard",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southeast-humid-8b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "SUMMER_HEAT_STRESS",
+        "ACIDIC_SOIL_DEFICIENCY",
+        "SANDY_FAST_DRYDOWN",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "RESISTANT_CULTIVAR_SELECTION",
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "CROP_ROTATION_3_TO_4_YEAR",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "Downy mildew",
+        "Powdery mildew",
+        "Cucumber beetles",
+        "Bacterial wilt",
+        "Root-knot nematodes",
+        "Pickleworm"
+      ],
+      "thrive_summary": "A generous warm season supports both a vigorous spring crop and a second late-summer planting after soils recover from peak heat. Trellised vines maximize airflow and make frequent harvesting easy before fruits get overripe.",
+      "struggle_summary": "Heavy dew, warm nights, and persistent humidity create severe downy mildew and bacterial wilt pressure, while sandy coastal soils lose moisture and nutrients quickly and harbor root-knot nematodes. Select disease-resistant cultivars, test and lime acidic soil, rotate beds yearly, mulch heavily, and water at the soil line.",
+      "citations": [
+        {
+          "source_org": "University of Georgia Cooperative Extension",
+          "title": "Troubleshooting Vegetable Production Problems in the Southeast (Circular 1054)",
+          "url": "https://fieldreport.caes.uga.edu/publications/C1054/troubleshooting-vegetable-production-problems-in-the-southeast/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Alabama Cooperative Extension System",
+          "title": "Improving Soil Health Practices in Southeastern US Coastal Plain",
+          "url": "https://www.aces.edu/blog/topics/farming/improving-soil-health-practices-in-southeastern-us-coastal-plain/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "northeast-5b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "LATE_SPRING_FROST_RISK",
+        "SHORT_SEASON_GDD_DEFICIT",
+        "ACIDIC_SOIL_DEFICIENCY",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "START_INDOORS_TRANSPLANT_EARLY",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "ROW_COVER_INSECT_EXCLUSION",
+        "WIDE_SPACING_AIRFLOW",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "DRIP_IRRIGATION_SOIL_LEVEL"
+      ],
+      "regional_pests": [
+        "Striped cucumber beetle",
+        "Bacterial wilt",
+        "Downy mildew",
+        "Powdery mildew",
+        "Anthracnose"
+      ],
+      "thrive_summary": "Comfortable midsummer temperatures fit cucumber's sweet spot without excessive heat stress, and quick-maturing varieties easily finish well before early fall frosts once established in warm, sunny beds.",
+      "struggle_summary": "Late spring freezes into late May and a shorter frost-free window tighten the planting calendar, while native acidic glacial soils often sit below preferred pH. Start seeds indoors a few weeks before transplanting, lime soil based on test results, trellis for airflow during humid stretches, and cover young plants until bloom to exclude cucumber beetles.",
+      "citations": [
+        {
+          "source_org": "University of New Hampshire Cooperative Extension",
+          "title": "Soil pH and Plant Growth",
+          "url": "https://extension.unh.edu/blog/2025/08/soil-ph-plant-growth",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Minnesota Extension",
+          "title": "Growing cucumbers in home gardens",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-cucumbers",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "high-plains-5a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "LATE_SPRING_FROST_RISK",
+        "HIGH_CLAY_COMPACTION",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "SUMMER_HEAT_STRESS"
+      ],
+      "mitigations": [
+        "START_INDOORS_TRANSPLANT_EARLY",
+        "RAISED_BED_DRAINAGE",
+        "DEEP_ORGANIC_MULCH",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "WIND_BREAK_SHELTER",
+        "SHADE_CLOTH_30_TO_50PCT"
+      ],
+      "regional_pests": [
+        "Two-spotted spider mites",
+        "Powdery mildew",
+        "Squash bugs",
+        "Aphids",
+        "Striped cucumber beetle"
+      ],
+      "thrive_summary": "Bright summer days and warm July-August highs drive strong harvests when vines are protected from wind and supplied with steady moisture. Cool nights help keep daytime heat stress manageable during most weeks.",
+      "struggle_summary": "Late radiative freezes, cool spring clay soils, drying winds, and hail shorten the safe outdoor window and stress tender vines. Alkaline soils can limit micronutrient uptake, and dry dusty air favors spider mites. Amend raised beds with compost, start seedlings indoors, shelter trellises from wind, mulch deeply, and water evenly with drip lines.",
+      "citations": [
+        {
+          "source_org": "Colorado State University Extension",
+          "title": "Soil pH (GardenNotes #222)",
+          "url": "https://extension.colostate.edu/resource/soil-ph/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Colorado State University Extension",
+          "title": "Changing Soil pH",
+          "url": "https://extension.colostate.edu/resource/changing-soil-ph/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "california-mediterranean-9b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "AFTERNOON_SHADE_PLACEMENT",
+        "SHADE_CLOTH_30_TO_50PCT",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "DEEP_SOAKING_MORNING_WATERING"
+      ],
+      "regional_pests": [
+        "Powdery mildew",
+        "Spider mites",
+        "Western spotted and striped cucumber beetles",
+        "Aphids",
+        "Whiteflies"
+      ],
+      "thrive_summary": "A long, dry frost-free season and cooler nighttime lows allow continuous cucumber harvests from late spring through early autumn. Succession sowings in spring and mid-summer keep tender vines producing steadily.",
+      "struggle_summary": "Prolonged heat waves dry soils rapidly, cause bitterness and blossom drop, and trigger spider mite outbreaks on dusty, stressed foliage. Powdery mildew thrives even in dry summer air. Use drip irrigation and organic mulch for even moisture, reduce dust around beds, choose mildew-resistant cultivars, and provide afternoon shade during peak heat.",
+      "citations": [
+        {
+          "source_org": "University of California Agriculture and Natural Resources (UC IPM)",
+          "title": "Powdery Mildew on Vegetables",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/powdery-mildew-on-vegetables/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of California Agriculture and Natural Resources (UC IPM)",
+          "title": "Spider Mites",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "subtropical-10b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "BLOSSOM_DROP_NIGHT_HEAT",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "WATERLOGGING_ROOT_ROT",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "SANDY_FAST_DRYDOWN"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "WIDE_SPACING_AIRFLOW",
+        "RAISED_BED_DRAINAGE",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH"
+      ],
+      "regional_pests": [
+        "Downy mildew",
+        "Root-knot nematodes",
+        "Pickleworm and melonworm",
+        "Whiteflies",
+        "Aphids",
+        "Spider mites"
+      ],
+      "thrive_summary": "The frost-free winter and dry shoulder seasons provide ideal daytime warmth and lower disease pressure. Plant from autumn through early spring for crisp, reliable harvests when cooler nights support consistent fruit set.",
+      "struggle_summary": "The May-October wet season brings intense heat, warm nights, heavy downpours, saturated roots, root-knot nematodes, and severe downy mildew. Fast-draining alkaline sandy and limestone soils also dry quickly during winter. Shift planting to the cooler dry season, use compost-amended raised beds with drip irrigation, mulch well, and pick resistant cultivars.",
+      "citations": [
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "SP 103/VH021: Florida Vegetable Gardening Guide",
+          "url": "https://ask.ifas.ufl.edu/publication/VH021",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "ENH1191/EP452: South Florida Gardening Calendar",
+          "url": "https://ask.ifas.ufl.edu/publication/ep452",
+          "access_date": "2026-12-25"
+        }
+      ]
+    }
+  ]
 }

@@ -112,5 +112,325 @@
       7.5
     ]
   },
-  "regional_notes": []
+  "regional_notes": [
+    {
+      "region_id": "midwest-6a",
+      "baseline_rating": "THRIVES",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "EARLY_BOLTING",
+        "HIGH_CLAY_COMPACTION",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "RAISED_BED_DRAINAGE",
+        "ROW_COVER_INSECT_EXCLUSION",
+        "CROP_ROTATION_3_TO_4_YEAR"
+      ],
+      "regional_pests": [
+        "Flea beetles",
+        "Cabbage root maggots",
+        "Wireworms",
+        "Aphids"
+      ],
+      "thrive_summary": "Spring and fall conditions are ideal for fast, crisp spring radishes. Direct sow in loosened, well-drained soil several weeks before the average last spring frost and again in late summer for a tender autumn harvest when cool days and moderate soil pH support rapid root sizing.",
+      "struggle_summary": "Late spring warm-ups quickly push radishes to bolt, turning roots woody, pithy, and overly sharp. Heavy clay soils can compact or stay soggy in early spring, delaying emergence and causing uneven roots. Flea beetles chew shot-holes in young seedlings, and cabbage root maggots tunnel into maturing bulbs.",
+      "citations": [
+        {
+          "source_org": "University of Minnesota Extension",
+          "title": "Growing radishes in home gardens",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-radishes",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "The Ohio State University Extension",
+          "title": "You have your soil test results, now what? (Small Space Big Produce)",
+          "url": "https://u.osu.edu/smallspacegardens/2025/05/12/you-have-your-soil-test-results-now-what/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "pnw-maritime-8b",
+      "baseline_rating": "THRIVES",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "ACIDIC_SOIL_DEFICIENCY",
+        "WATERLOGGING_ROOT_ROT",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "RAISED_BED_DRAINAGE",
+        "ROW_COVER_INSECT_EXCLUSION",
+        "DEEP_ORGANIC_MULCH"
+      ],
+      "regional_pests": [
+        "Cabbage root maggots",
+        "Flea beetles",
+        "Slugs and snails",
+        "Wireworms"
+      ],
+      "thrive_summary": "Mild, cool maritime temperatures allow succession sowings from early spring into early summer and again from late summer through fall with minimal bolting risk. Loose raised beds with steady moisture produce sweet, tender roots almost year-round outside brief mid-summer warm spells.",
+      "struggle_summary": "Naturally acidic, rain-leached soils can fall below the ideal pH range and benefit from testing and gentle adjustment. Cool, waterlogged lowland beds slow germination and stress roots in early spring. Cabbage root maggots and slugs thrive in damp maritime beds and quickly damage emerging seedlings and bulbs.",
+      "citations": [
+        {
+          "source_org": "Washington State University Extension",
+          "title": "Beginning Kitchen Gardening: Radishes",
+          "url": "https://extension.wsu.edu/pierce/mg-home/beginning-kitchen-gardening/growers-guides/radishes-2/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Washington State University Extension",
+          "title": "The Pacific Northwest Gardener's Handbook - Chapter 3: Soil Science",
+          "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-3-soil-science/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southwest-arid-9a",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "EARLY_BOLTING",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "AFTERNOON_SHADE_PLACEMENT",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "Flea beetles",
+        "Aphids",
+        "Harlequin bugs",
+        "Whiteflies"
+      ],
+      "thrive_summary": "Shift planting into the cool season from mid-autumn through late winter when daytime temperatures stay mild and sunlight supports brisk root development. Steady drip moisture and organic compost produce crisp, fast-maturing harvests well before intense desert heat returns.",
+      "struggle_summary": "Spring heat arrives early and triggers rapid bolting, pithy interiors, and sharp flavor. Low humidity and alkaline calcareous soils dry out fast, crust over seedlings, and can cause nutrient stress or cracked roots when watering is uneven. Light afternoon shade and timely pulling prevent tough, fibrous bulbs.",
+      "citations": [
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Tips for Eating More Radishes",
+          "url": "https://extension.arizona.edu/publication/tips-eating-more-radishes",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Arizona Climate Zones and their Application to Growing Plants (az1673)",
+          "url": "https://extension.arizona.edu/publication/arizona-climate-zones-and-their-application-growing-plants",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southeast-humid-8b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "EARLY_BOLTING",
+        "ACIDIC_SOIL_DEFICIENCY",
+        "SANDY_FAST_DRYDOWN",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "DEEP_ORGANIC_MULCH",
+        "ROW_COVER_INSECT_EXCLUSION",
+        "CROP_ROTATION_3_TO_4_YEAR"
+      ],
+      "regional_pests": [
+        "Flea beetles",
+        "Root-knot nematodes",
+        "Cabbage loopers",
+        "Diamondback moths"
+      ],
+      "thrive_summary": "Grow spring radishes as a cool-season crop from fall through early spring when milder air temperatures and shorter days keep roots sweet and tender. Fast-maturing varieties thrive in amended sandy loam beds before warm humid weather settles in.",
+      "struggle_summary": "Long, hot summers rapidly cause bolting, woody texture, and harsh flavor. Weathered acidic coastal soils lose moisture and nutrients quickly, causing uneven sizing or split roots during dry spells. Mild winters allow flea beetles, leaf-feeding caterpillars, and root-knot nematodes to persist without strict crop rotation and netting.",
+      "citations": [
+        {
+          "source_org": "Clemson University Cooperative Extension",
+          "title": "Carrot, Beet, Radish & Parsnip (HGIC 1304)",
+          "url": "https://hgic.clemson.edu/factsheet/carrot-beet-radish-parsnip/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Georgia Cooperative Extension",
+          "title": "Troubleshooting Vegetable Production Problems in the Southeast (Circular 1054)",
+          "url": "https://fieldreport.caes.uga.edu/publications/C1054/troubleshooting-vegetable-production-problems-in-the-southeast/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "northeast-5b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "ACIDIC_SOIL_DEFICIENCY",
+        "LATE_SPRING_FROST_RISK",
+        "REGIONAL_INSECT_PRESSURE",
+        "EARLY_BOLTING"
+      ],
+      "mitigations": [
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "ROW_COVER_INSECT_EXCLUSION",
+        "CROP_ROTATION_3_TO_4_YEAR",
+        "SHIFT_TO_FALL_OR_WINTER_SOW"
+      ],
+      "regional_pests": [
+        "Cabbage root maggots",
+        "Flea beetles",
+        "Wireworms",
+        "Aphids"
+      ],
+      "thrive_summary": "Radishes mature quickly in the cool spring and early fall windows of Zone 5b, producing crisp harvests in three to four weeks once soil can be worked. Light, stone-free raised beds and timely thinning deliver uniform roots before summer heat arrives.",
+      "struggle_summary": "Native glacial soils are often strongly acidic and need soil-test-guided adjustment to reach the preferred neutral range for healthy root growth. Heavy spring cabbage root maggot and flea beetle pressure can ruin uncovered plantings, so lightweight insect netting installed at seeding is essential. Late spring cold snaps may crust wet soil over emerging seedlings.",
+      "citations": [
+        {
+          "source_org": "University of New Hampshire Cooperative Extension",
+          "title": "Soil pH and Plant Growth",
+          "url": "https://extension.unh.edu/blog/2025/08/soil-ph-plant-growth",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Minnesota Extension",
+          "title": "Growing radishes in home gardens",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-radishes",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "high-plains-5a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "HIGH_CLAY_COMPACTION",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "EARLY_BOLTING",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "DEEP_ORGANIC_MULCH",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "WIND_BREAK_SHELTER",
+        "RAISED_BED_DRAINAGE",
+        "ROW_COVER_INSECT_EXCLUSION"
+      ],
+      "regional_pests": [
+        "Flea beetles",
+        "Cabbage root maggots",
+        "Aphids",
+        "Cutworms"
+      ],
+      "thrive_summary": "Cool spring and early autumn shoulder seasons suit fast-growing spring radishes well when planted in compost-amended raised beds. Consistent moisture and sheltered placement help seedlings germinate briskly and stay juicy through maturity.",
+      "struggle_summary": "Compact alkaline clay soils crust easily after watering and slow root expansion unless loosened with organic matter. Persistent drying winds, low humidity, and strong swings between cool nights and warm afternoons quickly stress shallow roots, triggering pithiness, cracking, and early bolting. Flea beetles frequently attack young foliage during warm, dry spells.",
+      "citations": [
+        {
+          "source_org": "Colorado State University Extension",
+          "title": "Soil pH (GardenNotes #222)",
+          "url": "https://extension.colostate.edu/resource/soil-ph/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Minnesota Extension",
+          "title": "Growing radishes in home gardens",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-radishes",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "california-mediterranean-9b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "EARLY_BOLTING",
+        "WATERLOGGING_ROOT_ROT",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "RAISED_BED_DRAINAGE",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "ROW_COVER_INSECT_EXCLUSION"
+      ],
+      "regional_pests": [
+        "Flea beetles",
+        "Aphids",
+        "Cabbage root maggots",
+        "Cabbage loopers"
+      ],
+      "thrive_summary": "Shift sowing into the mild, cool window from autumn through early spring when moderate daytime temperatures and shorter days yield tender, well-formed roots. Succession planting every two weeks provides continuous harvests until late spring warmth arrives.",
+      "struggle_summary": "Dry summer heat waves above 80 F quickly cause bolting, deformed roots, and fibrous pithy texture. On heavy valley clay soils, winter storm downpours can waterlog flat beds unless raised for drainage. Keep seedlings evenly moist to prevent soil crusting and harvest promptly as roots reach edible size.",
+      "citations": [
+        {
+          "source_org": "University of California Statewide IPM Program (UC IPM)",
+          "title": "Cultural Tips for Growing Radish",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-radish/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of California Statewide IPM Program (UC IPM)",
+          "title": "Radish - Home and Landscape",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/radish/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "subtropical-10b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "EARLY_BOLTING",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "SANDY_FAST_DRYDOWN",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "AFTERNOON_SHADE_PLACEMENT",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "CROP_ROTATION_3_TO_4_YEAR"
+      ],
+      "regional_pests": [
+        "Root-knot nematodes",
+        "Flea beetles",
+        "Aphids",
+        "Diamondback moths"
+      ],
+      "thrive_summary": "Limit cultivation to the coolest dry-season months from late October through early March, selecting fast-maturing, slow-bolting varieties. Even drip watering and compost-enriched beds help produce crisp roots during the brief mild window.",
+      "struggle_summary": "Extended warm weather and humid wet summers trigger immediate bolting, pithy interiors, and foliar disease pressure. Fast-draining alkaline sandy soils leach nutrients quickly and can host year-round root-knot nematodes. Afternoon shade, organic mulch, and pulling roots immediately at maturity keep quality high before heat returns.",
+      "citations": [
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "Florida Vegetable Gardening Guide (VH021)",
+          "url": "https://ask.ifas.ufl.edu/publication/VH021",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "South Florida Gardening Calendar (EP452)",
+          "url": "https://ask.ifas.ufl.edu/publication/ep452",
+          "access_date": "2026-12-25"
+        }
+      ]
+    }
+  ]
 }

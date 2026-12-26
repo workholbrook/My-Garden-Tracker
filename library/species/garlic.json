@@ -118,5 +118,347 @@
       7.5
     ]
   },
-  "regional_notes": []
+  "regional_notes": [
+    {
+      "region_id": "midwest-6a",
+      "baseline_rating": "THRIVES",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "HIGH_CLAY_COMPACTION",
+        "WATERLOGGING_ROOT_ROT"
+      ],
+      "mitigations": [
+        "DEEP_ORGANIC_MULCH",
+        "RAISED_BED_DRAINAGE",
+        "CROP_ROTATION_3_TO_4_YEAR"
+      ],
+      "regional_pests": [
+        "Onion maggot",
+        "Onion thrips",
+        "Allium leafminer",
+        "Garlic bloat nematode",
+        "Fusarium basal rot"
+      ],
+      "thrive_summary": "Abundant winter chill and slightly acidic to neutral silt loam soils make this region prime garlic country. Fall-planted hardneck cultivars establish strong roots before winter and divide reliably for summer harvest, while softneck types also perform well under a thick straw mulch.",
+      "struggle_summary": "Heavy clay-loam subsoils and winter freeze-thaw cycles can heave shallow cloves or cause basal rot in soggy low spots. Plant in raised or compost-amended beds, mulch deeply with clean straw after planting, and rotate out of allium beds for three to four years to limit soilborne disease.",
+      "citations": [
+        {
+          "source_org": "University of Minnesota Extension",
+          "title": "Growing garlic in home gardens",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-garlic",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "The Ohio State University Extension",
+          "title": "You have your soil test results, now what? (Small Space Big Produce)",
+          "url": "https://u.osu.edu/smallspacegardens/2025/05/12/you-have-your-soil-test-results-now-what/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "pnw-maritime-8b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "WATERLOGGING_ROOT_ROT",
+        "ACIDIC_SOIL_DEFICIENCY",
+        "HUMIDITY_BLIGHT_PRESSURE"
+      ],
+      "mitigations": [
+        "RAISED_BED_DRAINAGE",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "CROP_ROTATION_3_TO_4_YEAR",
+        "WIDE_SPACING_AIRFLOW",
+        "HAND_PICKING_AND_SANITATION"
+      ],
+      "regional_pests": [
+        "White rot (Sclerotium cepivorum)",
+        "Allium rust",
+        "Downy mildew",
+        "Neck rot",
+        "Onion thrips",
+        "Slugs"
+      ],
+      "thrive_summary": "Mild winters with ample chill and cool, dry midsummer harvest weather let both hardneck and softneck garlic size up well when drainage is managed. Dry July and August conditions make curing bulbs easier than in humid summer regions.",
+      "struggle_summary": "Prolonged wet maritime winters create high risk of white rot, basal rot, and clove decay in poorly drained beds, and native soils are often too acidic for strong bulb growth. Use certified disease-free seed cloves in raised beds, test and lime soil toward pH 6.0 to 7.0, space widely to reduce rust and downy mildew, and rotate beds strictly.",
+      "citations": [
+        {
+          "source_org": "Washington State University Extension",
+          "title": "Vegetables: Growing Garlic in Home Gardens",
+          "url": "https://pubs.extension.wsu.edu/product/vegetables-growing-garlic-in-home-gardens/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Washington State University Extension",
+          "title": "The Pacific Northwest Gardener's Handbook - Chapter 3: Soil Science",
+          "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-3-soil-science/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southwest-arid-9a",
+      "baseline_rating": "MARGINAL_STRUGGLES",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "LOW_CHILL_HOURS",
+        "SUMMER_HEAT_STRESS",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "ARID_EVAPOTRANSPIRATION_STRESS"
+      ],
+      "mitigations": [
+        "RESISTANT_CULTIVAR_SELECTION",
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH"
+      ],
+      "regional_pests": [
+        "Onion thrips",
+        "Stem and bulb nematode",
+        "Root-knot nematode",
+        "Fusarium basal rot"
+      ],
+      "thrive_summary": "Planting low-chill softneck or Creole cultivars in mid-fall lets garlic grow through cool, sunny winters and finish before peak desert heat arrives. These types mature reliably for late-spring harvest with low foliar fungal pressure.",
+      "struggle_summary": "Winter chill is well below what hardneck garlic needs for proper clove division, leading to small or undivided bulbs if unadapted varieties are planted. Extreme spring heat, drying winds, and alkaline calcareous soils with caliche layers add further stress; grow in compost-rich raised beds on steady drip irrigation under mulch and stop watering as tops begin to dry.",
+      "citations": [
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Arizona Climate Zones and their Application to Growing Plants (az1673)",
+          "url": "https://extension.arizona.edu/publication/arizona-climate-zones-and-their-application-growing-plants",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Managing Caliche in the Home Yard (az1281)",
+          "url": "https://extension.arizona.edu/publication/managing-caliche-home-yard",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UC Agriculture and Natural Resources (UC IPM)",
+          "title": "Cultural Tips for Growing Onions and Garlic",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-onions-and-garlic/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southeast-humid-8b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "LOW_CHILL_HOURS",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "ACIDIC_SOIL_DEFICIENCY",
+        "WATERLOGGING_ROOT_ROT"
+      ],
+      "mitigations": [
+        "RESISTANT_CULTIVAR_SELECTION",
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "RAISED_BED_DRAINAGE",
+        "WIDE_SPACING_AIRFLOW",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "CROP_ROTATION_3_TO_4_YEAR"
+      ],
+      "regional_pests": [
+        "Allium rust",
+        "Purple blotch",
+        "Southern blight",
+        "Fusarium basal rot",
+        "Onion thrips",
+        "Root-knot nematode"
+      ],
+      "thrive_summary": "Softneck varieties such as Artichoke, Creole, and Turban types outperform hardneck garlic in mild-winter gardens. Planting in late fall for a late-spring harvest avoids peak summer heat while taking advantage of cool-season growth.",
+      "struggle_summary": "Borderline winter chill limits hardneck bulb division, while acidic sandy soils, heavy rains, and high spring humidity encourage rust, purple blotch, and bulb rot. Test and adjust soil pH upward, grow on raised beds with good airflow, rotate out of alliums regularly, and cure harvested bulbs indoors in a warm, breezy, shaded space.",
+      "citations": [
+        {
+          "source_org": "Clemson University Cooperative Extension",
+          "title": "Understanding Chill Hours for Fruit and Nut Trees in South Carolina (HGIC 1366)",
+          "url": "https://hgic.clemson.edu/factsheet/understanding-chill-hours-for-fruit-and-nut-trees-in-south-carolina/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Georgia Cooperative Extension",
+          "title": "Troubleshooting Vegetable Production Problems in the Southeast (Circular 1054)",
+          "url": "https://fieldreport.caes.uga.edu/publications/C1054/troubleshooting-vegetable-production-problems-in-the-southeast/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "northeast-5b",
+      "baseline_rating": "THRIVES",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "ACIDIC_SOIL_DEFICIENCY",
+        "WATERLOGGING_ROOT_ROT"
+      ],
+      "mitigations": [
+        "DEEP_ORGANIC_MULCH",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "RAISED_BED_DRAINAGE",
+        "CROP_ROTATION_3_TO_4_YEAR"
+      ],
+      "regional_pests": [
+        "Allium leafminer",
+        "Onion maggot",
+        "Onion thrips",
+        "Garlic bloat nematode",
+        "White rot (Sclerotium cepivorum)"
+      ],
+      "thrive_summary": "Long, dependable winter chill and moderate summers make this one of the best regions for pungent, well-divided hardneck garlic. Fall-planted cloves root before freeze-up and produce both spring scapes and large storage bulbs in midsummer.",
+      "struggle_summary": "Native glacial soils are frequently acidic and need testing and liming toward pH 6.0 to 7.0 for full bulb size. Heavy rain events and deep freeze-thaw cycles can saturate dense subsoils or heave cloves; use raised beds where drainage is slow, cover beds with thick clean straw mulch, and pull mulch back slightly in spring as soils warm.",
+      "citations": [
+        {
+          "source_org": "University of Minnesota Extension",
+          "title": "Growing garlic in home gardens",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-garlic",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of New Hampshire Cooperative Extension",
+          "title": "Soil pH and Plant Growth",
+          "url": "https://extension.unh.edu/blog/2025/08/soil-ph-plant-growth",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "high-plains-5a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "ALKALINE_SOIL_CHLOROSIS",
+        "HIGH_CLAY_COMPACTION",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "WINTER_HARDINESS_LIMIT"
+      ],
+      "mitigations": [
+        "DEEP_ORGANIC_MULCH",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "RAISED_BED_DRAINAGE",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "WIND_BREAK_SHELTER"
+      ],
+      "regional_pests": [
+        "Onion thrips",
+        "Onion maggot",
+        "Fusarium basal rot",
+        "White rot (Sclerotium cepivorum)"
+      ],
+      "thrive_summary": "Generous winter chill, low humidity, and sunny, moderately warm summers suit hardneck garlic well and help keep foliar fungal diseases low. Dry early-summer curing weather supports crisp wrappers and long winter storage.",
+      "struggle_summary": "Cold snaps near the hardiness threshold and dry winter winds can desiccate cloves unless insulated under a thick, anchored straw mulch. Alkaline clay soils restrict root growth and nutrient uptake; amend raised beds heavily with compost, test soil pH, shelter beds from drying winds, and maintain consistent spring drip irrigation before tapering off near harvest.",
+      "citations": [
+        {
+          "source_org": "Colorado State University Extension",
+          "title": "Soil pH (GardenNotes #222)",
+          "url": "https://extension.colostate.edu/resource/soil-ph/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Colorado State University Extension",
+          "title": "Changing Soil pH",
+          "url": "https://extension.colostate.edu/resource/changing-soil-ph/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Minnesota Extension",
+          "title": "Growing garlic in home gardens",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-garlic",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "california-mediterranean-9b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "LOW_CHILL_HOURS",
+        "SUMMER_HEAT_STRESS",
+        "HIGH_CLAY_COMPACTION",
+        "ALKALINE_SOIL_CHLOROSIS"
+      ],
+      "mitigations": [
+        "RESISTANT_CULTIVAR_SELECTION",
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "RAISED_BED_DRAINAGE",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "CROP_ROTATION_3_TO_4_YEAR"
+      ],
+      "regional_pests": [
+        "White rot (Sclerotium cepivorum)",
+        "Onion thrips",
+        "Stem and bulb nematode",
+        "Garlic mosaic virus",
+        "Allium rust"
+      ],
+      "thrive_summary": "Softneck Artichoke and Silverskin cultivars are well matched to mild wet winters and dry early summers, sizing up quickly when planted in mid-to-late fall. Rain-free late spring weather makes field curing and long storage straightforward.",
+      "struggle_summary": "Milder winters can fall short of the chill needed for many hardneck varieties, reducing clove separation. Heavy basin clays and winter storms can waterlog roots, while localized alkaline spots and early heat waves stress shallow roots; choose softneck cultivars, plant certified clean seed cloves in raised beds, water evenly with drip irrigation until tops yellow, and rotate out of alliums.",
+      "citations": [
+        {
+          "source_org": "UC Agriculture and Natural Resources (UC IPM)",
+          "title": "Cultural Tips for Growing Onions and Garlic",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-onions-and-garlic/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UC Agriculture and Natural Resources (UC IPM)",
+          "title": "White Rot / Onion and Garlic",
+          "url": "https://ipm.ucanr.edu/agriculture/onion-and-garlic/white-rot/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of California Fruit & Nut Research & Information Center",
+          "title": "Chill Calculator and California Winter Chill Accumulation",
+          "url": "https://fruitsandnuts.ucdavis.edu/chill-calculator",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "subtropical-10b",
+      "baseline_rating": "MARGINAL_STRUGGLES",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "LOW_CHILL_HOURS",
+        "SUMMER_HEAT_STRESS",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "SANDY_FAST_DRYDOWN"
+      ],
+      "mitigations": [
+        "RESISTANT_CULTIVAR_SELECTION",
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "RAISED_BED_DRAINAGE",
+        "WIDE_SPACING_AIRFLOW"
+      ],
+      "regional_pests": [
+        "Root-knot nematode",
+        "Onion thrips",
+        "Allium rust",
+        "Purple blotch",
+        "Southern blight"
+      ],
+      "thrive_summary": "Garlic can be grown during the cooler, drier late-fall through early-spring window for tender green garlic or modest bulbs using adapted softneck Creole or Artichoke cultivars. Pre-chilling planting cloves in a refrigerator before sowing helps encourage modest bulb formation.",
+      "struggle_summary": "Near-zero natural chill hours prevent reliable clove division, making traditional large storage bulbs difficult to produce outdoors. Alkaline sandy or rockland soils dry quickly and leach nutrients, while warm humidity and the approaching wet season trigger fungal leaf spots and bulb rot; rely on compost-enriched raised beds, mulch, soil-level drip watering, wide spacing, and early harvest before May rains arrive.",
+      "citations": [
+        {
+          "source_org": "UF/IFAS Gardening Solutions",
+          "title": "Garlic",
+          "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/garlic/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "ENH1191/EP452: South Florida Gardening Calendar",
+          "url": "https://ask.ifas.ufl.edu/publication/ep452",
+          "access_date": "2026-12-25"
+        }
+      ]
+    }
+  ]
 }

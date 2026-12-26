@@ -91,5 +91,346 @@
     "ph_optimal": [6.0, 7.0],
     "ph_tolerable": [5.5, 7.5]
   },
-  "regional_notes": []
+  "regional_notes": [
+    {
+      "region_id": "midwest-6a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "LATE_SPRING_FROST_RISK",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "RESISTANT_CULTIVAR_SELECTION",
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "START_INDOORS_TRANSPLANT_EARLY"
+      ],
+      "regional_pests": [
+        "Basil downy mildew (Peronospora belbahrii)",
+        "Japanese beetles",
+        "Fusarium wilt",
+        "Aphids"
+      ],
+      "thrive_summary": "Warm summer temperatures and neutral-to-slightly-acidic silt loam soils provide ideal conditions for vigorous sweet basil growth from late May through early October. Pinching flower buds regularly keeps plants leafy and productive all season.",
+      "struggle_summary": "High summer humidity and warm overnight dews drive rapid basil downy mildew outbreaks, especially on classic Genovese types. Wait until late spring frost danger passes and night air stays warm before transplanting, space plants widely for airflow, water at soil level, and choose downy mildew-resistant varieties.",
+      "citations": [
+        {
+          "source_org": "University of Minnesota Extension",
+          "title": "Growing basil in home gardens",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/growing-basil",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Minnesota Extension",
+          "title": "Basil downy mildew",
+          "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/basil-downy-mildew",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "The Ohio State University Extension",
+          "title": "You have your soil test results, now what?",
+          "url": "https://u.osu.edu/smallspacegardens/2025/05/12/you-have-your-soil-test-results-now-what/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "pnw-maritime-8b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SHORT_SEASON_GDD_DEFICIT",
+        "LOW_SUMMER_SUNLIGHT",
+        "ACIDIC_SOIL_DEFICIENCY",
+        "WATERLOGGING_ROOT_ROT"
+      ],
+      "mitigations": [
+        "START_INDOORS_TRANSPLANT_EARLY",
+        "RAISED_BED_DRAINAGE",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "DRIP_IRRIGATION_SOIL_LEVEL"
+      ],
+      "regional_pests": [
+        "Slugs and snails",
+        "Basil downy mildew (Peronospora belbahrii)",
+        "Aphids",
+        "Damping-off in cool wet soil"
+      ],
+      "thrive_summary": "Sweet basil produces dependable summer harvests in the warmest, sunniest spots of the garden, such as raised beds or south-facing containers filled with rich, well-draining potting mix.",
+      "struggle_summary": "Cool, overcast springs delay soil warming and slow early growth, while mild summer nights limit peak vigor compared with hotter regions. Start seeds indoors and hold off on transplanting until late spring turns consistently mild, lime acidic soils as needed, and water deeply during dry July and August spells.",
+      "citations": [
+        {
+          "source_org": "Washington State University Extension",
+          "title": "The Pacific Northwest Gardener's Handbook - Chapter 3: Soil Science",
+          "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-3-soil-science/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Washington State University Extension",
+          "title": "Kitchen Herb Garden",
+          "url": "https://extension.wsu.edu/snohomish/2014/08/17/herb-garden/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southwest-arid-9a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "EARLY_BOLTING",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "ALKALINE_SOIL_CHLOROSIS"
+      ],
+      "mitigations": [
+        "SHADE_CLOTH_30_TO_50PCT",
+        "AFTERNOON_SHADE_PLACEMENT",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "Spider mites",
+        "Whiteflies",
+        "Aphids",
+        "Thrips"
+      ],
+      "thrive_summary": "Low humidity virtually eliminates downy mildew, allowing basil to grow cleanly during the warm spring and fall windows when temperatures stay moderate.",
+      "struggle_summary": "Intense midsummer heat, bright solar radiation, and dry winds trigger rapid wilting, leaf scorch, and premature flowering, while alkaline soils can limit nutrient uptake. Provide 30 to 50 percent shade cloth or afternoon shade, mulch heavily, irrigate consistently with drip lines, and consider raised beds or containers with buffered potting mix.",
+      "citations": [
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Arizona Climate Zones and their Application to Growing Plants",
+          "url": "https://extension.arizona.edu/publication/arizona-climate-zones-and-their-application-growing-plants",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Recognizing and Treating Iron Deficiency in the Home Yard",
+          "url": "https://extension.arizona.edu/publication/recognizing-and-treating-iron-deficiency-home-yard",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southeast-humid-8b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "SUMMER_HEAT_STRESS",
+        "EARLY_BOLTING",
+        "ACIDIC_SOIL_DEFICIENCY",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "RESISTANT_CULTIVAR_SELECTION",
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "AFTERNOON_SHADE_PLACEMENT",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "Basil downy mildew (Peronospora belbahrii)",
+        "Root-knot nematodes",
+        "Japanese beetles",
+        "Fusarium wilt"
+      ],
+      "thrive_summary": "A long frost-free season supports abundant basil harvests from spring through late autumn, with fast regrowth after frequent pinching and top pruning.",
+      "struggle_summary": "Persistent humidity and warm nights make basil downy mildew a serious threat to susceptible sweet varieties, while prolonged summer heat pushes plants into bloom. Select downy mildew-resistant cultivars, space widely for quick leaf drying, use drip irrigation, add organic matter and test pH on acidic sandy soils, and offer light afternoon shade during peak heat.",
+      "citations": [
+        {
+          "source_org": "University of Georgia Cooperative Extension",
+          "title": "Troubleshooting Vegetable Production Problems in the Southeast",
+          "url": "https://fieldreport.caes.uga.edu/publications/C1054/troubleshooting-vegetable-production-problems-in-the-southeast/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UF/IFAS Gardening Solutions",
+          "title": "Basil",
+          "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/basil/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Alabama Cooperative Extension System",
+          "title": "Improving Soil Health Practices in Southeastern US Coastal Plain",
+          "url": "https://www.aces.edu/blog/topics/farming/improving-soil-health-practices-in-southeastern-us-coastal-plain/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "northeast-5b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "LATE_SPRING_FROST_RISK",
+        "SHORT_SEASON_GDD_DEFICIT",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "ACIDIC_SOIL_DEFICIENCY"
+      ],
+      "mitigations": [
+        "START_INDOORS_TRANSPLANT_EARLY",
+        "COLD_FRAME_SEASON_EXTENSION",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "WIDE_SPACING_AIRFLOW",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "Basil downy mildew (Peronospora belbahrii)",
+        "Japanese beetles",
+        "Slugs",
+        "Aphids"
+      ],
+      "thrive_summary": "Warm, sunny midsummer stretches give steady basil harvests from June through mid-September when plants are placed in full sun with rich, compost-amended soil.",
+      "struggle_summary": "Late spring frosts and early autumn cold snaps compress the outdoor season for this very frost-tender herb, and native acidic soils often sit below basil's preferred range. Start seeds indoors, transplant only after late May frost danger clears, lime soil based on a test, and plant downy mildew-resistant varieties with good spacing to limit late-summer leaf loss.",
+      "citations": [
+        {
+          "source_org": "Penn State Extension",
+          "title": "Herb Garden Plants: Basil",
+          "url": "https://extension.psu.edu/herb-garden-plants-basil",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Penn State Extension",
+          "title": "Basil, A Summer Favorite",
+          "url": "https://extension.psu.edu/basil-a-summer-favorite",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of New Hampshire Cooperative Extension",
+          "title": "Soil pH and Plant Growth",
+          "url": "https://extension.unh.edu/blog/2025/08/soil-ph-plant-growth",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "high-plains-5a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "LATE_SPRING_FROST_RISK",
+        "SHORT_SEASON_GDD_DEFICIT",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "HIGH_CLAY_COMPACTION",
+        "ARID_EVAPOTRANSPIRATION_STRESS"
+      ],
+      "mitigations": [
+        "START_INDOORS_TRANSPLANT_EARLY",
+        "WIND_BREAK_SHELTER",
+        "DEEP_ORGANIC_MULCH",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "RAISED_BED_DRAINAGE"
+      ],
+      "regional_pests": [
+        "Spider mites",
+        "Aphids",
+        "Thrips",
+        "Flea beetles"
+      ],
+      "thrive_summary": "Warm, sunny June through August afternoons and low relative humidity help keep foliage healthy and strongly aromatic with minimal downy mildew pressure.",
+      "struggle_summary": "Wide day-to-night temperature swings, late spring freezes, and sudden early autumn cold fronts shorten the growing window, while heavy alkaline clay and drying winds stress shallow roots. Start transplants indoors, plant out after soils warm in late May, grow in compost-enriched raised beds, shelter plants from gusty winds, and mulch around drip irrigation.",
+      "citations": [
+        {
+          "source_org": "Colorado State University Extension",
+          "title": "Soil pH (GardenNotes #222)",
+          "url": "https://extension.colostate.edu/resource/soil-ph/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "USDA Northern Plains Climate Hub",
+          "title": "Regional Climate Overview and Agricultural Adaptation",
+          "url": "https://www.climatehubs.usda.gov/hubs/northern-plains/about",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "california-mediterranean-9b",
+      "baseline_rating": "THRIVES",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "EARLY_BOLTING"
+      ],
+      "mitigations": [
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "AFTERNOON_SHADE_PLACEMENT"
+      ],
+      "regional_pests": [
+        "Spider mites",
+        "Aphids",
+        "Whiteflies",
+        "Slugs in cool wet spring"
+      ],
+      "thrive_summary": "Long, frost-free seasons, sunny days, comfortable overnight cooling, and dry summers create near-ideal conditions for lush, aromatic sweet basil with very low foliar disease pressure from spring through autumn.",
+      "struggle_summary": "During intense midsummer heat waves, unshaded plants can wilt and rush into flower unless kept evenly moist. Maintain steady drip irrigation, add a layer of organic mulch to conserve moisture, pinch flower spikes promptly, and place tender Genovese plantings where they get light afternoon shade during peak heat.",
+      "citations": [
+        {
+          "source_org": "University of California Agriculture and Natural Resources (UC ANR)",
+          "title": "Choosing Appropriate Sites for Crop Production - Valley Soils and Salinity",
+          "url": "https://alfalfa.ucdavis.edu/sites/g/files/dgvnsk12586/files/media/documents/UCAlfalfa8288AppropSite-reg.pdf",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "USDA Climate Hubs",
+          "title": "Climate Change and Winter Chill",
+          "url": "https://www.climatehubs.usda.gov/sites/default/files/Chill%20Hours%20Ag%20FS%20_%20120620.pdf",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "subtropical-10b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "SUMMER_HEAT_STRESS",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "SANDY_FAST_DRYDOWN",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "RESISTANT_CULTIVAR_SELECTION",
+        "WIDE_SPACING_AIRFLOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH"
+      ],
+      "regional_pests": [
+        "Basil downy mildew (Peronospora belbahrii)",
+        "Root-knot nematodes",
+        "Whiteflies",
+        "Aphids"
+      ],
+      "thrive_summary": "Mild, frost-free fall through early spring months offer sweet basil its best growing season, with comfortable warmth, lower rainfall, and abundant sun for tender, flavorful leaves.",
+      "struggle_summary": "The hot, humid wet season from late spring through early autumn triggers heavy downy mildew pressure, rapid nutrient leaching in sandy limestone soils, and heat-driven bolting. Shift primary plantings to fall, winter, and early spring, pick downy mildew-resistant varieties, build soil organic matter, and irrigate gently at soil level during dry winter spells.",
+      "citations": [
+        {
+          "source_org": "UF/IFAS Gardening Solutions",
+          "title": "Basil",
+          "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/basil/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "ENH1191/EP452: South Florida Gardening Calendar",
+          "url": "https://ask.ifas.ufl.edu/publication/ep452",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "SP 103/VH021: Florida Vegetable Gardening Guide",
+          "url": "https://ask.ifas.ufl.edu/publication/VH021",
+          "access_date": "2026-12-25"
+        }
+      ]
+    }
+  ]
 }

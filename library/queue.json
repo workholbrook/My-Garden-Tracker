@@ -12,6 +12,21 @@
     { "id": "subtropical-10b", "status": "verified" }
   ],
   "phase_1a_core_migration": [
+    { "id": "tomato", "status": "verified" },
+    { "id": "pepper", "status": "verified" },
+    { "id": "pole_bean", "status": "verified" },
+    { "id": "cucumber", "status": "verified" },
+    { "id": "basil", "status": "verified" },
+    { "id": "marigold", "status": "verified" },
+    { "id": "radish", "status": "verified" },
+    { "id": "carrot", "status": "verified" },
+    { "id": "spinach", "status": "verified" },
+    { "id": "lettuce", "status": "verified" },
+    { "id": "garlic", "status": "verified" },
+    { "id": "kale", "status": "verified" }
+  ],
+  "phase_1b_species": [],
+  "phase_2_regional_overlays": [
     { "id": "tomato", "status": "review_ready" },
     { "id": "pepper", "status": "review_ready" },
     { "id": "pole_bean", "status": "review_ready" },
@@ -24,7 +39,5 @@
     { "id": "lettuce", "status": "review_ready" },
     { "id": "garlic", "status": "review_ready" },
     { "id": "kale", "status": "review_ready" }
-  ],
-  "phase_1b_species": [],
-  "phase_2_regional_overlays": []
+  ]
 }

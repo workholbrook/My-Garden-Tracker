@@ -114,5 +114,323 @@
       7.5
     ]
   },
-  "regional_notes": []
+  "regional_notes": [
+    {
+      "region_id": "midwest-6a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "HIGH_CLAY_COMPACTION",
+        "SUMMER_HEAT_STRESS",
+        "HUMIDITY_BLIGHT_PRESSURE"
+      ],
+      "mitigations": [
+        "RAISED_BED_DRAINAGE",
+        "DEEP_ORGANIC_MULCH",
+        "WIDE_SPACING_AIRFLOW",
+        "CROP_ROTATION_3_TO_4_YEAR",
+        "RESISTANT_CULTIVAR_SELECTION"
+      ],
+      "regional_pests": [
+        "aster leafhoppers",
+        "carrot rust fly",
+        "wireworms",
+        "Alternaria leaf blight",
+        "cavity spot"
+      ],
+      "thrive_summary": "Spring and late-summer sowings match cool daytime temperatures and produce sweet roots well into autumn. Direct-sow into loosened soil a few weeks before the last spring frost, and again in mid-to-late summer for a crisp fall harvest that sweetens after light frosts.",
+      "struggle_summary": "Heavy silt and clay-loam subsoils easily compact and cause forked or stubby roots, while rain-crusted soil slows already gradual germination over two to three weeks. Midsummer heat and humid stretches also raise leaf blight pressure, so keep seedbeds evenly moist with fine compost, grow in deep raised beds, thin seedlings to prevent crowding, and rotate Apiaceae crops every three to four years.",
+      "citations": [
+        {
+          "source_org": "University of Minnesota Extension",
+          "title": "Growing carrots and parsnips in home gardens",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-carrots-and-parsnips",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "The Ohio State University Extension",
+          "title": "You have your soil test results, now what?",
+          "url": "https://u.osu.edu/smallspacegardens/2025/05/12/you-have-your-soil-test-results-now-what/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "pnw-maritime-8b",
+      "baseline_rating": "THRIVES",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "ACIDIC_SOIL_DEFICIENCY",
+        "WATERLOGGING_ROOT_ROT"
+      ],
+      "mitigations": [
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "RAISED_BED_DRAINAGE",
+        "ROW_COVER_INSECT_EXCLUSION",
+        "DRIP_IRRIGATION_SOIL_LEVEL"
+      ],
+      "regional_pests": [
+        "carrot rust fly",
+        "slugs and snails",
+        "wireworms",
+        "Alternaria leaf blight"
+      ],
+      "thrive_summary": "Mild, cool summers and long spring and autumn seasons make this an ideal climate for continuous succession sowing from early spring through midsummer. Autumn-sown crops frequently hold in well-drained garden beds for winter harvest.",
+      "struggle_summary": "Naturally acidic soils may benefit from a soil test and gentle liming to stay near slightly acidic levels. Avoid soggy lowland beds during wet winters, irrigate consistently through the dry midsummer stretch so roots stay tender rather than woody, and place lightweight row covers at emergence to block carrot rust fly egg-laying.",
+      "citations": [
+        {
+          "source_org": "Washington State University Extension",
+          "title": "Growing Carrots in the Home Garden (Home Garden Series)",
+          "url": "https://pubs.extension.wsu.edu/product/growing-carrots-in-the-home-garden-home-garden-series/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Washington State University Extension",
+          "title": "The Pacific Northwest Gardener's Handbook - Chapter 3: Soil Science",
+          "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-3-soil-science/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southwest-arid-9a",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "EARLY_BOLTING"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "DEEP_ORGANIC_MULCH",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "RAISED_BED_DRAINAGE",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "root-knot nematodes",
+        "aphids",
+        "flea beetles",
+        "rodents"
+      ],
+      "thrive_summary": "Carrots excel as a cool-season crop when shifted out of summer into autumn through late winter. Mild winter sunshine produces sweet, crisp roots without excessive heat stress.",
+      "struggle_summary": "Intense summer heat and dry winds quickly bake seeds, cause bitter roots, and trigger bolting. Alkaline calcareous soils and hard subsurface layers restrict root depth and can cause yellowing. Build loose raised beds rich in compost, keep the seedbed continuously damp until seedlings emerge to prevent surface crusting, and water deeply at soil level as roots size up.",
+      "citations": [
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Ten Steps to a Successful Vegetable Garden",
+          "url": "https://extension.arizona.edu/publication/ten-steps-successful-vegetable-garden",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Managing Caliche in the Home Yard",
+          "url": "https://extension.arizona.edu/publication/managing-caliche-home-yard",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southeast-humid-8b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "SANDY_FAST_DRYDOWN",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "CROP_ROTATION_3_TO_4_YEAR",
+        "DEEP_ORGANIC_MULCH",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "RESISTANT_CULTIVAR_SELECTION"
+      ],
+      "regional_pests": [
+        "root-knot nematodes",
+        "Alternaria leaf blight",
+        "Cercospora leaf spot",
+        "aphids",
+        "cutworms"
+      ],
+      "thrive_summary": "Shift planting to autumn through early spring so roots develop during mild winters and cool shoulder seasons. Loose sandy-loam beds encourage long, straight carrots with strong sweetness after light winter chills.",
+      "struggle_summary": "Long, humid summers stress cool-season roots, encourage bitter flavor, and drive leaf blights. Mild winters also support persistent root-knot nematodes that cause forked, bumpy roots in sandy soils. Add generous compost to slow moisture loss, test acidic soils before planting, rotate out of Apiaceae and other susceptible crops every three to four years, and choose compact varieties where clay subsoils sit shallow.",
+      "citations": [
+        {
+          "source_org": "University of Georgia Cooperative Extension",
+          "title": "Troubleshooting Vegetable Production Problems in the Southeast",
+          "url": "https://fieldreport.caes.uga.edu/publications/C1054/troubleshooting-vegetable-production-problems-in-the-southeast/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Georgia Cooperative Extension",
+          "title": "Home Garden Carrots",
+          "url": "https://site.extension.uga.edu/colquitthomeowners/2021/10/home-garden-carrots/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "northeast-5b",
+      "baseline_rating": "THRIVES",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "ACIDIC_SOIL_DEFICIENCY",
+        "WATERLOGGING_ROOT_ROT"
+      ],
+      "mitigations": [
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "RAISED_BED_DRAINAGE",
+        "ROW_COVER_INSECT_EXCLUSION",
+        "CROP_ROTATION_3_TO_4_YEAR"
+      ],
+      "regional_pests": [
+        "carrot rust fly",
+        "aster leafhoppers",
+        "parsleyworm",
+        "Alternaria leaf blight"
+      ],
+      "thrive_summary": "Moderate summers and crisp autumn nights provide nearly ideal growing conditions for carrots. Direct-sow early in spring once soil can be worked, then make succession sowings through midsummer for fall harvest and winter storage.",
+      "struggle_summary": "Native glacial soils are often stony and quite acidic, so clear rocks, loosen the bed deeply, and adjust soil pH based on a soil test. Heavy downpours can crust seedbeds and briefly waterlog low spots, making raised beds and fine surface compost helpful for even sprouting. Use lightweight row covers if carrot rust fly or aster leafhoppers are active.",
+      "citations": [
+        {
+          "source_org": "University of New Hampshire Cooperative Extension",
+          "title": "Growing Root Crops",
+          "url": "https://extension.unh.edu/sites/default/files/migrated_unmanaged_files/Resource000607_Rep629.pdf",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of New Hampshire Cooperative Extension",
+          "title": "Soil pH and Plant Growth",
+          "url": "https://extension.unh.edu/blog/2025/08/soil-ph-plant-growth",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "high-plains-5a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "HIGH_CLAY_COMPACTION",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "LATE_SPRING_FROST_RISK"
+      ],
+      "mitigations": [
+        "RAISED_BED_DRAINAGE",
+        "DEEP_ORGANIC_MULCH",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "WIND_BREAK_SHELTER"
+      ],
+      "regional_pests": [
+        "aster leafhoppers",
+        "flea beetles",
+        "root-knot nematodes",
+        "wireworms"
+      ],
+      "thrive_summary": "Cool nights and moderate midsummer heat allow steady root production from spring sowings through autumn harvest. Light early-fall frosts enhance root sweetness before ground freeze.",
+      "struggle_summary": "Fine-textured, alkaline clay soils with low organic matter compact easily, form hard crusts over slow-germinating seeds, and cause forked roots. Drying winds and low humidity pull moisture out quickly, while late spring freezes can stress very young seedlings. Build compost-rich raised beds, choose shorter varieties in heavier soil, keep seedbeds lightly moist until emergence, and mulch around established tops.",
+      "citations": [
+        {
+          "source_org": "Colorado State University Extension",
+          "title": "Vegetable Planting Guide",
+          "url": "https://extension.colostate.edu/resource/vegetable-planting-guide/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Colorado State University Extension",
+          "title": "Soil pH",
+          "url": "https://extension.colostate.edu/resource/soil-ph/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "california-mediterranean-9b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "HIGH_CLAY_COMPACTION",
+        "EARLY_BOLTING"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "RAISED_BED_DRAINAGE"
+      ],
+      "regional_pests": [
+        "carrot rust fly",
+        "aphids",
+        "root-knot nematodes",
+        "snails and slugs"
+      ],
+      "thrive_summary": "Mild, moist winters and cool spring months provide a generous window for sweet, tender carrots when sown from autumn through late winter. Alluvial valley loams support smooth, deep root growth when kept evenly watered.",
+      "struggle_summary": "Dry, hot summers quickly toughen roots, deplete surface moisture, and push plants toward bolting. In heavier basin clays or compacted older soils, roots fork unless grown in raised beds blended with fine compost or planted as shorter varieties. Keep soil shoulders covered to prevent green bitter tops and irrigate deeply on a steady schedule.",
+      "citations": [
+        {
+          "source_org": "University of California Agriculture and Natural Resources (UC ANR)",
+          "title": "Cultural Tips for Growing Carrot - UC IPM",
+          "url": "https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-carrot/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of California Agriculture and Natural Resources (UC ANR)",
+          "title": "Carrots - Master Gardener Program",
+          "url": "https://ucanr.edu/site/mg-sonoma/carrots",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "subtropical-10b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "SANDY_FAST_DRYDOWN",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "CROP_ROTATION_3_TO_4_YEAR",
+        "RAISED_BED_DRAINAGE",
+        "DEEP_ORGANIC_MULCH",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "SOIL_TEST_AND_PH_ADJUSTMENT"
+      ],
+      "regional_pests": [
+        "root-knot nematodes",
+        "Alternaria leaf blight",
+        "aphids",
+        "cutworms",
+        "mole crickets"
+      ],
+      "thrive_summary": "Grow carrots strictly during the cooler, drier late-autumn through winter season when daytime warmth is gentle and foliar disease pressure recedes. Steady care in amended beds yields crisp winter harvests.",
+      "struggle_summary": "Sustained summer heat, warm nights, and heavy wet-season downpours prevent reliable summer crops and invite root rot and leaf blight. Alkaline sandy soils dry quickly, leach nutrients, and harbor year-round root-knot nematodes that distort roots. Use raised beds amended with organic matter, water regularly through the dry winter season, avoid heavy nitrogen feeding, and rotate away from nematode-prone beds.",
+      "citations": [
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "Florida Vegetable Gardening Guide",
+          "url": "https://ask.ifas.ufl.edu/publication/VH021",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "Carrots - Ask IFAS Topic",
+          "url": "https://ask.ifas.ufl.edu/topics/carrots",
+          "access_date": "2026-12-25"
+        }
+      ]
+    }
+  ]
 }

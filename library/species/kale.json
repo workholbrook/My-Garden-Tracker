@@ -114,5 +114,345 @@
       8.0
     ]
   },
-  "regional_notes": []
+  "regional_notes": [
+    {
+      "region_id": "midwest-6a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "HIGH_CLAY_COMPACTION",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "ROW_COVER_INSECT_EXCLUSION",
+        "WIDE_SPACING_AIRFLOW",
+        "CROP_ROTATION_3_TO_4_YEAR",
+        "DEEP_ORGANIC_MULCH"
+      ],
+      "regional_pests": [
+        "cabbage looper",
+        "imported cabbageworm",
+        "flea beetle",
+        "aphids",
+        "black rot",
+        "downy mildew"
+      ],
+      "thrive_summary": "Kale excels in the spring and fall shoulder seasons across the lower Midwest, where cool weather produces tender greens and light autumn frosts noticeably sweeten the leaves. Near-neutral loamy soils match its fertility needs well, and late-summer plantings often keep producing into late fall.",
+      "struggle_summary": "Midsummer heat and humidity trigger tough, bitter leaves and premature flowering while favoring cabbage loopers, flea beetles, black rot, and downy mildew. Heavy clay subsoils can compact and slow spring drainage. Focus main harvests on spring and fall, use insect mesh on young beds, space plants for airflow, rotate brassicas on a 3 to 4 year cycle, and mulch to steady soil moisture.",
+      "citations": [
+        {
+          "source_org": "University of Minnesota Extension",
+          "title": "Growing collards and kale in home gardens",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-collards-and-kale",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "The Ohio State University Extension",
+          "title": "You have your soil test results, now what? (Small Space Big Produce)",
+          "url": "https://u.osu.edu/smallspacegardens/2025/05/12/you-have-your-soil-test-results-now-what/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "pnw-maritime-8b",
+      "baseline_rating": "THRIVES",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "ACIDIC_SOIL_DEFICIENCY",
+        "WATERLOGGING_ROOT_ROT",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "RAISED_BED_DRAINAGE",
+        "ROW_COVER_INSECT_EXCLUSION",
+        "WIDE_SPACING_AIRFLOW"
+      ],
+      "regional_pests": [
+        "aphids",
+        "cabbage looper",
+        "imported cabbageworm",
+        "flea beetle",
+        "slugs",
+        "downy mildew"
+      ],
+      "thrive_summary": "Cool, mild maritime summers with very few hot days and gentle winters make kale one of the most reliable year-round greens in the region. Established plants commonly overwinter outdoors without heavy protection and resume vigorous leaf production in early spring.",
+      "struggle_summary": "Naturally acidic soils and soggy winter lowlands can slow growth and increase root stress, while damp mild weather encourages slugs, aphids, and downy mildew. Test soil and adjust pH toward neutral, grow in raised beds for winter drainage, keep steady watering during dry midsummer weeks, and use row covers plus generous spacing.",
+      "citations": [
+        {
+          "source_org": "Washington State University Extension",
+          "title": "The Pacific Northwest Gardener's Handbook - Chapter 3: Soil Science",
+          "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-3-soil-science/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "Washington State University Extension",
+          "title": "The Pacific Northwest Gardener's Handbook - Chapter 18: Plant Problem Diagnosis",
+          "url": "https://extension.wsu.edu/pnw-gardeners-handbook/chapter-18-plant-problem-diagnosis/",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southwest-arid-9a",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "EARLY_BOLTING",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "SHADE_CLOTH_30_TO_50PCT",
+        "ROW_COVER_INSECT_EXCLUSION"
+      ],
+      "regional_pests": [
+        "cabbage looper",
+        "aphids",
+        "whiteflies",
+        "flea beetle",
+        "diamondback moth"
+      ],
+      "thrive_summary": "Kale performs reliably as a fall-through-early-spring crop in the low desert. Mild daytime temperatures from late autumn into early spring stay well inside its comfort zone, yielding crisp, sweet harvests when warm-season beds are resting.",
+      "struggle_summary": "Long, intense summer heat and dry air quickly drive bolting, bitter flavor, and severe moisture loss, while alkaline calcareous soils can limit nutrient uptake. Sow or transplant in fall for winter harvest, irrigate deeply at soil level with drip lines, cover the soil with thick organic mulch, use light shade cloth on the edges of the season, and protect young leaves with insect netting.",
+      "citations": [
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Flea Beetles (Backyard Gardener #76)",
+          "url": "https://extension.arizona.edu/sites/extension.arizona.edu/files/attachment/FleaBeetles.pdf",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Arizona Cooperative Extension",
+          "title": "Managing Caliche in the Home Yard (az1281)",
+          "url": "https://extension.arizona.edu/publication/managing-caliche-home-yard",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "southeast-humid-8b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "ACIDIC_SOIL_DEFICIENCY",
+        "EARLY_BOLTING",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "WIDE_SPACING_AIRFLOW",
+        "ROW_COVER_INSECT_EXCLUSION",
+        "CROP_ROTATION_3_TO_4_YEAR"
+      ],
+      "regional_pests": [
+        "cabbage looper",
+        "imported cabbageworm",
+        "diamondback moth",
+        "harlequin bug",
+        "aphids",
+        "black rot",
+        "downy mildew"
+      ],
+      "thrive_summary": "Growing kale during the cool season from autumn through mid-spring unlocks dependable, sweet harvests across the humid Southeast. Mild winters rarely drop cold enough to kill mature plants, allowing continuous leaf picking through winter and into spring.",
+      "struggle_summary": "Extended hot, humid summers trigger bolting, bitter flavor, black rot, downy mildew, and heavy waves of loopers, diamondback moths, and harlequin bugs, while naturally acidic coastal soils can hold plants back. Shift planting to fall and winter, adjust soil pH based on a test, space plants generously for airflow, exclude insects with lightweight row covers, and rotate brassica beds regularly.",
+      "citations": [
+        {
+          "source_org": "University of Georgia Cooperative Extension",
+          "title": "Troubleshooting Vegetable Production Problems in the Southeast (Circular 1054)",
+          "url": "https://fieldreport.caes.uga.edu/publications/C1054/troubleshooting-vegetable-production-problems-in-the-southeast/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "SP 103/VH021: Florida Vegetable Gardening Guide",
+          "url": "https://ask.ifas.ufl.edu/publication/VH021",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "northeast-5b",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "ACIDIC_SOIL_DEFICIENCY",
+        "WINTER_HARDINESS_LIMIT",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SOIL_TEST_AND_PH_ADJUSTMENT",
+        "COLD_FRAME_SEASON_EXTENSION",
+        "ROW_COVER_INSECT_EXCLUSION",
+        "WIDE_SPACING_AIRFLOW",
+        "CROP_ROTATION_3_TO_4_YEAR"
+      ],
+      "regional_pests": [
+        "flea beetle",
+        "imported cabbageworm",
+        "cabbage looper",
+        "aphids",
+        "black rot",
+        "downy mildew"
+      ],
+      "thrive_summary": "Moderate summers with relatively few hot days give kale a long, productive window from early spring straight into late fall. Crisp autumn frosts deepen leaf sweetness and texture, making fall harvests especially rewarding.",
+      "struggle_summary": "Naturally acidic glacial soils sit well below kale's preferred range and can reduce nutrient uptake, while midwinter freezes often kill unprotected plants. Humid summer stretches also invite flea beetles, cabbageworms, black rot, and downy mildew. Test and adjust soil pH upward, use cold frames to stretch late-fall harvests, cover beds with insect mesh, maintain good spacing, and rotate crops every 3 to 4 years.",
+      "citations": [
+        {
+          "source_org": "Penn State Extension",
+          "title": "Cole Crops for the Home Vegetable Garden",
+          "url": "https://extension.psu.edu/cole-crops-for-the-home-vegetable-garden",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of New Hampshire Cooperative Extension",
+          "title": "Soil pH and Plant Growth",
+          "url": "https://extension.unh.edu/blog/2025/08/soil-ph-plant-growth",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "high-plains-5a",
+      "baseline_rating": "GROWS_WITH_CARE",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "ALKALINE_SOIL_CHLOROSIS",
+        "HIGH_CLAY_COMPACTION",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "WINTER_HARDINESS_LIMIT",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "DEEP_ORGANIC_MULCH",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "WIND_BREAK_SHELTER",
+        "COLD_FRAME_SEASON_EXTENSION",
+        "ROW_COVER_INSECT_EXCLUSION"
+      ],
+      "regional_pests": [
+        "flea beetle",
+        "cabbage aphid",
+        "cabbage looper",
+        "imported cabbageworm",
+        "diamondback moth"
+      ],
+      "thrive_summary": "Cool nights, bright sun, and moderate summer heat loads support productive spring and fall kale harvests on the High Plains. Autumn cold snaps sweeten leaves nicely, and low humidity naturally curbs many foliar fungal diseases.",
+      "struggle_summary": "Alkaline clay soils with low organic matter can compact and limit micronutrient availability, while drying winds, rapid evaporation, hail, and harsh winter freezes stress plants. Flea beetles and cabbage aphids also target young growth. Add compost and deep organic mulch, run drip irrigation at soil level, shelter beds from wind, use cold frames for winter extension, and cover seedlings with row covers.",
+      "citations": [
+        {
+          "source_org": "Colorado State University Extension",
+          "title": "Soil pH (GardenNotes #222)",
+          "url": "https://extension.colostate.edu/resource/soil-ph/",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Minnesota Extension",
+          "title": "Growing collards and kale in home gardens",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-collards-and-kale",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "california-mediterranean-9b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "EARLY_BOLTING",
+        "ARID_EVAPOTRANSPIRATION_STRESS",
+        "HIGH_CLAY_COMPACTION",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "DEEP_ORGANIC_MULCH",
+        "RAISED_BED_DRAINAGE",
+        "ROW_COVER_INSECT_EXCLUSION"
+      ],
+      "regional_pests": [
+        "cabbage aphid",
+        "cabbage looper",
+        "imported cabbageworm",
+        "flea beetle",
+        "diamondback moth"
+      ],
+      "thrive_summary": "Interior Mediterranean valleys are prime territory for fall-through-spring kale. Cool, bright winters and mild spring temperatures match its optimal growth range, letting plants yield steadily for months before summer heat arrives.",
+      "struggle_summary": "Dry, intense summer heat waves push kale into early bolting and bitterness while cabbage aphids and caterpillars build up quickly. Heavy basin clay soils can also stay soggy during winter storms. Shift plantings to autumn and winter, establish raised beds where clay drains slowly, irrigate at soil level with drip lines, apply thick organic mulch, and screen young beds with lightweight row covers.",
+      "citations": [
+        {
+          "source_org": "University of California Agriculture and Natural Resources (UC ANR)",
+          "title": "Choosing Appropriate Sites for Crop Production - Valley Soils and Salinity",
+          "url": "https://alfalfa.ucdavis.edu/sites/g/files/dgvnsk12586/files/media/documents/UCAlfalfa8288AppropSite-reg.pdf",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "University of Minnesota Extension",
+          "title": "Growing collards and kale in home gardens",
+          "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-collards-and-kale",
+          "access_date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "region_id": "subtropical-10b",
+      "baseline_rating": "SEASONAL_SHIFT",
+      "ecological_status": "cultivated_non_invasive",
+      "struggle_codes": [
+        "SUMMER_HEAT_STRESS",
+        "EARLY_BOLTING",
+        "HUMIDITY_BLIGHT_PRESSURE",
+        "SANDY_FAST_DRYDOWN",
+        "ALKALINE_SOIL_CHLOROSIS",
+        "REGIONAL_INSECT_PRESSURE"
+      ],
+      "mitigations": [
+        "SHIFT_TO_FALL_OR_WINTER_SOW",
+        "AFTERNOON_SHADE_PLACEMENT",
+        "DEEP_ORGANIC_MULCH",
+        "DRIP_IRRIGATION_SOIL_LEVEL",
+        "ROW_COVER_INSECT_EXCLUSION",
+        "WIDE_SPACING_AIRFLOW"
+      ],
+      "regional_pests": [
+        "cabbage looper",
+        "diamondback moth",
+        "aphids",
+        "whiteflies",
+        "downy mildew",
+        "black rot"
+      ],
+      "thrive_summary": "In frost-free subtropical coastal zones, kale succeeds best during the cooler dry season from late autumn through early spring. Lower humidity and gentler temperatures let tender leaves establish and produce reliably for several months.",
+      "struggle_summary": "Long, hot, humid wet seasons bring rapid bolting, leaf bitterness, heavy insect pressure, downy mildew, and black rot, while fast-draining sandy or alkaline limestone soils leach nutrients and dry quickly. Time plantings for the cool winter window, give plants afternoon shade as temperatures rise, mulch generously over drip irrigation, space widely for airflow, and protect foliage with insect exclusion netting.",
+      "citations": [
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "Florida Brassicas, Cruciferous Vegetables, and Leafy Greens (FY1548)",
+          "url": "https://ask.ifas.ufl.edu/publication/FY1548",
+          "access_date": "2026-12-25"
+        },
+        {
+          "source_org": "UF/IFAS Extension",
+          "title": "SP 103/VH021: Florida Vegetable Gardening Guide",
+          "url": "https://ask.ifas.ufl.edu/publication/VH021",
+          "access_date": "2026-12-25"
+        }
+      ]
+    }
+  ]
 }
